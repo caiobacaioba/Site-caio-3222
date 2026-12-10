@@ -1,12 +1,14 @@
 import { useState, useEffect } from "react";
 import { BrainLogo } from "./BrainLogo";
 
+// Links start with "/" so they also work from the article pages.
 const navLinks = [
-  { label: "Sobre", href: "#sobre" },
-  { label: "Tratamento", href: "#tratamento" },
-  { label: "Abordagem", href: "#abordagem" },
-  { label: "Áreas", href: "#areas" },
-  { label: "Contato", href: "#contato" },
+  { label: "Sobre", href: "/#sobre" },
+  { label: "Tratamento", href: "/#tratamento" },
+  { label: "Abordagem", href: "/#abordagem" },
+  { label: "Áreas", href: "/#areas" },
+  { label: "Artigos", href: "/artigos" },
+  { label: "Contato", href: "/#contato" },
 ];
 
 export function Navbar() {
@@ -36,7 +38,7 @@ export function Navbar() {
     >
       <div style={{ maxWidth: 1200, margin: "0 auto", display: "flex", alignItems: "center", justifyContent: "space-between", height: 72 }}>
         {/* Logo */}
-        <a href="#hero" style={{ display: "flex", alignItems: "center", gap: "0.75rem", textDecoration: "none" }}>
+        <a href="/" style={{ display: "flex", alignItems: "center", gap: "0.75rem", textDecoration: "none" }}>
           <BrainLogo size={44} />
           <div>
             <div style={{ fontFamily: "'Playfair Display', serif", fontWeight: 600, fontSize: "1rem", color: "#1B3A6B", lineHeight: 1.2 }}>
@@ -124,7 +126,7 @@ export function Navbar() {
             </a>
           ))}
           <a
-            href="#contato"
+            href="/#contato"
             onClick={() => setMenuOpen(false)}
             style={{ background: "#1B3A6B", color: "#fff", padding: "0.8rem 1.5rem", borderRadius: "2rem", fontFamily: "'DM Sans', sans-serif", fontSize: "0.95rem", fontWeight: 500, textDecoration: "none", textAlign: "center" }}
           >

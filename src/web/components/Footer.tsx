@@ -52,11 +52,12 @@ export function Footer() {
               Navegação
             </div>
             {[
-              { label: "Sobre mim", href: "#sobre" },
-              { label: "Como funciona", href: "#tratamento" },
-              { label: "Abordagem TCC", href: "#abordagem" },
-              { label: "Áreas de atuação", href: "#areas" },
-              { label: "Contato", href: "#contato" },
+              { label: "Sobre mim", href: "/#sobre" },
+              { label: "Como funciona", href: "/#tratamento" },
+              { label: "Abordagem TCC", href: "/#abordagem" },
+              { label: "Áreas de atuação", href: "/#areas" },
+              { label: "Artigos", href: "/artigos" },
+              { label: "Contato", href: "/#contato" },
             ].map((link) => (
               <a key={link.href} href={link.href} style={{
                 display: "block",
@@ -103,7 +104,7 @@ export function Footer() {
 
             <div style={{ marginTop: "1.5rem" }}>
               <a
-                href="#contato"
+                href="/#contato"
                 style={{
                   display: "inline-block",
                   background: "#1B3A6B",

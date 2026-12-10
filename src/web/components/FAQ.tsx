@@ -15,7 +15,11 @@ const faqs = [
   },
   {
     q: "Quanto tempo dura um processo terapêutico?",
-    a: "A TCC é uma abordagem focada e estruturada, o que geralmente resulta em tratamentos mais breves em comparação a outras abordagens. O tempo varia conforme a demanda, mas muitos pacientes notam mudanças significativas entre 12 e 20 sessões.",
+    a: "A TCC é uma abordagem focada e estruturada, o que geralmente resulta em tratamentos mais breves em comparação a outras abordagens. O tempo varia de pessoa para pessoa e conforme a demanda, e é avaliado em conjunto ao longo do processo.",
+  },
+  {
+    q: "Onde fica o consultório?",
+    a: "O consultório fica na Av. João César de Oliveira, 1632, no bairro Eldorado, em Contagem – MG. Atendo com hora marcada. Para quem mora em Belo Horizonte, Betim ou outras cidades, também ofereço atendimento online por videochamada.",
   },
   {
     q: "Você atende planos de saúde?",

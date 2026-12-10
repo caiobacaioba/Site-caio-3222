@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 
 export function Contact() {
   const ref = useRef<HTMLElement>(null);
-  const [form, setForm] = useState({ name: "", email: "", message: "" });
+  const [form, setForm] = useState({ name: "", message: "" });
   const [sent, setSent] = useState(false);
 
   useEffect(() => {
@@ -25,8 +25,12 @@ export function Contact() {
     return () => observer.disconnect();
   }, []);
 
+  // There is no backend for this form: it opens WhatsApp with the message pre-filled,
+  // so no contact is silently lost.
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    const text = `Olá, Caio! Meu nome é ${form.name.trim()}.\n\n${form.message.trim()}`;
+    window.open(`https://wa.me/5531998879744?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
     setSent(true);
   };
 
@@ -106,6 +110,32 @@ export function Contact() {
                   label: "WhatsApp",
                   value: "(31) 99887-9744",
                   sub: "Resposta em até 24h",
+                },
+                {
+                  href: "https://calendar.app.google/cN7tgHSpYenPhZpm8",
+                  icon: (
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1B3A6B" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                      <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                      <line x1="16" y1="2" x2="16" y2="6"/>
+                      <line x1="8" y1="2" x2="8" y2="6"/>
+                      <line x1="3" y1="10" x2="21" y2="10"/>
+                    </svg>
+                  ),
+                  label: "Agenda online",
+                  value: "Escolha um horário",
+                  sub: "Agendamento direto pelo Google Agenda",
+                },
+                {
+                  href: "https://maps.google.com/?cid=10615445199307685573",
+                  icon: (
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1B3A6B" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                      <circle cx="12" cy="10" r="3"/>
+                    </svg>
+                  ),
+                  label: "Consultório em Contagem",
+                  value: "Av. João César de Oliveira, 1632",
+                  sub: "Eldorado, Contagem – MG · Ver no mapa",
                 },
                 {
                   href: "https://instagram.com/psicaioaugusto",
@@ -232,10 +262,17 @@ export function Contact() {
                       <polyline points="20 6 9 17 4 12"/>
                     </svg>
                   </div>
-                  <h3 style={{ fontFamily: "'Playfair Display', serif", color: "#1B3A6B", fontSize: "1.4rem", marginBottom: "0.75rem" }}>Mensagem enviada!</h3>
+                  <h3 style={{ fontFamily: "'Playfair Display', serif", color: "#1B3A6B", fontSize: "1.4rem", marginBottom: "0.75rem" }}>Quase lá!</h3>
                   <p style={{ fontFamily: "'DM Sans', sans-serif", color: "#64748B", lineHeight: 1.7 }}>
-                    Obrigado pelo contato. Responderei em até 24 horas. Até breve!
+                    Abrimos o WhatsApp com sua mensagem pronta. É só tocar em <strong>enviar</strong> por lá. Responderei em até 24 horas.
                   </p>
+                  <button
+                    type="button"
+                    onClick={() => setSent(false)}
+                    style={{ marginTop: "1rem", background: "none", border: "none", color: "#1B3A6B", textDecoration: "underline", cursor: "pointer", fontFamily: "'DM Sans', sans-serif" }}
+                  >
+                    O WhatsApp não abriu? Tentar de novo
+                  </button>
                 </div>
               ) : (
                 <>
@@ -243,7 +280,7 @@ export function Contact() {
                     Envie uma mensagem
                   </h3>
                   <p style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "0.9rem", color: "#64748B", marginBottom: "2rem" }}>
-                    Preencha o formulário e entrarei em contato em breve.
+                    Escreva abaixo e a mensagem abre pronta no WhatsApp. Não é preciso detalhar questões pessoais aqui: conversamos com calma na primeira sessão.
                   </p>
                   <form onSubmit={handleSubmit} style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
                     <div>
@@ -256,21 +293,6 @@ export function Contact() {
                         placeholder="Seu nome completo"
                         value={form.name}
                         onChange={(e) => setForm({ ...form, name: e.target.value })}
-                        style={inputStyle}
-                        onFocus={(e) => { e.currentTarget.style.borderColor = "#7BAFC9"; }}
-                        onBlur={(e) => { e.currentTarget.style.borderColor = "#d0e4ef"; }}
-                      />
-                    </div>
-                    <div>
-                      <label style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "0.85rem", fontWeight: 500, color: "#1B3A6B", display: "block", marginBottom: "0.4rem" }}>
-                        E-mail
-                      </label>
-                      <input
-                        type="email"
-                        required
-                        placeholder="seu@email.com"
-                        value={form.email}
-                        onChange={(e) => setForm({ ...form, email: e.target.value })}
                         style={inputStyle}
                         onFocus={(e) => { e.currentTarget.style.borderColor = "#7BAFC9"; }}
                         onBlur={(e) => { e.currentTarget.style.borderColor = "#d0e4ef"; }}
@@ -309,12 +331,34 @@ export function Contact() {
                       onMouseEnter={(e) => { e.currentTarget.style.background = "#0F2547"; e.currentTarget.style.transform = "translateY(-2px)"; }}
                       onMouseLeave={(e) => { e.currentTarget.style.background = "#1B3A6B"; e.currentTarget.style.transform = "translateY(0)"; }}
                     >
-                      Enviar mensagem
+                      Enviar pelo WhatsApp
                     </button>
                   </form>
                 </>
               )}
             </div>
+          </div>
+        </div>
+
+        {/* Map / local address */}
+        <div className="reveal opacity-0-init" style={{ marginTop: "3.5rem" }}>
+          <h3 style={{ fontFamily: "'Playfair Display', serif", fontSize: "1.5rem", color: "#1B3A6B", marginBottom: "0.5rem", textAlign: "center" }}>
+            Consultório de psicologia no Eldorado, Contagem
+          </h3>
+          <p style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "0.95rem", color: "#1B3A6B", opacity: 0.8, textAlign: "center", marginBottom: "1.5rem" }}>
+            Av. João César de Oliveira, 1632 – Eldorado, Contagem – MG, 32310-000 · Próximo ao Big Shopping.
+            Atendimento com hora marcada.
+          </p>
+          <div style={{ borderRadius: "1.5rem", overflow: "hidden", border: "1px solid rgba(255,255,255,0.9)", boxShadow: "0 20px 60px rgba(27,58,107,0.1)" }}>
+            <iframe
+              title="Mapa do consultório do psicólogo Caio Augusto em Contagem"
+              src="https://www.google.com/maps?q=Psic%C3%B3logo+Caio+Augusto+CRP+04%2F79361,+Av.+Jo%C3%A3o+C%C3%A9sar+de+Oliveira,+1632+-+Eldorado,+Contagem+-+MG&output=embed"
+              width="100%"
+              height="340"
+              style={{ border: 0, display: "block" }}
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            />
           </div>
         </div>
       </div>

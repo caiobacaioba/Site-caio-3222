@@ -88,7 +88,7 @@ export function Approach() {
 
             <p className="reveal opacity-0-init" style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "1.05rem", color: "#1B3A6B", lineHeight: 1.85, marginBottom: "1.5rem", opacity: 0.85 }}>
               A TCC é uma das abordagens mais estudadas e eficazes da psicologia moderna, e orienta minha prática clínica. 
-              É estruturada, prática e orientada para resultados concretos na sua vida cotidiana.
+              É estruturada, prática e orientada para objetivos concretos na sua vida cotidiana.
             </p>
 
             <p className="reveal opacity-0-init" style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "1.05rem", color: "#1B3A6B", lineHeight: 1.85, marginBottom: "2rem", opacity: 0.85 }}>

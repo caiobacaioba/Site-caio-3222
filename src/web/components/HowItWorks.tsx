@@ -39,7 +39,7 @@ const cards = [
       </svg>
     ),
     title: "Terapia Baseada em Evidências",
-    desc: "Técnicas com comprovação científica, especialmente da Terapia Cognitivo-Comportamental. Resultados mensuráveis e alinhados ao que a ciência comprova.",
+    desc: "Técnicas com comprovação científica, especialmente da Terapia Cognitivo-Comportamental. Objetivos definidos em conjunto e acompanhamento do progresso ao longo do processo.",
   },
   {
     icon: (

@@ -110,7 +110,7 @@ export function Hero() {
                 opacity: 0.8,
               }}
             >
-              Psicólogo
+              Psicólogo em Contagem – MG
             </div>
 
             <p
@@ -129,6 +129,7 @@ export function Hero() {
               <strong style={{ color: "#1B3A6B" }}>autoestima</strong>,{" "}
               <strong style={{ color: "#1B3A6B" }}>relacionamentos</strong> e{" "}
               <strong style={{ color: "#1B3A6B" }}>desenvolvimento emocional</strong>.
+              {" "}Atendimento presencial no Eldorado, em Contagem, e online para todo o Brasil.
             </p>
 
             <div
@@ -194,7 +195,7 @@ export function Hero() {
             >
               {[
                 { num: "TCC", label: "Orientação clínica" },
-                { num: "Online", label: "& Presencial" },
+                { num: "Contagem", label: "Presencial & Online" },
                 { num: "Adultos", label: "& Adolescentes" },
               ].map((stat) => (
                 <div key={stat.num}>

@@ -29,8 +29,21 @@ export function Footer() {
               lineHeight: 1.75,
               maxWidth: 260,
             }}>
-              Psicoterapia baseada em evidências para quem busca transformação real com fundamento científico.
+              Psicólogo em Contagem – MG. Psicoterapia baseada em evidências, presencial e online.
             </p>
+            <address style={{
+              fontFamily: "'DM Sans', sans-serif",
+              fontStyle: "normal",
+              fontSize: "0.85rem",
+              color: "#B8D4E3",
+              lineHeight: 1.7,
+              marginTop: "1rem",
+              maxWidth: 260,
+            }}>
+              Av. João César de Oliveira, 1632<br />
+              Eldorado, Contagem – MG<br />
+              CEP 32310-000
+            </address>
           </div>
 
           {/* Links */}

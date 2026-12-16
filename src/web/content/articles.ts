@@ -23,6 +23,248 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "como-escolher-psicologo-em-contagem",
+    title: "Como escolher um psicólogo em Contagem: 7 pontos para observar",
+    description:
+      "Vai começar terapia em Contagem ou BH? Veja como conferir o registro no CRP, a abordagem, o formato do atendimento e o que perguntar no primeiro contato.",
+    date: "2026-12-16",
+    readingMinutes: 6,
+    tags: ["Psicoterapia", "Contagem"],
+    content: `
+Decidir começar terapia já é um passo importante. Logo depois vem a dúvida: **como escolher o psicólogo certo?** Em Contagem e na região metropolitana de BH há muitos profissionais, e nem sempre é fácil saber por onde começar.
+
+Neste artigo, listo sete pontos práticos para ajudar na escolha, seja qual for o profissional que você procurar.
+
+## 1. Confira o registro no Conselho (CRP)
+
+Todo psicólogo precisa ter registro ativo no Conselho Regional de Psicologia. Em Minas Gerais, o número começa com **CRP 04**. Você pode confirmar o registro no site do Conselho Federal de Psicologia, no Cadastro Nacional de Psicólogos (cadastro.cfp.org.br).
+
+Desconfie de quem não informa o CRP ou se apresenta como "terapeuta" sem formação em Psicologia, principalmente se a pessoa promete resultados rápidos.
+
+## 2. Entenda a abordagem
+
+Existem várias abordagens em psicologia. Algumas têm mais pesquisas científicas para certas demandas. A **Terapia Cognitivo-Comportamental (TCC)**, por exemplo, é uma das mais estudadas para ansiedade e depressão. Pergunte ao profissional como ele trabalha e o que costuma acontecer nas sessões.
+
+Saiba mais em [O que é Terapia Cognitivo-Comportamental](/artigos/o-que-e-terapia-cognitivo-comportamental).
+
+## 3. Veja se ele atende a sua demanda e a sua faixa etária
+
+Alguns psicólogos atendem crianças; outros, adolescentes e adultos; outros, casais. Também vale saber se o profissional tem experiência com o que você está vivendo, como ansiedade, pânico, luto ou dificuldades no trabalho.
+
+## 4. Presencial, online ou os dois
+
+Se você prefere ir ao consultório, a **localização** faz diferença: um lugar fácil de chegar ajuda a manter a frequência das sessões. Para quem mora ou trabalha perto do Eldorado, da Av. João César de Oliveira ou do centro de Contagem, um consultório na região economiza tempo.
+
+Se a rotina é corrida, a terapia online pode ser uma boa opção. Para atender online, o psicólogo precisa ter cadastro no **e-Psi**, sistema do Conselho Federal de Psicologia. Compare os formatos em [Terapia online ou presencial: qual escolher?](/artigos/terapia-online-ou-presencial)
+
+## 5. Pergunte sobre valores, frequência e faltas
+
+É normal perguntar antes de começar:
+
+- qual o valor da sessão e as formas de pagamento;
+- se o atendimento é particular ou por plano de saúde (e se emite recibo para reembolso);
+- qual a frequência sugerida, geralmente semanal no início;
+- como funcionam remarcações e faltas.
+
+Clareza nesses pontos evita desconfortos depois.
+
+## 6. Observe como você se sente na primeira sessão
+
+A relação entre paciente e psicólogo é um dos fatores mais ligados a bons resultados em terapia. Na primeira conversa, observe se você se sentiu ouvido, respeitado e à vontade para fazer perguntas. Não precisa ser "perfeito" logo de cara, mas você deve sentir que pode confiar.
+
+## 7. Desconfie de promessas
+
+Psicólogos não podem prometer cura nem resultados garantidos, segundo o Código de Ética Profissional. Um bom profissional explica como trabalha, define objetivos com você e acompanha a evolução ao longo do processo.
+
+> Se depois de algumas sessões você sentir que não houve conexão, tudo bem conversar sobre isso ou procurar outro profissional. Isso faz parte do cuidado com você.
+
+## Atendimento no Eldorado, em Contagem
+
+Atendo adolescentes e adultos com Terapia Cognitivo-Comportamental no [consultório do Eldorado](/psicologo-eldorado-contagem), em Contagem – MG, e também [online](/terapia-cognitivo-comportamental-online). Se quiser tirar dúvidas antes de agendar, é só chamar no WhatsApp.
+`,
+  },
+  {
+    slug: "crise-de-panico-o-que-fazer",
+    title: "Crise de pânico: o que fazer na hora e quando buscar ajuda",
+    description:
+      "Entenda o que é uma crise de pânico, o que fazer durante a crise, quando procurar atendimento médico e como a TCC ajuda no tratamento.",
+    date: "2026-12-16",
+    readingMinutes: 6,
+    tags: ["Ansiedade", "Pânico"],
+    content: `
+O coração dispara, falta ar, o peito aperta, vem tontura e uma sensação forte de que algo terrível vai acontecer. Quem já teve uma **crise de pânico** sabe como ela assusta. Muitas pessoas vão parar no pronto-socorro achando que estão tendo um infarto.
+
+Neste artigo, explico o que acontece numa crise, o que pode ajudar na hora e quando buscar acompanhamento.
+
+## O que é uma crise de pânico
+
+É um pico de medo intenso que chega rápido, geralmente em poucos minutos, e vem acompanhado de sintomas físicos como:
+
+- coração acelerado ou batendo forte;
+- falta de ar ou sensação de sufocamento;
+- aperto ou dor no peito;
+- tontura, tremores, suor e formigamento;
+- sensação de irrealidade ou de "estar fora do corpo";
+- medo de morrer, de enlouquecer ou de perder o controle.
+
+A crise é muito desconfortável, mas **costuma passar sozinha em alguns minutos**. O corpo está reagindo como se houvesse um perigo, mesmo quando não há.
+
+> Atenção: dor no peito e falta de ar também podem ter causas médicas. Se for a primeira vez, se os sintomas forem diferentes do habitual ou se houver dúvida, procure atendimento médico (UPA ou pronto-socorro) ou ligue para o SAMU, no 192.
+
+## O que fazer durante a crise
+
+Algumas atitudes podem ajudar a atravessar a crise:
+
+- **Lembre-se do que está acontecendo:** "isso é uma crise de ansiedade, é desconfortável, mas vai passar".
+- **Respire devagar:** solte o ar lentamente, por mais tempo do que você inspira. Não é preciso respirar fundo demais.
+- **Volte a atenção para o ambiente:** observe cinco coisas que você vê, quatro que você pode tocar, três sons ao seu redor.
+- **Não lute contra as sensações:** tentar "expulsar" os sintomas costuma aumentá-los. Deixe que eles venham e passem.
+- **Evite fugir automaticamente do lugar,** se você estiver em segurança. Fugir alivia na hora, mas pode reforçar o medo daquele lugar.
+
+## Quando a crise vira um problema maior
+
+Ter uma crise isolada não significa ter transtorno de pânico. O alerta acende quando:
+
+- as crises se repetem;
+- você passa a viver com **medo de ter uma nova crise**;
+- começa a evitar lugares, como ônibus, metrô, shopping, trânsito ou ficar sozinho;
+- a rotina, o trabalho e a vida social ficam limitados.
+
+Nesses casos, vale procurar um psicólogo e, quando indicado, uma avaliação psiquiátrica.
+
+## Como a TCC ajuda no pânico
+
+A **Terapia Cognitivo-Comportamental** é uma das abordagens mais estudadas para o transtorno de pânico. No tratamento, trabalhamos para:
+
+- entender o ciclo do pânico: sensação no corpo → interpretação catastrófica → mais medo → mais sintomas;
+- aprender a reinterpretar as sensações físicas;
+- enfrentar aos poucos, e de forma planejada, as sensações e os lugares que passaram a ser evitados;
+- prevenir recaídas.
+
+Cada plano é construído com a pessoa, no ritmo dela. Leia também [Ansiedade: quando é hora de procurar um psicólogo?](/artigos/ansiedade-quando-procurar-psicologo)
+
+## Atendimento em Contagem e online
+
+Atendo pessoas com crises de pânico e outros quadros de ansiedade no Eldorado, em Contagem – MG, e online. Conheça a página de [terapia para ansiedade em Contagem](/terapia-para-ansiedade-contagem) ou chame no WhatsApp para tirar dúvidas.
+`,
+  },
+  {
+    slug: "depressao-sinais-e-tratamento",
+    title: "Depressão: sinais, mitos e como a terapia pode ajudar",
+    description:
+      "Tristeza que não passa, desânimo e falta de prazer? Conheça os sinais da depressão, os mitos mais comuns e como a TCC ajuda no tratamento.",
+    date: "2026-12-16",
+    readingMinutes: 6,
+    tags: ["Depressão", "Saúde mental"],
+    content: `
+Todo mundo tem dias tristes. A depressão é diferente: ela **dura semanas, pesa no corpo e na mente e tira a vontade de fazer até o que antes dava prazer**. Por ser tão comum, ainda é cercada de mitos que atrasam a busca por ajuda.
+
+## Sinais mais comuns
+
+Os sinais variam de pessoa para pessoa, mas alguns são frequentes:
+
+- tristeza ou sensação de vazio na maior parte do dia;
+- perda de interesse ou prazer em atividades de que gostava;
+- cansaço e falta de energia, mesmo sem esforço;
+- alterações no sono (insônia ou sono em excesso) e no apetite;
+- dificuldade de concentração e de tomar decisões;
+- sentimento de culpa ou de não ter valor;
+- isolamento de amigos e familiares;
+- irritabilidade, especialmente em adolescentes.
+
+Quando vários desses sinais aparecem juntos por **duas semanas ou mais** e atrapalham a rotina, é hora de procurar avaliação profissional.
+
+## Mitos sobre a depressão
+
+### "É falta de força de vontade"
+
+Não é. A depressão envolve fatores biológicos, psicológicos e sociais. Dizer para alguém "reagir" costuma aumentar a culpa, e não ajuda.
+
+### "Depressão é só tristeza"
+
+A tristeza é um dos sinais, mas não o único. Muitas pessoas relatam mais cansaço, irritação e falta de vontade do que tristeza propriamente.
+
+### "Se eu tenho motivos para estar feliz, não posso estar deprimido"
+
+A depressão pode acontecer com qualquer pessoa, mesmo quando "está tudo bem" por fora.
+
+### "Terapia é só desabafar"
+
+Desabafar ajuda, mas a psicoterapia vai além: tem objetivos, estratégias e acompanhamento da evolução.
+
+## Como a TCC ajuda na depressão
+
+A **Terapia Cognitivo-Comportamental** é uma das abordagens com mais evidências para depressão. Alguns caminhos trabalhados:
+
+- **Ativação comportamental:** retomar aos poucos atividades que trazem sentido e prazer, quebrando o ciclo de inatividade e desânimo;
+- **Reestruturação cognitiva:** identificar pensamentos muito negativos sobre si, o mundo e o futuro, e avaliá-los de forma mais realista;
+- **Resolução de problemas:** lidar de forma prática com as situações que pesam no dia a dia;
+- **Prevenção de recaídas:** reconhecer sinais de alerta e saber o que fazer.
+
+Em alguns casos, a combinação de psicoterapia com medicação, indicada por um psiquiatra, é o caminho mais adequado. Posso orientar essa busca quando fizer sentido.
+
+> Se você estiver pensando em se machucar ou em tirar a própria vida, procure ajuda agora: CVV, ligação gratuita no 188 (24 horas) ou cvv.org.br. Em emergências, ligue para o SAMU, no 192, ou vá a uma UPA.
+
+## Atendimento em Contagem e online
+
+Atendo adolescentes e adultos no [consultório do Eldorado, em Contagem – MG](/psicologo-eldorado-contagem), e também por [terapia online](/terapia-cognitivo-comportamental-online). Se você se reconheceu neste texto, pode me chamar no WhatsApp para conversarmos.
+`,
+  },
+  {
+    slug: "burnout-sinais-de-esgotamento",
+    title: "Burnout: sinais de esgotamento no trabalho e o que fazer",
+    description:
+      "Cansaço que não passa, distanciamento do trabalho e sensação de ineficácia. Veja os sinais de burnout e como a psicoterapia ajuda na recuperação.",
+    date: "2026-12-16",
+    readingMinutes: 5,
+    tags: ["Burnout", "Trabalho"],
+    content: `
+Acordar já cansado, sentir aperto só de pensar no trabalho, não conseguir desligar no fim de semana. Para muita gente em Contagem e na região metropolitana de BH, a rotina inclui longas jornadas, trânsito e pouco tempo para descanso. Quando esse desgaste vira algo constante, pode ser **burnout**.
+
+## O que é burnout
+
+O burnout, ou síndrome do esgotamento profissional, é reconhecido pela Organização Mundial da Saúde como um fenômeno ligado ao **estresse crônico no trabalho que não foi bem administrado**. Ele costuma ter três características:
+
+- **exaustão:** cansaço físico e emocional que não melhora com descanso;
+- **distanciamento:** cinismo, irritação ou indiferença em relação ao trabalho;
+- **sensação de ineficácia:** sentir que nada do que faz é suficiente.
+
+## Sinais de alerta
+
+- dificuldade para dormir ou sono que não descansa;
+- dores de cabeça, tensão muscular e problemas digestivos frequentes;
+- irritabilidade com colegas, clientes ou família;
+- esquecimentos e dificuldade de concentração;
+- vontade de faltar ou medo do domingo à noite;
+- uso maior de álcool, comida ou telas para "aliviar";
+- sensação de que não há saída.
+
+Os sinais podem se parecer com os de ansiedade e depressão, e às vezes aparecem juntos. Por isso, uma avaliação profissional ajuda a entender o que está acontecendo.
+
+## O que fazer
+
+- **Leve os sinais a sério:** o esgotamento tende a piorar quando é ignorado.
+- **Converse com um profissional de saúde:** psicólogo e, quando necessário, médico ou psiquiatra, que podem avaliar inclusive a necessidade de afastamento.
+- **Reveja limites possíveis:** pausas, horários, demandas e o que está ao seu alcance mudar.
+- **Recupere o básico:** sono, alimentação, movimento e tempo com pessoas importantes.
+
+## Como a psicoterapia ajuda
+
+Na **Terapia Cognitivo-Comportamental**, trabalhamos para:
+
+- identificar o que está sobrecarregando você e o que mantém o ciclo de esgotamento;
+- lidar com o perfeccionismo, a autocobrança e a dificuldade de dizer "não";
+- desenvolver estratégias de manejo do estresse e de organização;
+- planejar, com cuidado, a volta à rotina ou mudanças de carreira, quando for o caso.
+
+> O objetivo não é apenas "aguentar mais", e sim construir uma relação mais sustentável com o trabalho.
+
+## Atendimento em Contagem e online
+
+Atendo adultos com esgotamento e estresse no trabalho no Eldorado, em Contagem – MG, e também [online](/terapia-cognitivo-comportamental-online), opção prática para quem tem a agenda cheia. Chame no WhatsApp para tirar dúvidas ou agendar.
+`,
+  },
+  {
     slug: "ansiedade-quando-procurar-psicologo",
     title: "Ansiedade: quando é hora de procurar um psicólogo?",
     description:

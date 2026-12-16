@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://psicaioaugusto.com.br/artigos</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -43,6 +43,26 @@
   <url>
     <loc>https://psicaioaugusto.com.br/artigos/terapia-online-ou-presencial</loc>
     <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://psicaioaugusto.com.br/artigos/como-escolher-psicologo-em-contagem</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://psicaioaugusto.com.br/artigos/crise-de-panico-o-que-fazer</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://psicaioaugusto.com.br/artigos/depressao-sinais-e-tratamento</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://psicaioaugusto.com.br/artigos/burnout-sinais-de-esgotamento</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>

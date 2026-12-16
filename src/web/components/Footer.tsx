@@ -1,4 +1,5 @@
 import { BrainLogo } from "./BrainLogo";
+import { services } from "../content/services";
 
 export function Footer() {
   return (
@@ -72,6 +73,21 @@ export function Footer() {
                 onMouseLeave={(e) => { e.currentTarget.style.color = "#B8D4E3"; }}
               >
                 {link.label}
+              </a>
+            ))}
+          </div>
+
+          {/* Services */}
+          <div style={{ flex: "0 1 220px" }}>
+            <div style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "0.8rem", color: "#7BAFC9", fontWeight: 500, letterSpacing: "0.15em", textTransform: "uppercase", marginBottom: "1.25rem" }}>
+              Atendimentos
+            </div>
+            {services.map((s) => (
+              <a key={s.slug} href={`/${s.slug}`} style={{ display: "block", fontFamily: "'DM Sans', sans-serif", fontSize: "0.9rem", color: "#B8D4E3", textDecoration: "none", marginBottom: "0.6rem" }}
+                onMouseEnter={(e) => { e.currentTarget.style.color = "#fff"; }}
+                onMouseLeave={(e) => { e.currentTarget.style.color = "#B8D4E3"; }}
+              >
+                {s.menuLabel}
               </a>
             ))}
           </div>

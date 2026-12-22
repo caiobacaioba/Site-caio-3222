@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import { BrainLogo } from "./BrainLogo";
 
 // Links start with "/" so they also work from the article pages.
@@ -12,14 +12,7 @@ const navLinks = [
 ];
 
 export function Navbar() {
-  const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
-
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 40);
-    window.addEventListener("scroll", onScroll);
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
 
   return (
     <nav
@@ -29,14 +22,12 @@ export function Navbar() {
         left: 0,
         right: 0,
         zIndex: 100,
-        transition: "all 0.4s ease",
-        background: scrolled ? "rgba(255,255,255,0.95)" : "transparent",
-        backdropFilter: scrolled ? "blur(12px)" : "none",
-        borderBottom: scrolled ? "1px solid #d0e4ef" : "none",
+        background: "#fff",
+        borderBottom: "1px solid #d0e4ef",
         padding: "0 1.5rem",
       }}
     >
-      <div style={{ maxWidth: 1200, margin: "0 auto", display: "flex", alignItems: "center", justifyContent: "space-between", height: 72 }}>
+      <div style={{ maxWidth: 1160, margin: "0 auto", display: "flex", alignItems: "center", justifyContent: "space-between", height: 72 }}>
         {/* Logo */}
         <a href="/" style={{ display: "flex", alignItems: "center", gap: "0.75rem", textDecoration: "none" }}>
           <BrainLogo size={44} />
@@ -44,7 +35,7 @@ export function Navbar() {
             <div style={{ fontFamily: "'Playfair Display', serif", fontWeight: 600, fontSize: "1rem", color: "#1B3A6B", lineHeight: 1.2 }}>
               Caio Augusto
             </div>
-            <div style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "0.7rem", color: "#7BAFC9", letterSpacing: "0.1em", textTransform: "uppercase" }}>
+            <div style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "0.875rem", color: "#2F6A8A" }}>
               Psicólogo
             </div>
           </div>
@@ -58,7 +49,7 @@ export function Navbar() {
               href={link.href}
               style={{
                 fontFamily: "'DM Sans', sans-serif",
-                fontSize: "0.9rem",
+                fontSize: "0.95rem",
                 color: "#334155",
                 textDecoration: "none",
                 fontWeight: 500,
@@ -96,6 +87,9 @@ export function Navbar() {
         {/* Mobile hamburger */}
         <button
           className="show-mobile"
+          type="button"
+          aria-label={menuOpen ? "Fechar menu" : "Abrir menu"}
+          aria-expanded={menuOpen}
           onClick={() => setMenuOpen(!menuOpen)}
           style={{ background: "none", border: "none", cursor: "pointer", padding: "0.5rem" }}
         >

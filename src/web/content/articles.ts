@@ -55,7 +55,7 @@ Alguns psicólogos atendem crianças; outros, adolescentes e adultos; outros, ca
 
 Se você prefere ir ao consultório, a **localização** faz diferença: um lugar fácil de chegar ajuda a manter a frequência das sessões. Para quem mora ou trabalha perto do Eldorado, da Av. João César de Oliveira ou do centro de Contagem, um consultório na região economiza tempo.
 
-Se a rotina é corrida, a terapia online pode ser uma boa opção. Para atender online, o psicólogo precisa ter cadastro no **e-Psi**, sistema do Conselho Federal de Psicologia. Compare os formatos em [Terapia online ou presencial: qual escolher?](/artigos/terapia-online-ou-presencial)
+Se a rotina é corrida, a terapia online pode ser uma boa opção. O atendimento online segue as mesmas normas éticas do Conselho Federal de Psicologia que o presencial, inclusive o sigilo. Compare os formatos em [Terapia online ou presencial: qual escolher?](/artigos/terapia-online-ou-presencial)
 
 ## 5. Pergunte sobre valores, frequência e faltas
 

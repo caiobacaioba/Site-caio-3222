@@ -18,9 +18,8 @@ export type Service = {
   menuLabel: string;     // nome curto usado no rodapé e nos links entre páginas
   seoTitle: string;      // título que aparece no Google (até ~60 caracteres)
   description: string;   // resumo que aparece no Google (até ~155 caracteres)
-  eyebrow: string;       // etiqueta acima do título
   h1: string;            // título principal da página
-  h1Accent: string;      // parte do título em itálico azul-claro
+  h1Accent: string;      // fim do título (ex.: a cidade)
   lead: string;          // parágrafo de abertura
   facts: { label: string; value: string }[];
   content: string;
@@ -41,7 +40,6 @@ export const services: Service[] = [
     seoTitle: "Terapia para Ansiedade em Contagem – MG | TCC | Caio Augusto",
     description:
       "Psicólogo em Contagem (Eldorado) com Terapia Cognitivo-Comportamental para ansiedade, pânico e preocupação excessiva. Presencial e online.",
-    eyebrow: "Ansiedade · Contagem – MG",
     h1: "Terapia para ansiedade em",
     h1Accent: "Contagem",
     lead:
@@ -122,7 +120,6 @@ O consultório fica na Av. João César de Oliveira, 1632, no Eldorado, em Conta
     seoTitle: "TCC Online: Terapia Cognitivo-Comportamental | Caio Augusto",
     description:
       "Terapia Cognitivo-Comportamental online por videochamada, com sigilo e horário marcado. Psicólogo Caio Augusto Ferreira, CRP 04/79361.",
-    eyebrow: "Terapia online · Todo o Brasil",
     h1: "Terapia Cognitivo-Comportamental",
     h1Accent: "online",
     lead:
@@ -198,7 +195,6 @@ Compare os formatos em [Terapia online ou presencial: qual escolher?](/artigos/t
     seoTitle: "Psicólogo no Eldorado, Contagem – MG | Adultos e Adolescentes",
     description:
       "Consultório de psicologia no Eldorado, em Contagem – MG. Psicoterapia para adultos e adolescentes com Terapia Cognitivo-Comportamental.",
-    eyebrow: "Eldorado · Contagem – MG",
     h1: "Psicólogo para adultos e adolescentes no",
     h1Accent: "Eldorado",
     lead:

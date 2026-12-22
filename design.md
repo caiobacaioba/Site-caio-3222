@@ -1,40 +1,37 @@
-# Design System — Caio Augusto Ferreira, Psicólogo
+# Guia visual: Caio Augusto Ferreira, psicólogo
 
-## Identidade Visual
-Baseada no cartão: fundo azul claro suave, detalhes em azul escuro navy. Cérebro tecnológico como logo central.
-Sensação: tecnologia + saúde mental, modernidade, elegância, acolhimento.
+## Ideia
+Cores chapadas, título grande e foto de verdade. O desenho entra quando explica alguma coisa.
+Referências do cartão: azul-claro, azul-marinho e o cérebro como logo pequeno (menu e rodapé).
 
 ## Cores
-- `--blue-light: #B8D4E3` — fundo primário, hero, seções alternadas
-- `--blue-mid: #7BAFC9` — bordas, separadores, elementos decorativos
-- `--blue-dark: #1B3A6B` — títulos, textos principais, logo, CTAs
-- `--blue-deep: #0F2547` — hover states, destaques
-- `--white: #FFFFFF` — seções limpas, cards
-- `--off-white: #F4F8FB` — fundo de seções alternadas
-- `--text-body: #334155` — texto corrido
-- `--text-muted: #64748B` — legendas, subtítulos
+- `#1B3A6B` marinho: botões, links, blocos escuros
+- `#0F2547` marinho profundo: títulos e rodapé
+- `#B8D4E3` azul-claro: blocos cheios
+- `#DAEAF5` gelo: abertura e seções alternadas
+- `#F4F8FB` névoa: seções alternadas
+- `#FFFFFF` branco
+- `#334155` texto corrido; `#475569` texto secundário
+- `#2F6A8A` texto azul médio (só sobre branco, névoa e gelo)
+- `#A9C6D8` linhas finas
+
+Não usar `#7BAFC9` em texto: o contraste é baixo demais para ler.
 
 ## Tipografia
-- Display/Títulos: `Playfair Display` (Google Fonts) — elegância, autoridade
-- Corpo/UI: `DM Sans` (Google Fonts) — moderno, legível, acessível
-- Hierarquia: h1 3.5–4.5rem, h2 2.5rem, h3 1.5rem, body 1rem, line-height 1.7
+- Títulos: `Playfair Display` 700. h1 até 5rem, h2 até 3.4rem, h3 perto de 1.5rem
+- Texto: `DM Sans`, no mínimo 0.875rem, corpo perto de 1.06rem, linha até 65 caracteres
+- Destaque por tamanho, peso ou posição, sem palavra em itálico colorido
 
-## Espaçamento
-- Seções: padding vertical 6–8rem
-- Containers: max-width 1200px, padding horizontal 1.5rem
-- Cards: padding 2rem, border-radius 1.5rem
+## Espaço e composição
+- Largura máxima 1160px, margens laterais 1.5rem
+- Informações em linhas separadas por fio fino, sem grade de cartões iguais
+- Foto com corte reto, sem degradê
+- Botões chapados, com pelo menos 52px de altura
 
-## Estilo
-- Minimalista sofisticado
-- Bordas arredondadas generosas
-- Sombras suaves (box-shadow com azul)
-- Animações de entrada suaves (fade + translateY)
-- Espaço em branco generoso
-- Sem gradients agressivos — usar azul claro flat
-- Ícones SVG minimalistas, stroke style
-
-## Anti-patterns
-- Sem roxo, sem verde
-- Sem cards genéricos quadrados
-- Sem aparência de clínica comum
-- Sem fontes Inter/Roboto
+## Evitar
+- Etiqueta pequena em maiúsculas acima do título
+- Textura de pontinhos, degradê e sombra decorativa
+- Ícone, título e texto repetidos em cartões idênticos
+- Setas, X e emojis digitados como ícone (usar SVG)
+- Animação de entrada nas seções
+- Roxo, verde e fontes Inter/Roboto

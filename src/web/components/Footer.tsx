@@ -8,7 +8,7 @@ export function Footer() {
       padding: "4rem 1.5rem 2rem",
       color: "#B8D4E3",
     }}>
-      <div style={{ maxWidth: 1200, margin: "0 auto" }}>
+      <div style={{ maxWidth: 1160, margin: "0 auto" }}>
         <div style={{ display: "flex", gap: "4rem", flexWrap: "wrap", marginBottom: "3rem", justifyContent: "space-between" }}>
           {/* Brand */}
           <div style={{ flex: "0 1 280px" }}>
@@ -18,7 +18,7 @@ export function Footer() {
                 <div style={{ fontFamily: "'Playfair Display', serif", fontWeight: 600, fontSize: "1rem", color: "#fff", lineHeight: 1.2 }}>
                   Caio Augusto Ferreira
                 </div>
-                <div style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "0.7rem", color: "#7BAFC9", letterSpacing: "0.1em", textTransform: "uppercase" }}>
+                <div style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "0.875rem", color: "#B8D4E3" }}>
                   Psicólogo
                 </div>
               </div>
@@ -26,7 +26,7 @@ export function Footer() {
             <p style={{
               fontFamily: "'DM Sans', sans-serif",
               fontSize: "0.9rem",
-              color: "#7BAFC9",
+              color: "#B8D4E3",
               lineHeight: 1.75,
               maxWidth: 260,
             }}>
@@ -49,7 +49,7 @@ export function Footer() {
 
           {/* Links */}
           <div style={{ flex: "0 1 180px" }}>
-            <div style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "0.8rem", color: "#7BAFC9", fontWeight: 500, letterSpacing: "0.15em", textTransform: "uppercase", marginBottom: "1.25rem" }}>
+            <div style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "1rem", color: "#fff", fontWeight: 600, marginBottom: "1rem" }}>
               Navegação
             </div>
             {[
@@ -79,7 +79,7 @@ export function Footer() {
 
           {/* Services */}
           <div style={{ flex: "0 1 220px" }}>
-            <div style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "0.8rem", color: "#7BAFC9", fontWeight: 500, letterSpacing: "0.15em", textTransform: "uppercase", marginBottom: "1.25rem" }}>
+            <div style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "1rem", color: "#fff", fontWeight: 600, marginBottom: "1rem" }}>
               Atendimentos
             </div>
             {services.map((s) => (
@@ -94,7 +94,7 @@ export function Footer() {
 
           {/* Contact info */}
           <div style={{ flex: "0 1 240px" }}>
-            <div style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "0.8rem", color: "#7BAFC9", fontWeight: 500, letterSpacing: "0.15em", textTransform: "uppercase", marginBottom: "1.25rem" }}>
+            <div style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "1rem", color: "#fff", fontWeight: 600, marginBottom: "1rem" }}>
               Contato
             </div>
             {[
@@ -153,11 +153,11 @@ export function Footer() {
           flexWrap: "wrap",
           gap: "1rem",
         }}>
-          <span style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "0.8rem", color: "#7BAFC9" }}>
-            © {new Date().getFullYear()} Caio Augusto Ferreira — Psicólogo. Todos os direitos reservados.
+          <span style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "0.875rem", color: "#B8D4E3" }}>
+            © {new Date().getFullYear()} Caio Augusto Ferreira, psicólogo. Todos os direitos reservados.
           </span>
-          <span style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "0.8rem", color: "#7BAFC9" }}>
-            CRP 04/79361 · Psicologia Baseada em Evidências
+          <span style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "0.875rem", color: "#B8D4E3" }}>
+            CRP 04/79361
           </span>
         </div>
       </div>

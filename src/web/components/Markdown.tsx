@@ -43,14 +43,14 @@ export function Markdown({ source }: { source: string }) {
       {blocks.map((block, i) => {
         const b = block.trim();
         if (b.startsWith("### ")) {
-          return <h3 key={i} style={{ fontFamily: "'Playfair Display', serif", color: "#1B3A6B", fontSize: "1.3rem", margin: "2rem 0 0.75rem" }}>{inline(b.slice(4))}</h3>;
+          return <h3 key={i} style={{ fontFamily: "'Playfair Display', serif", color: "#0F2547", fontSize: "1.3rem", margin: "2rem 0 0.75rem" }}>{inline(b.slice(4))}</h3>;
         }
         if (b.startsWith("## ")) {
-          return <h2 key={i} style={{ fontFamily: "'Playfair Display', serif", color: "#1B3A6B", fontSize: "1.65rem", margin: "2.5rem 0 1rem" }}>{inline(b.slice(3))}</h2>;
+          return <h2 key={i} style={{ fontFamily: "'Playfair Display', serif", color: "#0F2547", fontSize: "1.65rem", margin: "2.5rem 0 1rem" }}>{inline(b.slice(3))}</h2>;
         }
         if (b.startsWith("> ")) {
           return (
-            <blockquote key={i} style={{ ...text, margin: "1.75rem 0", padding: "1.25rem 1.5rem", background: "#F4F8FB", borderLeft: "4px solid #7BAFC9", borderRadius: "0 1rem 1rem 0" }}>
+            <blockquote key={i} style={{ ...text, margin: "1.75rem 0", padding: "1.25rem 1.5rem", background: "#DAEAF5", borderRadius: "0.75rem" }}>
               {inline(b.split("\n").map((l) => l.replace(/^>\s?/, "")).join(" "))}
             </blockquote>
           );

@@ -1,77 +1,22 @@
-import { useEffect } from "react";
+import { useMemo } from "react";
 import { Link, useParams } from "wouter";
 import { Navbar } from "../components/Navbar";
 import { Footer } from "../components/Footer";
 import { Markdown } from "../components/Markdown";
 import { ArticleCard } from "../components/ArticleCard";
-import { articles, getArticle, formatDate } from "../content/articles";
-import { applyPageMeta, SITE_URL } from "../lib/seo";
-
-const AUTHOR = {
-  "@type": "Person",
-  name: "Caio Augusto Ferreira",
-  jobTitle: "Psicólogo (CRP 04/79361)",
-  url: `${SITE_URL}/`,
-};
+import { articles, getArticle, formatDate, type Article } from "../content/articles";
+import { articleMeta } from "../lib/pages";
+import { usePageMeta } from "../lib/seo";
+import NotFound from "./not-found";
 
 export default function ArticlePage() {
   const { slug } = useParams<{ slug: string }>();
   const article = getArticle(slug);
+  return article ? <ArticleView article={article} /> : <NotFound />;
+}
 
-  useEffect(() => {
-    window.scrollTo(0, 0);
-    if (!article) {
-      applyPageMeta({ title: "Artigo não encontrado | Psicólogo Caio Augusto", description: "Este artigo não existe ou mudou de endereço.", path: `/artigos/${slug}` });
-      return;
-    }
-    const url = `${SITE_URL}/artigos/${article.slug}`;
-    applyPageMeta({
-      title: `${article.title} | Psicólogo Caio Augusto`,
-      description: article.description,
-      path: `/artigos/${article.slug}`,
-      type: "article",
-      jsonLd: {
-        "@context": "https://schema.org",
-        "@graph": [
-          {
-            "@type": "BlogPosting",
-            headline: article.title,
-            description: article.description,
-            datePublished: article.date,
-            dateModified: article.date,
-            inLanguage: "pt-BR",
-            mainEntityOfPage: url,
-            url,
-            image: `${SITE_URL}/og-image.png`,
-            author: AUTHOR,
-            publisher: AUTHOR,
-            keywords: article.tags.join(", "),
-          },
-          {
-            "@type": "BreadcrumbList",
-            itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Início", item: `${SITE_URL}/` },
-              { "@type": "ListItem", position: 2, name: "Artigos", item: `${SITE_URL}/artigos` },
-              { "@type": "ListItem", position: 3, name: article.title, item: url },
-            ],
-          },
-        ],
-      },
-    });
-  }, [article, slug]);
-
-  if (!article) {
-    return (
-      <>
-        <Navbar />
-        <main style={{ minHeight: "70vh", padding: "10rem 1.5rem 6rem", textAlign: "center" }}>
-          <h1 style={{ fontFamily: "'Playfair Display', serif", fontSize: "2rem", color: "#0F2547", marginBottom: "1rem" }}>Artigo não encontrado</h1>
-          <Link href="/artigos" style={{ fontFamily: "'DM Sans', sans-serif", color: "#1B3A6B", textDecoration: "underline" }}>Ver todos os artigos</Link>
-        </main>
-        <Footer />
-      </>
-    );
-  }
+function ArticleView({ article }: { article: Article }) {
+  usePageMeta(useMemo(() => articleMeta(article), [article]), { scrollTop: true });
 
   const related = articles.filter((a) => a.slug !== article.slug).slice(0, 2);
   const small = { fontFamily: "'DM Sans', sans-serif", fontSize: "0.95rem", color: "#475569" };

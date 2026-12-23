@@ -1,4 +1,3 @@
-import { useEffect } from "react";
 import { Navbar } from "../components/Navbar";
 import { Footer } from "../components/Footer";
 import { Markdown } from "../components/Markdown";
@@ -6,29 +5,14 @@ import { ArticleCard } from "../components/ArticleCard";
 import { Pergunta } from "../components/Pergunta";
 import { services, type Service } from "../content/services";
 import { articles } from "../content/articles";
-import { applyPageMeta, SITE_URL } from "../lib/seo";
+import { serviceMeta } from "../lib/pages";
+import { usePageMeta } from "../lib/seo";
 
 const WHATSAPP = "https://wa.me/5531998879744";
 const AGENDA = "https://calendar.app.google/cN7tgHSpYenPhZpm8";
 const MAPS = "https://maps.google.com/?cid=10615445199307685573";
 const sans = "'DM Sans', sans-serif";
 const serif = "'Playfair Display', serif";
-
-const PROVIDER = {
-  "@type": ["Psychologist", "MedicalBusiness"],
-  "@id": `${SITE_URL}/#consultorio`,
-  name: "Caio Augusto Ferreira – Psicólogo",
-  url: `${SITE_URL}/`,
-  telephone: "+55-31-99887-9744",
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "Av. João César de Oliveira, 1632",
-    addressLocality: "Contagem",
-    addressRegion: "MG",
-    postalCode: "32310-000",
-    addressCountry: "BR",
-  },
-};
 
 function whatsappFor(s: Service) {
   const msg = `Olá, Caio! Vi a página "${s.menuLabel}" no seu site e gostaria de saber sobre horários.`;
@@ -51,41 +35,9 @@ function Buttons({ s, dark }: { s: Service; dark?: boolean }) {
 }
 
 export function makeServicePage(s: Service) {
+  const meta = serviceMeta(s);
   return function ServicePage() {
-    useEffect(() => {
-      window.scrollTo(0, 0);
-      const url = `${SITE_URL}/${s.slug}`;
-      applyPageMeta({
-        title: s.seoTitle,
-        description: s.description,
-        path: `/${s.slug}`,
-        jsonLd: {
-          "@context": "https://schema.org",
-          "@graph": [
-            {
-              "@type": "Service",
-              name: `${s.h1} ${s.h1Accent}`,
-              serviceType: s.serviceType,
-              description: s.description,
-              url,
-              provider: PROVIDER,
-              areaServed: s.areaServed.map((name) => ({ "@type": "Place", name })),
-            },
-            {
-              "@type": "FAQPage",
-              mainEntity: s.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
-            },
-            {
-              "@type": "BreadcrumbList",
-              itemListElement: [
-                { "@type": "ListItem", position: 1, name: "Início", item: `${SITE_URL}/` },
-                { "@type": "ListItem", position: 2, name: s.menuLabel, item: url },
-              ],
-            },
-          ],
-        },
-      });
-    }, []);
+    usePageMeta(meta, { scrollTop: true });
 
     const related = s.relatedArticles.map((slug) => articles.find((a) => a.slug === slug)).filter((a) => !!a);
     const others = services.filter((o) => o.slug !== s.slug);

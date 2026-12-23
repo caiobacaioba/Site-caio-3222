@@ -8,7 +8,7 @@
  *   **negrito**  *itálico*    [texto do link](https://...)
  * Deixe uma linha em branco entre parágrafos.
  *
- * Depois de publicar, adicione o endereço do artigo em public/sitemap.xml.
+ * A página do artigo e o endereço no sitemap.xml são criados sozinhos na publicação.
  */
 
 export type Article = {

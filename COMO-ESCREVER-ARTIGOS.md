@@ -76,10 +76,11 @@ Link para outro artigo: [texto do link](/artigos/o-que-e-terapia-cognitivo-compo
 
 ## 5. Avisar o Google (opcional, mas recomendado)
 
-1. Abra o arquivo `public/sitemap.xml`, clique no lápis e copie um bloco `<url> ... </url>`
-   de artigo, trocando o endereço e a data. Faça commit.
-2. No Google Search Console, use "Inspeção de URL" com o endereço do artigo e clique em
-   "Solicitar indexação".
+A página do artigo e a lista de endereços do site (`sitemap.xml`) são criadas sozinhas
+na publicação. Não é preciso editar mais nenhum arquivo.
+
+1. No Google Search Console, use "Inspeção de URL" com o endereço do artigo.
+2. Clique em "Solicitar indexação".
 
 ## Dicas de conteúdo
 

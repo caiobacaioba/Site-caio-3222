@@ -9,8 +9,11 @@ import { LatestArticles } from "../components/LatestArticles";
 import { FAQ } from "../components/FAQ";
 import { Contact } from "../components/Contact";
 import { Footer } from "../components/Footer";
+import { homeMeta } from "../lib/pages";
+import { usePageMeta } from "../lib/seo";
 
 export default function Index() {
+  usePageMeta(homeMeta);
   // Coming from another page with a link like "/#contato": scroll once the sections exist.
   useEffect(() => {
     const id = window.location.hash.slice(1);

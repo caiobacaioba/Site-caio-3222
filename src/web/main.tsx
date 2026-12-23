@@ -1,12 +1,19 @@
 import { StrictMode } from "react";
-import { createRoot } from "react-dom/client";
+import { createRoot, hydrateRoot } from "react-dom/client";
 import { Router } from "wouter";
 import "./styles.css";
 import App from "./app.tsx";
-createRoot(document.getElementById("root")!).render(
+
+const root = document.getElementById("root")!;
+const site = (
 	<StrictMode>
 		<Router>
 			<App />
 		</Router>
-	</StrictMode>,
+	</StrictMode>
 );
+
+// No site publicado a página já chega com o texto: o React só assume o que está lá.
+// No modo de desenvolvimento ela chega vazia e é montada aqui.
+if (root.hasChildNodes()) hydrateRoot(root, site);
+else createRoot(root).render(site);

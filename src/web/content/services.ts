@@ -9,8 +9,7 @@
  *   ## Título de seção   ### Subtítulo   - item de lista   > destaque
  *   **negrito**  *itálico*  [texto do link](/endereco)
  *
- * Ao criar uma página nova, adicione o endereço em public/sitemap.xml
- * e a rota em src/web/app.tsx.
+ * A página nova, a rota e o endereço no sitemap.xml são criados sozinhos na publicação.
  */
 
 export type Service = {

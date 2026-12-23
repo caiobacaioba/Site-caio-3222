@@ -2,8 +2,9 @@ export function Hero() {
   return (
     <section id="hero" className="hero">
       <div className="hero-texto">
-        <h1>Caio Augusto Ferreira</h1>
-        <p className="hero-sub">Psicólogo em Contagem – MG</p>
+        <h1>
+          Caio Augusto Ferreira <span className="hero-sub">Psicólogo em Contagem – MG</span>
+        </h1>
         <p className="hero-lead">
           Psicoterapia baseada em evidências para ansiedade, autoestima, relacionamentos e desenvolvimento emocional.
           Atendimento presencial no Eldorado, em Contagem, e online para todo o Brasil.

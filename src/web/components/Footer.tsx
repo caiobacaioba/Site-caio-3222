@@ -1,7 +1,12 @@
+import { useEffect, useState } from "react";
 import { BrainLogo } from "./BrainLogo";
 import { services } from "../content/services";
 
 export function Footer() {
+  // A página é gerada na publicação: o ano certo entra quando ela abre.
+  const [year, setYear] = useState(2026);
+  useEffect(() => setYear(new Date().getFullYear()), []);
+
   return (
     <footer style={{
       background: "#0F2547",
@@ -154,7 +159,7 @@ export function Footer() {
           gap: "1rem",
         }}>
           <span style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "0.875rem", color: "#B8D4E3" }}>
-            © {new Date().getFullYear()} Caio Augusto Ferreira, psicólogo. Todos os direitos reservados.
+            © {year} Caio Augusto Ferreira, psicólogo. Todos os direitos reservados.
           </span>
           <span style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "0.875rem", color: "#B8D4E3" }}>
             CRP 04/79361

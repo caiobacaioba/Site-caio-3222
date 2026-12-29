@@ -112,7 +112,7 @@ export function serviceMeta(s: Service): PageMeta {
       "@graph": [
         {
           "@type": "Service",
-          name: `${s.h1} ${s.h1Accent}`,
+          name: s.nome ?? `${s.h1} ${s.h1Accent}`,
           serviceType: s.serviceType,
           description: s.description,
           url,

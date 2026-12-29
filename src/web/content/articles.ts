@@ -211,7 +211,7 @@ Vale procurar um psicólogo quando:
 
 - os atrasos estão custando trabalho, dinheiro, estudos ou relacionamentos;
 - adiar vem junto com ansiedade forte, desânimo que dura semanas ou insônia;
-- a dificuldade com atenção, prazos e organização acompanha você desde a infância, o que pode indicar uma avaliação para TDAH;
+- a dificuldade com atenção, prazos e organização acompanha você desde a infância, o que pode indicar uma avaliação para [TDAH](/terapia-para-tdah-contagem);
 - você já tentou várias técnicas e o padrão volta.
 
 Atendo adolescentes e adultos com TCC [no Eldorado, em Contagem](/psicologo-eldorado-contagem), e [online](/terapia-cognitivo-comportamental-online). Se quiser entender a abordagem, comece por [o que é a TCC](/artigos/o-que-e-terapia-cognitivo-comportamental).
@@ -317,7 +317,7 @@ Na hora da emoção forte é difícil inventar. Fica mais fácil só abrir e seg
 
 ## Quando procurar um psicólogo
 
-Procure ajuda se as emoções atrapalham o trabalho, os estudos ou as relações com frequência, se você evita cada vez mais situações, se usa álcool ou outras substâncias para aguentar ou se as explosões trazem arrependimento. Na terapia, essas técnicas são escolhidas e treinadas para o seu caso.
+Procure ajuda se as emoções atrapalham o trabalho, os estudos ou as relações com frequência, se você evita cada vez mais situações, se usa álcool ou outras substâncias para aguentar ou se as explosões trazem arrependimento. Na terapia, essas técnicas são escolhidas e treinadas para o seu caso. Veja [como funciona a terapia para desenvolvimento emocional](/terapia-para-desenvolvimento-emocional-contagem).
 
 Atendo adolescentes e adultos [no Eldorado, em Contagem](/psicologo-eldorado-contagem), e [online](/terapia-cognitivo-comportamental-online).
 
@@ -406,7 +406,7 @@ Depois de um término ou de uma briga, o pensamento vem com um kit de comportame
 - a preocupação ocupa a maior parte dos dias, há meses, e é difícil de controlar;
 - ela vem com tensão, cansaço, irritação ou sono ruim;
 - a ruminação acompanha tristeza ou perda de interesse há duas semanas ou mais;
-- os pensamentos são indesejados, assustam e levam você a repetir rituais ou verificações, o que pede uma avaliação para TOC.
+- os pensamentos são indesejados, assustam e levam você a repetir rituais ou verificações, o que pede uma avaliação para [TOC](/terapia-para-toc-contagem).
 
 A TCC tem tratamentos específicos para cada um desses quadros. Conheça a [terapia para ansiedade em Contagem](/terapia-para-ansiedade-contagem) ou o atendimento [online](/terapia-cognitivo-comportamental-online).
 
@@ -739,7 +739,7 @@ A sua ambição pode ficar. O trabalho é escolher onde vale a pena caprichar e 
 - a cobrança se estende ao peso, à comida ou ao corpo, situação que pede avaliação com mais rapidez;
 - a relação com filhos, parceiro ou equipe sofre com o seu padrão.
 
-Atendo adolescentes e adultos [no Eldorado, em Contagem](/psicologo-eldorado-contagem), e [online](/terapia-cognitivo-comportamental-online).
+Veja [como funciona a terapia para autoestima](/terapia-para-autoestima-contagem). Atendo adolescentes e adultos [no Eldorado, em Contagem](/psicologo-eldorado-contagem), e [online](/terapia-cognitivo-comportamental-online).
 
 ## Referências
 
@@ -1023,7 +1023,7 @@ A **Terapia Cognitivo-Comportamental** é uma das abordagens com mais evidência
 - **Resolução de problemas:** lidar de forma prática com as situações que pesam no dia a dia;
 - **Prevenção de recaídas:** reconhecer sinais de alerta e saber o que fazer.
 
-Em alguns casos, a combinação de psicoterapia com medicação, indicada por um psiquiatra, é o caminho mais adequado. Posso orientar essa busca quando fizer sentido.
+Em alguns casos, a combinação de psicoterapia com medicação, indicada por um psiquiatra, é o caminho mais adequado. Posso orientar essa busca quando fizer sentido. Veja, etapa por etapa, [como funciona o tratamento da depressão](/terapia-para-depressao-contagem).
 
 > Se você estiver pensando em se machucar ou em tirar a própria vida, procure ajuda agora: CVV, ligação gratuita no 188 (24 horas) ou cvv.org.br. Em emergências, ligue para o SAMU, no 192, ou vá a uma UPA.
 
@@ -1077,7 +1077,7 @@ Na **Terapia Cognitivo-Comportamental**, trabalhamos para:
 
 - identificar o que está sobrecarregando você e o que mantém o ciclo de esgotamento;
 - lidar com o [perfeccionismo e a autocobrança](/artigos/autocobranca-e-perfeccionismo) e com a dificuldade de [dizer "não"](/artigos/como-dizer-nao);
-- desenvolver estratégias de manejo do estresse e de organização;
+- desenvolver estratégias de [manejo do estresse](/terapia-para-estresse-contagem) e de organização;
 - planejar, com cuidado, a volta à rotina ou mudanças de carreira, quando for o caso.
 
 > O objetivo não é apenas "aguentar mais", e sim construir uma relação mais sustentável com o trabalho.

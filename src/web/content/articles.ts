@@ -1033,7 +1033,8 @@ Se quiser perguntar mais alguma coisa antes de decidir, é só me chamar no What
     description:
       "Entenda o que é uma crise de pânico, o que fazer durante a crise, quando procurar atendimento médico e como a TCC ajuda no tratamento.",
     date: "2026-12-16",
-    readingMinutes: 6,
+    updated: "2026-12-29",
+    readingMinutes: 3,
     tags: ["Ansiedade", "Pânico"],
     related: ["ansiedade-quando-procurar-psicologo", "como-parar-de-pensar-demais", "tecnicas-de-regulacao-emocional"],
     content: `
@@ -1052,7 +1053,7 @@ Neste artigo, explico o que acontece numa crise, o que pode ajudar na hora e qua
 - sensação de irrealidade ou de "estar fora do corpo";
 - medo de morrer, de enlouquecer ou de perder o controle.
 
-A crise é muito desconfortável, mas **costuma passar sozinha em alguns minutos**. O corpo está reagindo como se houvesse um perigo, mesmo quando não há.
+A crise é muito desconfortável, mas **costuma passar sozinha**. Pode durar de alguns minutos a uma hora, às vezes um pouco mais (Instituto Nacional de Saúde Mental dos EUA). O corpo está reagindo como se houvesse um perigo, mesmo quando não há.
 
 > Atenção: dor no peito e falta de ar também podem ter causas médicas. Se for a primeira vez, se os sintomas forem diferentes do habitual ou se houver dúvida, procure atendimento médico (UPA ou pronto-socorro) ou ligue para o SAMU, no 192.
 
@@ -1066,22 +1067,28 @@ Algumas atitudes podem ajudar a atravessar a crise:
 - **Não lute contra as sensações:** tentar "expulsar" os sintomas costuma aumentá-los. Deixe que eles venham e passem.
 - **Evite fugir automaticamente do lugar,** se você estiver em segurança. Fugir alivia na hora, mas pode reforçar o medo daquele lugar.
 
+Essas dicas vêm de técnicas usadas na terapia. Elas não substituem o tratamento quando as crises se repetem.
+
 ## Quando a crise vira um problema maior
 
-Ter uma crise isolada não significa ter transtorno de pânico. O alerta acende quando:
+Ter uma crise isolada não significa ter transtorno de pânico. Em uma pesquisa com 142.949 adultos de 25 países, 13% já tinham tido pelo menos uma crise na vida. Dessas pessoas, cerca de uma em cada oito tinha o transtorno (de Jonge e colegas, 2016).
+
+O alerta acende quando:
 
 - as crises se repetem;
 - você passa a viver com **medo de ter uma nova crise**;
 - começa a evitar lugares, como ônibus, metrô, shopping, trânsito ou ficar sozinho;
 - a rotina, o trabalho e a vida social ficam limitados.
 
-Nesses casos, vale procurar um psicólogo e, quando indicado, uma avaliação psiquiátrica.
+Nesses casos, vale procurar um psicólogo e, quando indicado, uma avaliação psiquiátrica. O tratamento pode incluir psicoterapia, medicamentos ou os dois (Manual MSD).
 
 ## Como a TCC ajuda no pânico
 
-A **Terapia Cognitivo-Comportamental** é uma das abordagens mais estudadas para o transtorno de pânico. No tratamento, trabalhamos para:
+A **Terapia Cognitivo-Comportamental** é uma das abordagens mais estudadas para o transtorno de pânico. Uma análise de 72 estudos, com 4.064 participantes, indica que enfrentar as sensações físicas de forma planejada é uma das partes que mais contribuem para o resultado (Pompoli e colegas, 2018).
 
-- entender o ciclo do pânico: sensação no corpo → interpretação catastrófica → mais medo → mais sintomas;
+No tratamento, trabalhamos para:
+
+- entender o ciclo do pânico: sensação no corpo → interpretação catastrófica → mais medo → mais sintomas (Clark, 1986);
 - aprender a reinterpretar as sensações físicas;
 - enfrentar aos poucos, e de forma planejada, as sensações e os lugares que passaram a ser evitados;
 - prevenir recaídas.
@@ -1091,6 +1098,14 @@ Cada plano é construído com a pessoa, no ritmo dela. Leia também [Ansiedade: 
 ## Atendimento em Contagem e online
 
 Atendo pessoas com crises de pânico e outros quadros de ansiedade no Eldorado, em Contagem – MG, e online. Conheça a página de [terapia para ansiedade em Contagem](/terapia-para-ansiedade-contagem) ou chame no WhatsApp para tirar dúvidas.
+
+## Referências
+
+- Clark, D. M. (1986). [A cognitive approach to panic](https://doi.org/10.1016/0005-7967%2886%2990011-2). *Behaviour Research and Therapy*.
+- de Jonge, P. e colegas (2016). [Cross-national epidemiology of panic disorder and panic attacks](https://doi.org/10.1002/da.22572). *Depression and Anxiety*.
+- Instituto Nacional de Saúde Mental dos EUA (NIMH). [Panic disorder: what you need to know](https://www.nimh.nih.gov/health/publications/panic-disorder-when-fear-overwhelms).
+- Manual MSD, versão saúde para a família. [Ataques de pânico e síndrome do pânico](https://www.msdmanuals.com/pt/casa/dist%C3%BArbios-de-sa%C3%BAde-mental/ansiedade-e-transtornos-relacionados-ao-estresse/ataques-de-p%C3%A2nico-e-s%C3%ADndrome-do-p%C3%A2nico).
+- Pompoli, A. e colegas (2018). [Dismantling cognitive-behaviour therapy for panic disorder](https://doi.org/10.1017/S0033291717003919). *Psychological Medicine*.
 `,
   },
   {
@@ -1099,11 +1114,14 @@ Atendo pessoas com crises de pânico e outros quadros de ansiedade no Eldorado, 
     description:
       "Tristeza que não passa, desânimo e falta de prazer? Conheça os sinais da depressão, os mitos mais comuns e como a TCC ajuda no tratamento.",
     date: "2026-12-16",
-    readingMinutes: 6,
+    updated: "2026-12-29",
+    readingMinutes: 3,
     tags: ["Depressão", "Saúde mental"],
     related: ["insonia-o-que-fazer", "distorcoes-cognitivas", "como-escolher-psicologo-em-contagem"],
     content: `
-Todo mundo tem dias tristes. A depressão é diferente: ela **dura semanas, pesa no corpo e na mente e tira a vontade de fazer até o que antes dava prazer**. Por ser tão comum, ainda é cercada de mitos que atrasam a busca por ajuda.
+Todo mundo tem dias tristes. A depressão é diferente: ela **dura semanas, pesa no corpo e na mente e tira a vontade de fazer até o que antes dava prazer**.
+
+Em 2019, um em cada dez adultos brasileiros disse já ter recebido o diagnóstico (Brito e colegas, 2022). Mesmo tão comum, a depressão ainda é cercada de mitos que atrasam a busca por ajuda.
 
 ## Sinais mais comuns
 
@@ -1118,13 +1136,13 @@ Os sinais variam de pessoa para pessoa, mas alguns são frequentes:
 - isolamento de amigos e familiares;
 - irritabilidade, especialmente em [adolescentes](/psicologo-para-adolescentes-contagem).
 
-Quando vários desses sinais aparecem juntos por **duas semanas ou mais** e atrapalham a rotina, é hora de procurar avaliação profissional.
+Quando vários desses sinais aparecem juntos por **duas semanas ou mais** e atrapalham a rotina, é hora de procurar avaliação profissional (OPAS).
 
 ## Mitos sobre a depressão
 
 ### "É falta de força de vontade"
 
-Não é. A depressão envolve fatores biológicos, psicológicos e sociais. Dizer para alguém "reagir" costuma aumentar a culpa, e não ajuda.
+Não é. A depressão envolve fatores biológicos, psicológicos e sociais (OPAS). Dizer para alguém "reagir" costuma aumentar a culpa, e não ajuda.
 
 ### "Depressão é só tristeza"
 
@@ -1140,20 +1158,30 @@ Desabafar ajuda, mas a psicoterapia vai além: tem objetivos, estratégias e aco
 
 ## Como a TCC ajuda na depressão
 
-A **Terapia Cognitivo-Comportamental** é uma das abordagens com mais evidências para depressão. Alguns caminhos trabalhados:
+A **Terapia Cognitivo-Comportamental** é a psicoterapia mais estudada para depressão. Uma análise de 409 estudos, com 52.702 pacientes, encontrou efeito de moderado a grande em comparação com a lista de espera ou o cuidado habitual (Cuijpers e colegas, 2023).
 
-- **Ativação comportamental:** retomar aos poucos atividades que trazem sentido e prazer, quebrando o ciclo de inatividade e desânimo;
+Alguns caminhos trabalhados:
+
+- **Ativação comportamental:** retomar aos poucos atividades que trazem sentido e prazer, quebrando o ciclo de inatividade e desânimo. Em um estudo com 440 adultos, essa parte sozinha não ficou atrás da TCC completa (Richards e colegas, 2016);
 - **Reestruturação cognitiva:** identificar pensamentos muito negativos sobre si, o mundo e o futuro, e avaliá-los de forma mais realista;
 - **Resolução de problemas:** lidar de forma prática com as situações que pesam no dia a dia;
 - **Prevenção de recaídas:** reconhecer sinais de alerta e saber o que fazer.
 
-Em alguns casos, a combinação de psicoterapia com medicação, indicada por um psiquiatra, é o caminho mais adequado. Posso orientar essa busca quando fizer sentido. Veja, etapa por etapa, [como funciona o tratamento da depressão](/terapia-para-depressao-contagem).
+Em alguns casos, a combinação de psicoterapia com medicação, indicada por um psiquiatra, é o caminho mais adequado. Em 101 estudos, a maioria com depressão moderada a grave, os dois juntos tiveram melhor resposta do que cada um sozinho (Cuijpers e colegas, 2020). Posso orientar essa busca quando fizer sentido. Veja, etapa por etapa, [como funciona o tratamento da depressão](/terapia-para-depressao-contagem).
 
 > Se você estiver pensando em se machucar ou em tirar a própria vida, procure ajuda agora: CVV, ligação gratuita no 188 (24 horas) ou cvv.org.br. Em emergências, ligue para o SAMU, no 192, ou vá a uma UPA.
 
 ## Atendimento em Contagem e online
 
 Atendo adolescentes e adultos no [consultório do Eldorado, em Contagem – MG](/psicologo-eldorado-contagem), e também por [terapia online](/terapia-cognitivo-comportamental-online). Se você se reconheceu neste texto, pode me chamar no WhatsApp para conversarmos.
+
+## Referências
+
+- Brito, V. C. A. e colegas (2022). [Prevalência de depressão autorreferida no Brasil: Pesquisa Nacional de Saúde 2019 e 2013](https://doi.org/10.1590/SS2237-9622202200006.especial). *Epidemiologia e Serviços de Saúde*.
+- Cuijpers, P. e colegas (2020). [A network meta-analysis of the effects of psychotherapies, pharmacotherapies and their combination in the treatment of adult depression](https://doi.org/10.1002/wps.20701). *World Psychiatry*.
+- Cuijpers, P. e colegas (2023). [Cognitive behavior therapy vs. control conditions, other psychotherapies, pharmacotherapies and combined treatment for depression](https://doi.org/10.1002/wps.21069). *World Psychiatry*.
+- Organização Pan-Americana da Saúde (OPAS). [Depressão](https://www.paho.org/pt/topicos/depressao).
+- Richards, D. A. e colegas (2016). [Cost and outcome of behavioural activation versus cognitive behavioural therapy for depression](https://doi.org/10.1016/S0140-6736%2816%2931140-0). *The Lancet*.
 `,
   },
   {
@@ -1162,7 +1190,8 @@ Atendo adolescentes e adultos no [consultório do Eldorado, em Contagem – MG](
     description:
       "Cansaço que não passa, distanciamento do trabalho e sensação de ineficácia. Veja os sinais de burnout e como a psicoterapia ajuda na recuperação.",
     date: "2026-12-16",
-    readingMinutes: 5,
+    updated: "2026-12-29",
+    readingMinutes: 3,
     tags: ["Burnout", "Trabalho"],
     related: ["autocobranca-e-perfeccionismo", "como-dizer-nao", "insonia-o-que-fazer"],
     content: `
@@ -1170,7 +1199,7 @@ Acordar já cansado, sentir aperto só de pensar no trabalho, não conseguir des
 
 ## O que é burnout
 
-O burnout, ou síndrome do esgotamento profissional, é reconhecido pela Organização Mundial da Saúde como um fenômeno ligado ao **estresse crônico no trabalho que não foi bem administrado**. Ele costuma ter três características:
+O burnout, ou síndrome do esgotamento profissional, é reconhecido pela Organização Mundial da Saúde como um fenômeno ligado ao **estresse crônico no trabalho que não foi bem administrado**. O termo vale só para o contexto do trabalho. O burnout tem três características (OPAS, 2019):
 
 - **exaustão:** cansaço físico e emocional que não melhora com descanso;
 - **distanciamento:** cinismo, irritação ou indiferença em relação ao trabalho;
@@ -1186,12 +1215,12 @@ O burnout, ou síndrome do esgotamento profissional, é reconhecido pela Organiz
 - uso maior de álcool, comida ou telas para "aliviar";
 - sensação de que não há saída.
 
-Os sinais podem se parecer com os de ansiedade e depressão, e às vezes aparecem juntos. Por isso, uma avaliação profissional ajuda a entender o que está acontecendo.
+Os sinais podem se parecer com os de ansiedade e depressão, e às vezes aparecem juntos. Uma revisão de estudos encontrou ligação entre os três, mas concluiu que são problemas diferentes (Koutsimani e colegas, 2019). Por isso, uma avaliação profissional ajuda a entender o que está acontecendo.
 
 ## O que fazer
 
-- **Leve os sinais a sério:** o esgotamento tende a piorar quando é ignorado.
-- **Converse com um profissional de saúde:** psicólogo e, quando necessário, médico ou psiquiatra, que podem avaliar inclusive a necessidade de afastamento.
+- **Leve os sinais a sério:** em pesquisas que acompanharam trabalhadores ao longo do tempo, o burnout foi seguido por problemas como insônia, sintomas depressivos, dores e faltas ao trabalho (Salvagioni e colegas, 2017).
+- **Converse com um profissional de saúde:** psicólogo e, quando necessário, médico ou psiquiatra, que podem avaliar inclusive a necessidade de afastamento. No SUS, a Rede de Atenção Psicossocial também oferece esse cuidado (Ministério da Saúde).
 - **Reveja limites possíveis:** pausas, horários, demandas e o que está ao seu alcance mudar.
 - **Recupere o básico:** sono, alimentação, movimento e tempo com pessoas importantes.
 
@@ -1204,11 +1233,24 @@ Na **Terapia Cognitivo-Comportamental**, trabalhamos para:
 - desenvolver estratégias de [manejo do estresse](/terapia-para-estresse-contagem) e de organização;
 - planejar, com cuidado, a volta à rotina ou mudanças de carreira, quando for o caso.
 
+Uma análise de 36 estudos sobre estresse no trabalho encontrou os maiores efeitos nos programas baseados em TCC (Richardson e Rothstein, 2008).
+
+Para quem já está com burnout mais grave, as pesquisas ainda são poucas. Uma revisão de oito estudos viu volta mais rápida ao trabalho, mas sem melhora clara da exaustão. Os programas que funcionaram incluíam conversa com o empregador (Perski e colegas, 2017). Por isso, mudar as condições de trabalho também conta.
+
 > O objetivo não é apenas "aguentar mais", e sim construir uma relação mais sustentável com o trabalho.
 
 ## Atendimento em Contagem e online
 
 Atendo adultos com esgotamento e estresse no trabalho no Eldorado, em Contagem – MG, e também [online](/terapia-cognitivo-comportamental-online), opção prática para quem tem a agenda cheia. Chame no WhatsApp para tirar dúvidas ou agendar.
+
+## Referências
+
+- Koutsimani, P., Montgomery, A. e Georganta, K. (2019). [The relationship between burnout, depression, and anxiety](https://doi.org/10.3389/fpsyg.2019.00284). *Frontiers in Psychology*.
+- Ministério da Saúde. [Síndrome de Burnout](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/sindrome-de-burnout).
+- Organização Pan-Americana da Saúde (OPAS, 2019). [CID: burnout é um fenômeno ocupacional](https://www.paho.org/pt/noticias/28-5-2019-cid-burnout-e-um-fenomeno-ocupacional).
+- Perski, O. e colegas (2017). [A systematic review and meta-analysis of tertiary interventions in clinical burnout](https://doi.org/10.1111/sjop.12398). *Scandinavian Journal of Psychology*.
+- Richardson, K. M. e Rothstein, H. R. (2008). [Effects of occupational stress management intervention programs](https://doi.org/10.1037/1076-8998.13.1.69). *Journal of Occupational Health Psychology*.
+- Salvagioni, D. A. J. e colegas (2017). [Physical, psychological and occupational consequences of job burnout](https://doi.org/10.1371/journal.pone.0185781). *PLoS One*.
 `,
   },
   {
@@ -1217,7 +1259,8 @@ Atendo adultos com esgotamento e estresse no trabalho no Eldorado, em Contagem �
     description:
       "Entenda a diferença entre a ansiedade do dia a dia e a que merece atenção, os sinais mais comuns e como a psicoterapia pode ajudar.",
     date: "2026-12-10",
-    readingMinutes: 5,
+    updated: "2026-12-29",
+    readingMinutes: 3,
     tags: ["Ansiedade", "Saúde mental"],
     related: ["como-parar-de-pensar-demais", "crise-de-panico-o-que-fazer", "insonia-o-que-fazer"],
     content: `
@@ -1234,6 +1277,8 @@ A ansiedade do dia a dia tem um motivo claro, é proporcional à situação e di
 - atrapalhar o sono, o trabalho, os estudos ou os relacionamentos;
 - fazer você evitar lugares, pessoas ou situações para não sentir desconforto.
 
+Os transtornos de ansiedade são os transtornos mentais mais comuns no mundo. Há tratamento eficaz, mas só cerca de uma em cada quatro pessoas com o problema recebe algum cuidado (Organização Mundial da Saúde, 2026).
+
 ## Sinais mais comuns
 
 A ansiedade se manifesta no corpo, nos pensamentos e no comportamento. Alguns sinais frequentes:
@@ -1246,13 +1291,17 @@ A ansiedade se manifesta no corpo, nos pensamentos e no comportamento. Alguns si
 
 ## Quando procurar um psicólogo
 
-Vale buscar ajuda quando a ansiedade está te impedindo de fazer coisas que são importantes para você, quando você sente que perdeu o controle das preocupações ou quando o sofrimento já dura bastante tempo. Não é preciso esperar "ficar muito ruim" para começar: quanto antes, mais fácil costuma ser o caminho. Se não souber por onde começar, veja [como escolher um psicólogo em Contagem](/artigos/como-escolher-psicologo-em-contagem).
+Vale buscar ajuda quando a ansiedade está te impedindo de fazer coisas que são importantes para você, quando você sente que perdeu o controle das preocupações ou quando o sofrimento já dura bastante tempo. Não é preciso esperar "ficar muito ruim" para começar. Se não souber por onde começar, veja [como escolher um psicólogo em Contagem](/artigos/como-escolher-psicologo-em-contagem).
 
 Se os sintomas físicos forem intensos, também é importante passar por uma avaliação médica para descartar outras causas.
 
 ## Como a psicoterapia pode ajudar
 
-A **Terapia Cognitivo-Comportamental (TCC)** é uma das abordagens mais estudadas para ansiedade. Na prática, trabalhamos juntos para:
+A **Terapia Cognitivo-Comportamental (TCC)** é uma das abordagens mais estudadas para ansiedade. Em uma análise de 41 estudos, com 2.843 pacientes, ela funcionou melhor do que o placebo, com efeito moderado (Carpenter e colegas, 2018).
+
+Outra revisão, de 69 estudos, encontrou vantagem também de 6 a 12 meses depois do tratamento. Os autores avisam que a maioria desses estudos era de baixa qualidade (van Dis e colegas, 2020).
+
+Na prática, trabalhamos juntos para:
 
 - entender o que dispara e o que mantém a ansiedade;
 - identificar pensamentos automáticos e [aprender a questioná-los](/artigos/distorcoes-cognitivas);
@@ -1264,6 +1313,12 @@ Cada pessoa tem o seu ritmo, e o plano é construído em conjunto. Se quiser ent
 ## Atendimento em Contagem e online
 
 Atendo adolescentes e adultos presencialmente [no Eldorado, em Contagem – MG](/psicologo-eldorado-contagem), e também [online](/terapia-cognitivo-comportamental-online). Se você se identificou com este texto, pode me chamar no WhatsApp para tirar dúvidas ou agendar uma primeira conversa.
+
+## Referências
+
+- Carpenter, J. K. e colegas (2018). [Cognitive behavioral therapy for anxiety and related disorders](https://doi.org/10.1002/da.22728). *Depression and Anxiety*.
+- Organização Mundial da Saúde (2026). [Anxiety disorders](https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders).
+- van Dis, E. A. M. e colegas (2020). [Long-term outcomes of cognitive behavioral therapy for anxiety-related disorders](https://doi.org/10.1001/jamapsychiatry.2019.3986). *JAMA Psychiatry*.
 `,
   },
   {
@@ -1272,11 +1327,12 @@ Atendo adolescentes e adultos presencialmente [no Eldorado, em Contagem – MG](
     description:
       "Como funciona a TCC, o que acontece nas sessões, para quais demandas ela é indicada e o que esperar do processo terapêutico.",
     date: "2026-12-10",
-    readingMinutes: 6,
+    updated: "2026-12-29",
+    readingMinutes: 3,
     tags: ["TCC", "Psicoterapia"],
     related: ["distorcoes-cognitivas", "terapia-online-ou-presencial", "como-escolher-psicologo-em-contagem"],
     content: `
-A Terapia Cognitivo-Comportamental, ou **TCC**, é uma das abordagens de psicoterapia mais pesquisadas no mundo. Ela parte de uma ideia simples: a forma como interpretamos as situações influencia o que sentimos e como agimos.
+A Terapia Cognitivo-Comportamental, ou **TCC**, é uma das abordagens de psicoterapia mais pesquisadas no mundo (David, Cristea e Hofmann, 2018). Ela parte de uma ideia simples: a forma como interpretamos as situações influencia o que sentimos e como agimos (Knapp e Beck, 2008).
 
 ## A ideia central: pensamentos, emoções e comportamentos
 
@@ -1292,7 +1348,7 @@ A TCC é uma terapia **estruturada e colaborativa**. Em geral, as sessões têm:
 - o uso de técnicas para compreender e lidar com o problema escolhido;
 - a combinação de pequenas tarefas para praticar entre uma sessão e outra.
 
-Essas tarefas não são "dever de casa" no sentido escolar: são formas de levar o que é trabalhado no consultório para a vida real, que é onde a mudança acontece.
+Essas tarefas não são "dever de casa" no sentido escolar: são formas de levar o que é trabalhado no consultório para a vida real, que é onde a mudança acontece. Em uma análise de 17 estudos, com 2.312 pessoas, quem fazia mais essas tarefas tendia a ter resultados melhores (Kazantzis e colegas, 2016).
 
 ## Para quais demandas a TCC é indicada
 
@@ -1305,17 +1361,29 @@ Há muitas pesquisas sobre o uso da TCC em diversas situações, como:
 - [estresse](/terapia-para-estresse-contagem), [autoestima](/terapia-para-autoestima-contagem) e dificuldades nos relacionamentos;
 - apoio a pessoas com [TDAH](/terapia-para-tdah-contagem) na organização da rotina.
 
+Um trabalho que reuniu 494 revisões, com mais de 221 mil participantes, encontrou um benefício modesto, mas consistente, da TCC na qualidade de vida em diferentes problemas de saúde (Fordham e colegas, 2021).
+
 Cada caso é avaliado individualmente. Em algumas situações, o acompanhamento com psiquiatra pode ser indicado junto com a terapia.
 
 ## Quanto tempo dura?
 
 Não existe um número fixo de sessões. A TCC costuma trabalhar com objetivos definidos em conjunto, e o andamento é revisado ao longo do processo. A duração depende da demanda, do momento de vida e do ritmo de cada pessoa.
 
+Para ter uma ideia, uma revisão de 26 estudos sobre psicoterapia em geral encontrou os melhores resultados entre 4 e 26 sessões, conforme o problema e o serviço. Sessões semanais pareciam acelerar a melhora (Robinson e colegas, 2020). Quadros crônicos costumam precisar de mais tempo (Knapp e Beck, 2008).
+
 > O objetivo, no longo prazo, é que você desenvolva autonomia, ou seja, que consiga usar por conta própria as ferramentas aprendidas na terapia.
 
 ## Como começar
 
 A primeira sessão é um espaço para nos conhecermos: você conta o que te trouxe até ali e eu explico como trabalho. Atendo presencialmente [no Eldorado, em Contagem – MG](/psicologo-eldorado-contagem), e também com [TCC online](/terapia-cognitivo-comportamental-online). Se quiser saber mais, leia também [Terapia online ou presencial: qual escolher?](/artigos/terapia-online-ou-presencial).
+
+## Referências
+
+- David, D., Cristea, I. e Hofmann, S. G. (2018). [Why cognitive behavioral therapy is the current gold standard of psychotherapy](https://doi.org/10.3389/fpsyt.2018.00004). *Frontiers in Psychiatry*.
+- Fordham, B. e colegas (2021). [The evidence for cognitive behavioural therapy in any condition, population or context](https://doi.org/10.1017/S0033291720005292). *Psychological Medicine*.
+- Kazantzis, N. e colegas (2016). [Quantity and quality of homework compliance](https://doi.org/10.1016/j.beth.2016.05.002). *Behavior Therapy*.
+- Knapp, P. e Beck, A. T. (2008). [Fundamentos, modelos conceituais, aplicações e pesquisa da terapia cognitiva](https://doi.org/10.1590/S1516-44462008000600002). *Revista Brasileira de Psiquiatria*.
+- Robinson, L., Delgadillo, J. e Kellett, S. (2020). [The dose-response effect in routinely delivered psychological therapies](https://doi.org/10.1080/10503307.2019.1566676). *Psychotherapy Research*.
 `,
   },
   {

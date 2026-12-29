@@ -887,7 +887,7 @@ Ofereço a TCC para insônia [no Eldorado, em Contagem](/psicologo-eldorado-cont
     slug: "como-escolher-psicologo-em-contagem",
     title: "Como escolher um psicólogo em Contagem: 7 pontos para observar",
     description:
-      "Vai começar terapia em Contagem ou BH? Veja como conferir o registro no CRP, a abordagem, o formato do atendimento e o que perguntar no primeiro contato.",
+      "Como escolher psicólogo em Contagem: confira o CRP, a abordagem, o formato, os valores e as faltas. Veja 7 pontos para observar antes de começar.",
     date: "2026-12-16",
     readingMinutes: 6,
     tags: ["Psicoterapia", "Contagem"],
@@ -1177,11 +1177,11 @@ A **Terapia Cognitivo-Comportamental (TCC)** é uma das abordagens mais estudada
 - desenvolver estratégias para lidar com o desconforto, em vez de apenas evitá-lo;
 - retomar, aos poucos, as atividades que a ansiedade vinha limitando.
 
-Cada pessoa tem o seu ritmo, e o plano é construído em conjunto. Se quiser entender melhor como funciona, leia também [O que é a Terapia Cognitivo-Comportamental](/artigos/o-que-e-terapia-cognitivo-comportamental).
+Cada pessoa tem o seu ritmo, e o plano é construído em conjunto. Se quiser entender melhor como funciona, veja a página sobre [terapia para ansiedade em Contagem](/terapia-para-ansiedade-contagem) ou leia [O que é a Terapia Cognitivo-Comportamental](/artigos/o-que-e-terapia-cognitivo-comportamental).
 
 ## Atendimento em Contagem e online
 
-Atendo adolescentes e adultos presencialmente no bairro Eldorado, em Contagem – MG, e também online. Se você se identificou com este texto, pode me chamar no WhatsApp para tirar dúvidas ou agendar uma primeira conversa.
+Atendo adolescentes e adultos presencialmente [no Eldorado, em Contagem – MG](/psicologo-eldorado-contagem), e também [online](/terapia-cognitivo-comportamental-online). Se você se identificou com este texto, pode me chamar no WhatsApp para tirar dúvidas ou agendar uma primeira conversa.
 `,
   },
   {
@@ -1216,12 +1216,12 @@ Essas tarefas não são "dever de casa" no sentido escolar: são formas de levar
 
 Há muitas pesquisas sobre o uso da TCC em diversas situações, como:
 
-- ansiedade, crises de pânico e fobias;
-- depressão;
-- TOC (transtorno obsessivo-compulsivo);
-- fobia social e timidez intensa;
-- estresse, autoestima e dificuldades nos relacionamentos;
-- apoio a pessoas com TDAH na organização da rotina.
+- [ansiedade](/terapia-para-ansiedade-contagem), [crises de pânico](/artigos/crise-de-panico-o-que-fazer) e fobias;
+- [depressão](/terapia-para-depressao-contagem);
+- [TOC](/terapia-para-toc-contagem) (transtorno obsessivo-compulsivo);
+- [fobia social](/terapia-para-fobia-social-contagem) e timidez intensa;
+- [estresse](/terapia-para-estresse-contagem), [autoestima](/terapia-para-autoestima-contagem) e dificuldades nos relacionamentos;
+- apoio a pessoas com [TDAH](/terapia-para-tdah-contagem) na organização da rotina.
 
 Cada caso é avaliado individualmente. Em algumas situações, o acompanhamento com psiquiatra pode ser indicado junto com a terapia.
 
@@ -1233,14 +1233,14 @@ Não existe um número fixo de sessões. A TCC costuma trabalhar com objetivos d
 
 ## Como começar
 
-A primeira sessão é um espaço para nos conhecermos: você conta o que te trouxe até ali e eu explico como trabalho. Atendo presencialmente no Eldorado, em Contagem – MG, e online. Se quiser saber mais, leia também [Terapia online ou presencial: como escolher](/artigos/terapia-online-ou-presencial).
+A primeira sessão é um espaço para nos conhecermos: você conta o que te trouxe até ali e eu explico como trabalho. Atendo presencialmente [no Eldorado, em Contagem – MG](/psicologo-eldorado-contagem), e também com [TCC online](/terapia-cognitivo-comportamental-online). Se quiser saber mais, leia também [Terapia online ou presencial: qual escolher?](/artigos/terapia-online-ou-presencial).
 `,
   },
   {
     slug: "terapia-online-ou-presencial",
-    title: "Terapia online ou presencial: como escolher?",
+    title: "Terapia online ou presencial: qual escolher?",
     description:
-      "Vantagens de cada formato, cuidados com a terapia online e dicas para decidir o que funciona melhor para a sua rotina.",
+      "Terapia online ou presencial? Compare as vantagens de cada uma, os cuidados com o sigilo e saiba como decidir. Psicólogo em Contagem e online.",
     date: "2026-12-10",
     readingMinutes: 4,
     tags: ["Terapia online", "Psicoterapia"],
@@ -1277,7 +1277,9 @@ Pergunte-se: qual formato é mais fácil de manter com regularidade? A constânc
 
 ## Atendimento em Contagem e online
 
-Meu consultório fica na Av. João César de Oliveira, 1632, no bairro Eldorado, em Contagem – MG, perto de quem mora em Contagem, Belo Horizonte e Betim. Para quem está mais longe, o atendimento online funciona para todo o Brasil. Se tiver dúvidas sobre qual formato escolher, é só me chamar no WhatsApp.
+Meu consultório fica na Av. João César de Oliveira, 1632, [no Eldorado, em Contagem – MG](/psicologo-eldorado-contagem), perto de quem mora em Contagem, Belo Horizonte e Betim. Para quem está mais longe, a [TCC online](/terapia-cognitivo-comportamental-online) funciona para todo o Brasil.
+
+Se a dúvida for sobre o profissional, veja [como escolher um psicólogo em Contagem](/artigos/como-escolher-psicologo-em-contagem). Se for sobre o formato, é só me chamar no WhatsApp.
 `,
   },
 ];

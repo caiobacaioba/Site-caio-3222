@@ -1,6 +1,18 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 
+/* Fontes guardadas no próprio site: nada é pedido ao Google quando a página abre. */
+@font-face { font-family: 'DM Sans'; font-weight: 100 1000; font-display: swap; src: url('./fonts/dm-sans.woff2') format('woff2'); }
+@font-face { font-family: 'DM Sans'; font-style: italic; font-weight: 100 1000; font-display: swap; src: url('./fonts/dm-sans-italic.woff2') format('woff2'); }
+@font-face { font-family: 'Playfair Display'; font-weight: 400 900; font-display: swap; src: url('./fonts/playfair-display.woff2') format('woff2'); }
+
+/* Letras do aparelho, ajustadas para ocupar o mesmo espaço enquanto as de cima carregam. Sem isto o texto pula. */
+@font-face { font-family: 'DM Sans Reserva'; font-weight: 400; src: local('Arial'), local('ArialMT'), local('Roboto'), local('Roboto-Regular'); size-adjust: 103.6%; ascent-override: 95.8%; descent-override: 29.9%; line-gap-override: 0%; }
+@font-face { font-family: 'DM Sans Reserva'; font-weight: 600; src: local('Arial Bold'), local('Arial-BoldMT'); size-adjust: 100.4%; ascent-override: 98.8%; descent-override: 30.9%; line-gap-override: 0%; }
+@font-face { font-family: 'DM Sans Reserva Android'; font-weight: 600; src: local('Roboto Bold'), local('Roboto-Bold'); size-adjust: 106.8%; ascent-override: 92.9%; descent-override: 29%; line-gap-override: 0%; }
+@font-face { font-family: 'Playfair Reserva'; font-weight: 700; src: local('Georgia Bold'), local('Georgia-Bold'); size-adjust: 89.3%; ascent-override: 121.2%; descent-override: 28.1%; line-gap-override: 0%; }
+@font-face { font-family: 'Playfair Reserva Android'; font-weight: 700; src: local('Noto Serif Bold'), local('NotoSerif-Bold'); size-adjust: 90.9%; ascent-override: 119%; descent-override: 27.6%; line-gap-override: 0%; }
+
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
@@ -36,6 +48,8 @@
 }
 
 :root {
+  --fonte-texto: 'DM Sans', 'DM Sans Reserva', 'DM Sans Reserva Android', sans-serif;
+  --fonte-titulo: 'Playfair Display', 'Playfair Reserva', 'Playfair Reserva Android', serif;
   --radius: 0.625rem;
   --background: #ffffff;
   --foreground: #1B3A6B;
@@ -68,18 +82,18 @@
   }
   body {
     @apply bg-background text-foreground;
-    font-family: 'DM Sans', sans-serif;
+    font-family: var(--fonte-texto);
     color: #334155;
   }
   h1, h2, h3, h4 {
-    font-family: 'Playfair Display', serif;
+    font-family: var(--fonte-titulo);
     font-weight: 700;
     color: #0F2547;
     text-wrap: balance;
   }
   p {
     text-wrap: pretty;
-    max-width: 56ch;
+    max-width: 38.3em; /* igual a 56 letras da DM Sans; em "ch" a largura mudava quando a fonte terminava de carregar */
   }
 }
 
@@ -171,10 +185,26 @@
 .elos { display: flex; flex-wrap: wrap; gap: 0.75rem 2rem; }
 a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid #2F6A8A; outline-offset: 3px; }
 
+.nav-links { display: flex; align-items: center; gap: 1.75rem; margin-right: 1rem; }
+.nav-zap { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; padding: 0 1.15rem; border-radius: 2rem; background: #1B3A6B; color: #fff; font-size: 0.95rem; font-weight: 600; white-space: nowrap; text-decoration: none; transition: background-color 0.2s; }
+.nav-zap:hover { background: #0F2547; }
+.nav-abrir { display: none; min-width: 44px; min-height: 44px; padding: 0 10px; margin-right: -10px; border: 0; background: none; cursor: pointer; }
+@media (max-width: 1023px) {
+  .nav-links { display: none; }
+  .nav-abrir { display: block; }
+}
+@media (min-width: 1024px) { .nav-menu { display: none !important; } }
+@media (max-width: 419px) { .nav-zap svg { display: none; } }
+@media (max-width: 359px) {
+  .nav-zap { width: 44px; padding: 0; justify-content: center; }
+  .nav-zap svg { display: block; }
+  .nav-zap span { display: none; }
+}
+
 .hero { display: grid; grid-template-columns: minmax(0, 11fr) minmax(0, 9fr); margin-top: 72px; min-height: min(calc(100vh - 72px), 760px); background: #DAEAF5; }
 .hero-texto { align-self: center; padding: 3.5rem 3rem 3.5rem max(1.5rem, calc((100vw - 1160px) / 2)); }
 .hero h1 { font-size: clamp(2.9rem, 5.6vw, 5rem); font-weight: 700; line-height: 1; letter-spacing: -0.02em; }
-.hero-sub { display: block; margin-top: 1rem; font-family: 'DM Sans', sans-serif; font-size: 1.4rem; font-weight: 500; line-height: 1.5; letter-spacing: normal; color: #1B3A6B; }
+.hero-sub { display: block; margin-top: 1rem; font-family: var(--fonte-texto); font-size: 1.4rem; font-weight: 500; line-height: 1.5; letter-spacing: normal; color: #1B3A6B; }
 .hero-lead { margin: 1.5rem 0 2rem; max-width: 34rem; font-size: 1.15rem; line-height: 1.65; color: #22324A; }
 .hero-crp { margin-top: 1.75rem; font-size: 1rem; color: #1B3A6B; }
 .hero-foto { position: relative; min-height: 100%; }
@@ -218,7 +248,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 
 .pergunta { border-bottom: 1px solid #A9C6D8; }
 .pergunta:first-of-type { border-top: 1px solid #A9C6D8; }
-.pergunta h3, .sec .pergunta h3 { font-family: 'DM Sans', sans-serif; font-size: 1.125rem; font-weight: 600; line-height: 1.4; }
+.pergunta h3, .sec .pergunta h3 { font-family: var(--fonte-texto); font-size: 1.125rem; font-weight: 600; line-height: 1.4; }
 .pergunta button { display: flex; width: 100%; align-items: center; justify-content: space-between; gap: 1.5rem; padding: 1.15rem 0; color: #1B3A6B; text-align: left; cursor: pointer; }
 .pergunta button:hover { color: #0F2547; }
 .pergunta svg { flex: none; }

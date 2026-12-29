@@ -2,6 +2,9 @@ import { useEffect } from "react";
 
 export const SITE_URL = "https://psicaioaugusto.com.br";
 
+/** Imagem que aparece quando alguém envia um link do site (a mesma do index.html). */
+export const PREVIEW_IMAGE = `${SITE_URL}/caio-augusto-psicologo-contagem.jpg`;
+
 export type PageMeta = {
   title: string;
   description: string;

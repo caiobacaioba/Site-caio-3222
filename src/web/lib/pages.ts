@@ -1,6 +1,6 @@
 import { articles, type Article } from "../content/articles";
 import { services, type Service } from "../content/services";
-import { SITE_URL, type PageMeta } from "./seo";
+import { PREVIEW_IMAGE, SITE_URL, type PageMeta } from "./seo";
 
 /**
  * Título, descrição, endereço e dados estruturados de cada página, num lugar só.
@@ -8,17 +8,20 @@ import { SITE_URL, type PageMeta } from "./seo";
  * (vite/plugins/prerender-plugin.ts), que gera um arquivo pronto por página.
  */
 
+/** O mesmo Caio descrito no index.html: o "@id" igual diz ao Google que é uma pessoa só. */
 const AUTHOR = {
   "@type": "Person",
+  "@id": `${SITE_URL}/#caio`,
   name: "Caio Augusto Ferreira",
-  jobTitle: "Psicólogo (CRP 04/79361)",
+  jobTitle: "Psicólogo",
+  identifier: { "@type": "PropertyValue", propertyID: "CRP", value: "04/79361" },
   url: `${SITE_URL}/`,
 };
 
 const PROVIDER = {
-  "@type": ["Psychologist", "MedicalBusiness"],
+  "@type": "MedicalBusiness",
   "@id": `${SITE_URL}/#consultorio`,
-  name: "Caio Augusto Ferreira – Psicólogo",
+  name: "Psicólogo Caio Augusto Ferreira",
   url: `${SITE_URL}/`,
   telephone: "+55-31-99887-9744",
   address: {
@@ -41,14 +44,14 @@ function breadcrumb(...items: { name: string; url: string }[]) {
 export const homeMeta: PageMeta = {
   title: "Psicólogo em Contagem – MG | Caio Augusto Ferreira",
   description:
-    "Psicólogo em Contagem (Eldorado) com atendimento presencial e online. Terapia Cognitivo-Comportamental (TCC) para ansiedade, depressão, TOC, TDAH e autoestima. Adolescentes e adultos. CRP 04/79361.",
+    "Psicólogo em Contagem (Eldorado). TCC para adolescentes e adultos: ansiedade, depressão, TOC, TDAH e autoestima. Presencial e online. CRP 04/79361.",
   path: "/",
 };
 
 export const articlesMeta: PageMeta = {
-  title: "Artigos sobre saúde mental | Psicólogo Caio Augusto – Contagem MG",
+  title: "Artigos sobre saúde mental | Psicólogo Caio Augusto",
   description:
-    "Ansiedade, procrastinação, metas, sono, regulação emocional e TCC em textos com base técnica do psicólogo Caio Augusto Ferreira (CRP 04/79361), de Contagem.",
+    "Ansiedade, procrastinação, metas, sono, regulação emocional e TCC em textos com base técnica do psicólogo Caio Augusto Ferreira, CRP 04/79361, de Contagem.",
   path: "/artigos",
   jsonLd: {
     "@context": "https://schema.org",
@@ -65,11 +68,17 @@ export const articlesMeta: PageMeta = {
   },
 };
 
+/** O Google corta títulos com mais de ~60 letras: o nome só entra quando cabe. */
+function articleTitle(title: string) {
+  const withName = `${title} | Caio Augusto`;
+  return withName.length <= 60 ? withName : title;
+}
+
 export function articleMeta(article: Article): PageMeta {
   const path = `/artigos/${article.slug}`;
   const url = SITE_URL + path;
   return {
-    title: `${article.title} | Psicólogo Caio Augusto`,
+    title: articleTitle(article.title),
     description: article.description,
     path,
     type: "article",
@@ -85,7 +94,7 @@ export function articleMeta(article: Article): PageMeta {
           inLanguage: "pt-BR",
           mainEntityOfPage: url,
           url,
-          image: `${SITE_URL}/og-image.png`,
+          image: PREVIEW_IMAGE,
           author: AUTHOR,
           publisher: AUTHOR,
           keywords: article.tags.join(", "),

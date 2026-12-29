@@ -462,7 +462,7 @@ Traduzindo: a terapia ajuda, principalmente na organização e no que o TDAH dei
       },
       {
         q: "Atende adolescentes com TDAH?",
-        a: "Sim, com autorização e participação dos responsáveis no início. O trabalho costuma incluir estudos, rotina e acordos em casa, sempre respeitando o sigilo do adolescente.",
+        a: "Sim, a partir de 12 anos, com autorização e participação dos responsáveis no início. O trabalho costuma incluir estudos, rotina e acordos em casa, sempre respeitando o sigilo do adolescente.",
       },
       {
         q: "E se eu esquecer da sessão?",
@@ -563,7 +563,7 @@ O ponto de chegada é poder errar, ouvir uma crítica ou levar um não sem que i
       },
       {
         q: "Serve para adolescentes?",
-        a: "Sim. Comparação, aparência e aceitação no grupo pesam muito nessa fase. Os responsáveis participam do início e autorizam o atendimento, com respeito ao sigilo do adolescente.",
+        a: "Sim, a partir de 12 anos. Comparação, aparência e aceitação no grupo pesam muito nessa fase. Os responsáveis participam do início e autorizam o atendimento, com respeito ao sigilo do adolescente.",
       },
     ],
     relatedArticles: ["autocobranca-e-perfeccionismo", "como-dizer-nao", "distorcoes-cognitivas"],
@@ -787,7 +787,7 @@ Pesquisas indicam que a TCC realizada por videochamada tem resultados semelhante
 
 ## Para quem é indicada
 
-Adolescentes (com autorização dos responsáveis) e adultos que buscam ajuda com:
+Adultos e adolescentes a partir de 12 anos (com autorização dos responsáveis) que buscam ajuda com:
 
 - Ansiedade, crises de pânico e preocupação excessiva
 - Tristeza persistente e desânimo
@@ -830,7 +830,7 @@ Compare os formatos em [Terapia online ou presencial: qual escolher?](/artigos/t
       "Atendimento psicológico presencial na Av. João César de Oliveira, no Eldorado, em Contagem. Um espaço reservado e acolhedor para cuidar da sua saúde emocional, com uma abordagem baseada em evidências científicas.",
     facts: [
       { label: "Endereço", value: "Av. João César de Oliveira, 1632" },
-      { label: "Público", value: "Adultos e adolescentes" },
+      { label: "Público", value: "Adultos e adolescentes a partir de 12 anos" },
       { label: "Abordagem", value: "Terapia Cognitivo-Comportamental" },
       DEFAULT_FACTS_SESSAO,
     ],
@@ -839,19 +839,20 @@ Compare os formatos em [Terapia online ou presencial: qual escolher?](/artigos/t
 
 A vida adulta traz muitas demandas ao mesmo tempo: trabalho, relacionamentos, família, finanças e decisões importantes. A terapia é um espaço para entender o que está acontecendo com você e construir caminhos possíveis. Algumas demandas que atendo:
 
-- Ansiedade, crises de pânico e preocupação excessiva
+- [Ansiedade](/terapia-para-ansiedade-contagem), crises de pânico e preocupação excessiva
 - [Depressão](/terapia-para-depressao-contagem), desânimo e perda de interesse
 - [Estresse](/terapia-para-estresse-contagem), esgotamento e dificuldades no trabalho
 - [Autoestima](/terapia-para-autoestima-contagem) e autocrítica excessiva
 - [TOC](/terapia-para-toc-contagem) e pensamentos intrusivos
+- [Fobia social](/terapia-para-fobia-social-contagem) e medo do julgamento dos outros
 - [TDAH](/terapia-para-tdah-contagem) na vida adulta e dificuldade de organização
-- Conflitos em relacionamentos
+- Conflitos em relacionamentos e [desenvolvimento emocional](/terapia-para-desenvolvimento-emocional-contagem)
 
 ## Psicoterapia para adolescentes
 
 A adolescência é uma fase de muitas mudanças, e nem sempre é fácil falar sobre o que se sente. Na terapia, o adolescente encontra um espaço seguro e sigiloso para lidar com ansiedade, pressão escolar, relações com amigos e família, autoestima e emoções intensas.
 
-Os responsáveis participam do início do processo e recebem orientações quando necessário, sempre respeitando o sigilo do adolescente, dentro do que prevê o Código de Ética do psicólogo.
+Atendo a partir de 12 anos. Os responsáveis participam do início do processo e recebem orientações quando necessário, sempre respeitando o sigilo do adolescente, dentro do que prevê o Código de Ética do psicólogo.
 
 ## Como funciona o atendimento
 
@@ -869,11 +870,11 @@ Prefere não se deslocar? Também ofereço [Terapia Cognitivo-Comportamental onl
     faqs: [
       {
         q: "Atende por plano de saúde?",
-        a: "Atualmente o atendimento é particular. Para informações sobre valores e formas de pagamento, chame no WhatsApp (31) 99887-9744.",
+        a: "O atendimento é particular e eu dou recibo, que pode ser usado no Imposto de Renda e em pedidos de reembolso, conforme as regras do seu plano. Para informações sobre valores e formas de pagamento, chame no WhatsApp (31) 99887-9744.",
       },
       {
         q: "A partir de qual idade você atende?",
-        a: "Atendo adolescentes e adultos. Para adolescentes, os responsáveis participam do primeiro contato e autorizam o início do acompanhamento.",
+        a: "Atendo adultos e adolescentes a partir de 12 anos. No caso dos adolescentes, os responsáveis participam do primeiro contato e autorizam o início do acompanhamento.",
       },
       {
         q: "Preciso de encaminhamento médico?",

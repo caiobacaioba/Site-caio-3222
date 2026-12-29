@@ -38,13 +38,13 @@ function fillTemplate(template: string, meta: Meta, body: string, siteUrl: strin
 
 	let html = template;
 	html = swap(html, /<title>[^<]*<\/title>/, `<title>${esc(meta.title)}</title>`);
-	html = swap(html, /<meta name="description" content="[^"]*">/, `<meta name="description" content="${esc(meta.description)}">`);
-	html = swap(html, /<meta property="og:title" content="[^"]*">/, `<meta property="og:title" content="${esc(meta.title)}">`);
-	html = swap(html, /<meta property="og:description" content="[^"]*">/, `<meta property="og:description" content="${esc(meta.description)}">`);
-	html = swap(html, /<meta property="og:type" content="[^"]*">/, `<meta property="og:type" content="${meta.type ?? "website"}">`);
-	html = swap(html, /<meta property="og:url" content="[^"]*">/, url ? `<meta property="og:url" content="${url}">` : "");
-	html = swap(html, /<link rel="canonical" href="[^"]*">/, url ? `<link rel="canonical" href="${url}">` : "");
-	if (!url) html = swap(html, /<meta name="robots" content="[^"]*">/, `<meta name="robots" content="noindex">`);
+	html = swap(html, /<meta name="description" content="[^"]*" ?\/?>/, `<meta name="description" content="${esc(meta.description)}">`);
+	html = swap(html, /<meta property="og:title" content="[^"]*" ?\/?>/, `<meta property="og:title" content="${esc(meta.title)}">`);
+	html = swap(html, /<meta property="og:description" content="[^"]*" ?\/?>/, `<meta property="og:description" content="${esc(meta.description)}">`);
+	html = swap(html, /<meta property="og:type" content="[^"]*" ?\/?>/, `<meta property="og:type" content="${meta.type ?? "website"}">`);
+	html = swap(html, /<meta property="og:url" content="[^"]*" ?\/?>/, url ? `<meta property="og:url" content="${url}">` : "");
+	html = swap(html, /<link rel="canonical" href="[^"]*" ?\/?>/, url ? `<link rel="canonical" href="${url}">` : "");
+	if (!url) html = swap(html, /<meta name="robots" content="[^"]*" ?\/?>/, `<meta name="robots" content="noindex">`);
 
 	const jsonLd = meta.jsonLd
 		? `<script type="application/ld+json" id="page-jsonld">${JSON.stringify(meta.jsonLd).replace(/</g, "\\u003c")}</script>`

@@ -30,7 +30,7 @@ function ModeloCognitivo() {
         <path d={ponta} transform="translate(200 340) rotate(198)" />
         <path d={ponta} transform="translate(204 90) rotate(-32)" />
       </g>
-      <g fill="#0F2547" fontFamily="'Playfair Display', serif" fontWeight="700" fontSize="31" textAnchor="middle">
+      <g fill="#0F2547" style={{ fontFamily: "var(--fonte-titulo)" }} fontWeight="700" fontSize="31" textAnchor="middle">
         <text x="260" y="62">Pensamentos</text>
         <text x="416" y="318">Emoções</text>
         <text x="106" y="318">Comportamentos</text>
@@ -55,7 +55,7 @@ export function Approach() {
               sofrimento e desenvolve estratégias reais para transformá-lo.
             </p>
             <p>
-              Milhares de estudos clínicos comprovam a eficácia da TCC para ansiedade, depressão, TOC e muito mais.
+              Há muitas pesquisas sobre o uso da TCC para ansiedade, depressão e TOC.
             </p>
           </div>
           <ModeloCognitivo />

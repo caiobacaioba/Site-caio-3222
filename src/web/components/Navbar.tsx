@@ -1,5 +1,7 @@
 import { useState } from "react";
+import { whatsappLink } from "../lib/whatsapp";
 import { BrainLogo } from "./BrainLogo";
+import { WhatsAppIcon } from "./WhatsAppIcon";
 
 // Links start with "/" so they also work from the article pages.
 const navLinks = [
@@ -27,28 +29,28 @@ export function Navbar() {
         padding: "0 1.5rem",
       }}
     >
-      <div style={{ maxWidth: 1160, margin: "0 auto", display: "flex", alignItems: "center", justifyContent: "space-between", height: 72 }}>
+      <div style={{ maxWidth: 1160, margin: "0 auto", display: "flex", alignItems: "center", gap: "0.75rem", height: 72 }}>
         {/* Logo */}
-        <a href="/" style={{ display: "flex", alignItems: "center", gap: "0.75rem", textDecoration: "none" }}>
+        <a href="/" style={{ display: "flex", alignItems: "center", gap: "0.75rem", marginRight: "auto", textDecoration: "none" }}>
           <BrainLogo size={44} />
           <div>
-            <div style={{ fontFamily: "'Playfair Display', serif", fontWeight: 600, fontSize: "1rem", color: "#1B3A6B", lineHeight: 1.2 }}>
+            <div style={{ fontFamily: "var(--fonte-titulo)", fontWeight: 600, fontSize: "1rem", color: "#1B3A6B", lineHeight: 1.2 }}>
               Caio Augusto
             </div>
-            <div style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "0.875rem", color: "#2F6A8A" }}>
+            <div style={{ fontFamily: "var(--fonte-texto)", fontSize: "0.875rem", color: "#2F6A8A" }}>
               Psicólogo
             </div>
           </div>
         </a>
 
-        {/* Desktop links */}
-        <div style={{ display: "flex", alignItems: "center", gap: "2rem" }} className="hidden-mobile">
+        {/* Links em telas largas */}
+        <div className="nav-links">
           {navLinks.map((link) => (
             <a
               key={link.href}
               href={link.href}
               style={{
-                fontFamily: "'DM Sans', sans-serif",
+                fontFamily: "var(--fonte-texto)",
                 fontSize: "0.95rem",
                 color: "#334155",
                 textDecoration: "none",
@@ -61,37 +63,20 @@ export function Navbar() {
               {link.label}
             </a>
           ))}
-          <a
-            href="https://wa.me/5531998879744"
-            target="_blank"
-            rel="noopener noreferrer"
-            style={{
-              background: "#1B3A6B",
-              color: "#fff",
-              padding: "0.6rem 1.5rem",
-              borderRadius: "2rem",
-              fontFamily: "'DM Sans', sans-serif",
-              fontSize: "0.875rem",
-              fontWeight: 500,
-              textDecoration: "none",
-              transition: "background 0.2s, transform 0.2s",
-              display: "inline-block",
-            }}
-            onMouseEnter={(e) => { e.currentTarget.style.background = "#0F2547"; e.currentTarget.style.transform = "translateY(-1px)"; }}
-            onMouseLeave={(e) => { e.currentTarget.style.background = "#1B3A6B"; e.currentTarget.style.transform = "translateY(0)"; }}
-          >
-            Agendar
-          </a>
         </div>
 
-        {/* Mobile hamburger */}
+        <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="nav-zap" aria-label="Falar no WhatsApp">
+          <WhatsAppIcon size={20} />
+          <span>WhatsApp</span>
+        </a>
+
+        {/* Botão do menu em celular e tablet */}
         <button
-          className="show-mobile"
+          className="nav-abrir"
           type="button"
           aria-label={menuOpen ? "Fechar menu" : "Abrir menu"}
           aria-expanded={menuOpen}
           onClick={() => setMenuOpen(!menuOpen)}
-          style={{ background: "none", border: "none", cursor: "pointer", padding: "0.5rem" }}
         >
           <div style={{ width: 24, height: 2, background: "#1B3A6B", marginBottom: 5, borderRadius: 2, transition: "all 0.3s", transform: menuOpen ? "rotate(45deg) translate(5px, 5px)" : "none" }} />
           <div style={{ width: 24, height: 2, background: "#1B3A6B", marginBottom: 5, borderRadius: 2, opacity: menuOpen ? 0 : 1, transition: "opacity 0.3s" }} />
@@ -101,7 +86,7 @@ export function Navbar() {
 
       {/* Mobile menu */}
       {menuOpen && (
-        <div style={{
+        <div className="nav-menu" style={{
           background: "rgba(255,255,255,0.98)",
           borderTop: "1px solid #d0e4ef",
           padding: "1.5rem",
@@ -114,7 +99,7 @@ export function Navbar() {
               key={link.href}
               href={link.href}
               onClick={() => setMenuOpen(false)}
-              style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "1rem", color: "#1B3A6B", textDecoration: "none", fontWeight: 500 }}
+              style={{ fontFamily: "var(--fonte-texto)", fontSize: "1rem", color: "#1B3A6B", textDecoration: "none", fontWeight: 500 }}
             >
               {link.label}
             </a>
@@ -122,23 +107,12 @@ export function Navbar() {
           <a
             href="/#contato"
             onClick={() => setMenuOpen(false)}
-            style={{ background: "#1B3A6B", color: "#fff", padding: "0.8rem 1.5rem", borderRadius: "2rem", fontFamily: "'DM Sans', sans-serif", fontSize: "0.95rem", fontWeight: 500, textDecoration: "none", textAlign: "center" }}
+            style={{ background: "#1B3A6B", color: "#fff", padding: "0.8rem 1.5rem", borderRadius: "2rem", fontFamily: "var(--fonte-texto)", fontSize: "0.95rem", fontWeight: 500, textDecoration: "none", textAlign: "center" }}
           >
             Agendar atendimento
           </a>
         </div>
       )}
-
-      <style>{`
-        @media (min-width: 768px) {
-          .hidden-mobile { display: flex !important; }
-          .show-mobile { display: none !important; }
-        }
-        @media (max-width: 767px) {
-          .hidden-mobile { display: none !important; }
-          .show-mobile { display: block !important; }
-        }
-      `}</style>
     </nav>
   );
 }

@@ -9,7 +9,7 @@ import type { ReactNode } from "react";
  *   parágrafos separados por linha em branco
  */
 
-const text = { fontFamily: "'DM Sans', sans-serif", color: "#334155", fontSize: "1.05rem", lineHeight: 1.85 };
+const text = { fontFamily: "var(--fonte-texto)", color: "#334155", fontSize: "1.05rem", lineHeight: 1.85 };
 
 function inline(src: string): ReactNode[] {
   const out: ReactNode[] = [];
@@ -43,10 +43,10 @@ export function Markdown({ source }: { source: string }) {
       {blocks.map((block, i) => {
         const b = block.trim();
         if (b.startsWith("### ")) {
-          return <h3 key={i} style={{ fontFamily: "'Playfair Display', serif", color: "#0F2547", fontSize: "1.3rem", margin: "2rem 0 0.75rem" }}>{inline(b.slice(4))}</h3>;
+          return <h3 key={i} style={{ fontFamily: "var(--fonte-titulo)", color: "#0F2547", fontSize: "1.3rem", margin: "2rem 0 0.75rem" }}>{inline(b.slice(4))}</h3>;
         }
         if (b.startsWith("## ")) {
-          return <h2 key={i} style={{ fontFamily: "'Playfair Display', serif", color: "#0F2547", fontSize: "1.65rem", margin: "2.5rem 0 1rem" }}>{inline(b.slice(3))}</h2>;
+          return <h2 key={i} style={{ fontFamily: "var(--fonte-titulo)", color: "#0F2547", fontSize: "1.65rem", margin: "2.5rem 0 1rem" }}>{inline(b.slice(3))}</h2>;
         }
         if (b.startsWith("> ")) {
           return (

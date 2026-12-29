@@ -1,3 +1,6 @@
+import { whatsappLink } from "../lib/whatsapp";
+import { WhatsAppIcon } from "./WhatsAppIcon";
+
 export function Hero() {
   return (
     <section id="hero" className="hero">
@@ -10,7 +13,7 @@ export function Hero() {
           Atendimento presencial no Eldorado, em Contagem, e online para todo o Brasil.
         </p>
         <div className="botoes">
-          <a href="#contato" className="btn">Agendar atendimento</a>
+          <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="btn"><WhatsAppIcon /> Agendar pelo WhatsApp</a>
           <a href="#sobre" className="btn btn-linha">Saiba mais</a>
         </div>
         <p className="hero-crp">Terapia Cognitivo-Comportamental para adolescentes e adultos. CRP 04/79361.</p>

@@ -8,7 +8,6 @@ import { services } from "./content/services";
 
 const servicePages = services.map((s) => ({ path: `/${s.slug}`, component: makeServicePage(s) }));
 import { Provider } from "./components/provider";
-import { AgentFeedback } from "@runablehq/website-runtime";
 
 function App() {
   return (
@@ -20,8 +19,6 @@ function App() {
         {servicePages.map((p) => <Route key={p.path} path={p.path} component={p.component} />)}
         <Route component={NotFound} />
       </Switch>
-      {/* Do not remove — off by default, activated by parent iframe via postMessage */}
-      {import.meta.env.DEV && <AgentFeedback />}
     </Provider>
   );
 }

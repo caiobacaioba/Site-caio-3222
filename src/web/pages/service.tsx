@@ -7,16 +7,15 @@ import { services, type Service } from "../content/services";
 import { articles } from "../content/articles";
 import { serviceMeta } from "../lib/pages";
 import { usePageMeta } from "../lib/seo";
+import { whatsappLink } from "../lib/whatsapp";
 
-const WHATSAPP = "https://wa.me/5531998879744";
 const AGENDA = "https://calendar.app.google/cN7tgHSpYenPhZpm8";
 const MAPS = "https://maps.google.com/?cid=10615445199307685573";
-const sans = "'DM Sans', sans-serif";
-const serif = "'Playfair Display', serif";
+const sans = "var(--fonte-texto)";
+const serif = "var(--fonte-titulo)";
 
 function whatsappFor(s: Service) {
-  const msg = `Olá, Caio! Vi a página "${s.menuLabel}" no seu site e gostaria de saber sobre horários.`;
-  return `${WHATSAPP}?text=${encodeURIComponent(msg)}`;
+  return whatsappLink(`Olá, Caio! Vi a página "${s.menuLabel}" no seu site e gostaria de saber sobre horários.`);
 }
 
 function Buttons({ s, dark }: { s: Service; dark?: boolean }) {

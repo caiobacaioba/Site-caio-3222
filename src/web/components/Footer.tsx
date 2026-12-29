@@ -20,16 +20,16 @@ export function Footer() {
             <div style={{ display: "flex", alignItems: "center", gap: "0.75rem", marginBottom: "1.25rem" }}>
               <BrainLogo size={38} invert={true} />
               <div>
-                <div style={{ fontFamily: "'Playfair Display', serif", fontWeight: 600, fontSize: "1rem", color: "#fff", lineHeight: 1.2 }}>
+                <div style={{ fontFamily: "var(--fonte-titulo)", fontWeight: 600, fontSize: "1rem", color: "#fff", lineHeight: 1.2 }}>
                   Caio Augusto Ferreira
                 </div>
-                <div style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "0.875rem", color: "#B8D4E3" }}>
+                <div style={{ fontFamily: "var(--fonte-texto)", fontSize: "0.875rem", color: "#B8D4E3" }}>
                   Psicólogo
                 </div>
               </div>
             </div>
             <p style={{
-              fontFamily: "'DM Sans', sans-serif",
+              fontFamily: "var(--fonte-texto)",
               fontSize: "0.9rem",
               color: "#B8D4E3",
               lineHeight: 1.75,
@@ -38,7 +38,7 @@ export function Footer() {
               Psicólogo em Contagem – MG. Psicoterapia baseada em evidências, presencial e online.
             </p>
             <address style={{
-              fontFamily: "'DM Sans', sans-serif",
+              fontFamily: "var(--fonte-texto)",
               fontStyle: "normal",
               fontSize: "0.85rem",
               color: "#B8D4E3",
@@ -54,7 +54,7 @@ export function Footer() {
 
           {/* Links */}
           <div style={{ flex: "0 1 180px" }}>
-            <div style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "1rem", color: "#fff", fontWeight: 600, marginBottom: "1rem" }}>
+            <div style={{ fontFamily: "var(--fonte-texto)", fontSize: "1rem", color: "#fff", fontWeight: 600, marginBottom: "1rem" }}>
               Navegação
             </div>
             {[
@@ -67,7 +67,7 @@ export function Footer() {
             ].map((link) => (
               <a key={link.href} href={link.href} style={{
                 display: "block",
-                fontFamily: "'DM Sans', sans-serif",
+                fontFamily: "var(--fonte-texto)",
                 fontSize: "0.9rem",
                 color: "#B8D4E3",
                 textDecoration: "none",
@@ -84,11 +84,11 @@ export function Footer() {
 
           {/* Services */}
           <div style={{ flex: "0 1 220px" }}>
-            <div style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "1rem", color: "#fff", fontWeight: 600, marginBottom: "1rem" }}>
+            <div style={{ fontFamily: "var(--fonte-texto)", fontSize: "1rem", color: "#fff", fontWeight: 600, marginBottom: "1rem" }}>
               Atendimentos
             </div>
             {services.map((s) => (
-              <a key={s.slug} href={`/${s.slug}`} style={{ display: "block", fontFamily: "'DM Sans', sans-serif", fontSize: "0.9rem", color: "#B8D4E3", textDecoration: "none", marginBottom: "0.6rem" }}
+              <a key={s.slug} href={`/${s.slug}`} style={{ display: "block", fontFamily: "var(--fonte-texto)", fontSize: "0.9rem", color: "#B8D4E3", textDecoration: "none", marginBottom: "0.6rem" }}
                 onMouseEnter={(e) => { e.currentTarget.style.color = "#fff"; }}
                 onMouseLeave={(e) => { e.currentTarget.style.color = "#B8D4E3"; }}
               >
@@ -99,7 +99,7 @@ export function Footer() {
 
           {/* Contact info */}
           <div style={{ flex: "0 1 240px" }}>
-            <div style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "1rem", color: "#fff", fontWeight: 600, marginBottom: "1rem" }}>
+            <div style={{ fontFamily: "var(--fonte-texto)", fontSize: "1rem", color: "#fff", fontWeight: 600, marginBottom: "1rem" }}>
               Contato
             </div>
             {[
@@ -109,7 +109,7 @@ export function Footer() {
             ].map((item) => (
               <a key={item.href} href={item.href} target="_blank" rel="noopener noreferrer" style={{
                 display: "block",
-                fontFamily: "'DM Sans', sans-serif",
+                fontFamily: "var(--fonte-texto)",
                 fontSize: "0.875rem",
                 color: "#B8D4E3",
                 textDecoration: "none",
@@ -132,7 +132,7 @@ export function Footer() {
                   color: "#fff",
                   padding: "0.7rem 1.5rem",
                   borderRadius: "2rem",
-                  fontFamily: "'DM Sans', sans-serif",
+                  fontFamily: "var(--fonte-texto)",
                   fontSize: "0.875rem",
                   fontWeight: 500,
                   textDecoration: "none",
@@ -158,10 +158,10 @@ export function Footer() {
           flexWrap: "wrap",
           gap: "1rem",
         }}>
-          <span style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "0.875rem", color: "#B8D4E3" }}>
+          <span style={{ fontFamily: "var(--fonte-texto)", fontSize: "0.875rem", color: "#B8D4E3" }}>
             © {year} Caio Augusto Ferreira, psicólogo. Todos os direitos reservados.
           </span>
-          <span style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "0.875rem", color: "#B8D4E3" }}>
+          <span style={{ fontFamily: "var(--fonte-texto)", fontSize: "0.875rem", color: "#B8D4E3" }}>
             CRP 04/79361
           </span>
         </div>

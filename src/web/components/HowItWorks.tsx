@@ -9,7 +9,7 @@ const detalhes = [
   },
   {
     title: "Sigilo",
-    desc: "Absoluta confidencialidade em todos os atendimentos. Tudo o que é compartilhado em sessão permanece protegido, conforme o Código de Ética Profissional.",
+    desc: "Sigilo profissional em todos os atendimentos, presenciais e online, com as exceções previstas no Código de Ética do psicólogo.",
   },
 ];
 

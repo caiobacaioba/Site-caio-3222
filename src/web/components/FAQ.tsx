@@ -11,7 +11,7 @@ const faqs = [
   },
   {
     q: "O atendimento online tem a mesma eficácia?",
-    a: "Sim. Estudos comprovam que a TCC online é tão eficaz quanto o atendimento presencial para a maioria das demandas. A plataforma é segura, sigilosa e com qualidade de vídeo e áudio adequados para o atendimento.",
+    a: "Para muitas demandas, sim. Pesquisas indicam resultados semelhantes aos do atendimento presencial. A plataforma é segura, sigilosa e com qualidade de vídeo e áudio adequados para o atendimento.",
   },
   {
     q: "Quanto tempo dura um processo terapêutico?",
@@ -22,8 +22,16 @@ const faqs = [
     a: "O consultório fica na Av. João César de Oliveira, 1632, no bairro Eldorado, em Contagem – MG. Atendo com hora marcada. Para quem mora em Belo Horizonte, Betim ou outras cidades, também ofereço atendimento online por videochamada.",
   },
   {
-    q: "Você atende planos de saúde?",
-    a: "Atualmente trabalho com atendimento particular. Para informações sobre valores e formas de pagamento, entre em contato por WhatsApp ou pelo formulário de contato.",
+    q: "A partir de qual idade você atende?",
+    a: "Atendo adultos e adolescentes a partir de 12 anos. No caso dos adolescentes, os responsáveis participam do primeiro contato e autorizam o início do acompanhamento.",
+  },
+  {
+    q: "Você atende planos de saúde? Dá recibo?",
+    a: "O atendimento é particular e eu dou recibo, que pode ser usado no Imposto de Renda e em pedidos de reembolso, conforme as regras do seu plano. Para informações sobre valores e formas de pagamento, entre em contato por WhatsApp ou pelo formulário de contato.",
+  },
+  {
+    q: "Como funciona para remarcar uma sessão?",
+    a: "É só avisar pelo WhatsApp com antecedência. Os prazos estão no contrato que entrego com as informações do atendimento. Se algum ponto não ficar claro, me pergunte.",
   },
   {
     q: "O que é discutido em sessão fica em sigilo?",

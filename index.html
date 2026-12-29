@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Psicólogo em Contagem – MG | Caio Augusto Ferreira</title>
-    <meta name="description" content="Psicólogo em Contagem (Eldorado) com atendimento presencial e online. Terapia Cognitivo-Comportamental (TCC) para ansiedade, depressão, TOC, TDAH e autoestima. Adolescentes e adultos. CRP 04/79361." />
+    <meta name="description" content="Psicólogo em Contagem (Eldorado). TCC para adolescentes e adultos: ansiedade, depressão, TOC, TDAH e autoestima. Presencial e online. CRP 04/79361." />
     <meta name="keywords" content="psicólogo em Contagem, psicólogo Contagem MG, psicólogo Eldorado Contagem, terapia Contagem, psicólogo TCC, terapia cognitivo-comportamental, ansiedade, depressão, TDAH, psicólogo online, Belo Horizonte" />
     <meta name="author" content="Caio Augusto Ferreira" />
     <meta name="robots" content="index, follow" />
@@ -23,57 +23,115 @@
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:url" content="https://psicaioaugusto.com.br/" />
-    <meta property="og:image" content="https://psicaioaugusto.com.br/og-image.png" />
+    <meta property="og:image" content="https://psicaioaugusto.com.br/caio-augusto-psicologo-contagem.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Caio Augusto Ferreira, psicólogo em Contagem – MG" />
+    <meta name="twitter:card" content="summary_large_image" />
 
-    <!-- Fonts (loaded here: an @import after Tailwind's rules is dropped by browsers) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" />
+    <!-- Fontes do próprio site, pedidas logo no começo (as regras estão em src/web/styles.css) -->
+    <link rel="preload" as="font" type="font/woff2" href="/src/web/fonts/dm-sans.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/src/web/fonts/playfair-display.woff2" crossorigin />
 
     <!-- Favicon placeholder -->
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%23B8D4E3'/%3E%3Cpath d='M50 15 C38 15 28 22 24 32 C20 36 18 40 18 45 C18 50 20 54 23 57 C20 60 18 64 18 68 C18 76 25 83 34 83 C36 83 38 82.5 40 82 L50 85 L60 82 C62 82.5 64 83 66 83 C75 83 82 76 82 68 C82 64 80 60 77 57 C80 54 82 50 82 45 C82 40 80 36 76 32 C72 22 62 15 50 15Z' stroke='%231B3A6B' strokeWidth='3' fill='none'/%3E%3C/svg%3E" />
 
-    <!-- Schema.org structured data (local business) -->
+    <!-- Schema.org structured data (consultório e psicólogo) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": ["Psychologist", "MedicalBusiness"],
-      "@id": "https://psicaioaugusto.com.br/#consultorio",
-      "name": "Psicólogo Caio Augusto Ferreira – CRP 04/79361",
-      "description": "Psicólogo em Contagem – MG. Psicoterapia com Terapia Cognitivo-Comportamental (TCC) para adolescentes e adultos, presencial e online.",
-      "url": "https://psicaioaugusto.com.br/",
-      "telephone": "+55-31-99887-9744",
-      "email": "psicaioaugusto@gmail.com",
-      "image": "https://psicaioaugusto.com.br/og-image.png",
-      "priceRange": "$$",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Av. João César de Oliveira, 1632",
-        "addressLocality": "Contagem",
-        "addressRegion": "MG",
-        "postalCode": "32310-000",
-        "addressCountry": "BR"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": -19.9407019,
-        "longitude": -44.0430823
-      },
-      "openingHoursSpecification": {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-        "opens": "09:00",
-        "closes": "20:00"
-      },
-      "hasMap": "https://maps.google.com/?cid=10615445199307685573",
-      "areaServed": ["Contagem", "Belo Horizonte", "Betim", "Brasil (online)"],
-      "knowsAbout": ["Terapia Cognitivo-Comportamental", "Ansiedade", "Depressão", "TOC", "TDAH", "Fobia social", "Autoestima", "Estresse"],
-      "sameAs": ["https://instagram.com/psicaioaugusto"],
-      "founder": {
-        "@type": "Person",
-        "name": "Caio Augusto Ferreira",
-        "jobTitle": "Psicólogo (CRP 04/79361)"
-      }
+      "@graph": [
+        {
+          "@type": "MedicalBusiness",
+          "@id": "https://psicaioaugusto.com.br/#consultorio",
+          "name": "Psicólogo Caio Augusto Ferreira",
+          "description": "Psicólogo em Contagem – MG. Psicoterapia com Terapia Cognitivo-Comportamental (TCC) para adolescentes e adultos, presencial e online.",
+          "url": "https://psicaioaugusto.com.br/",
+          "telephone": "+55-31-99887-9744",
+          "email": "psicaioaugusto@gmail.com",
+          "image": "https://psicaioaugusto.com.br/caio-augusto-psicologo-contagem.jpg",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Av. João César de Oliveira, 1632",
+            "addressLocality": "Contagem",
+            "addressRegion": "MG",
+            "postalCode": "32310-000",
+            "addressCountry": "BR"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": -19.9407019,
+            "longitude": -44.0430823
+          },
+          "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "09:00",
+            "closes": "20:00"
+          },
+          "hasMap": "https://maps.google.com/?cid=10615445199307685573",
+          "areaServed": [
+            "Contagem",
+            "Belo Horizonte",
+            "Betim",
+            "Brasil (online)"
+          ],
+          "knowsAbout": [
+            "Terapia Cognitivo-Comportamental",
+            "Ansiedade",
+            "Depressão",
+            "TOC",
+            "TDAH",
+            "Fobia social",
+            "Autoestima",
+            "Estresse",
+            "Desenvolvimento emocional",
+            "Insônia"
+          ],
+          "sameAs": [
+            "https://instagram.com/psicaioaugusto"
+          ],
+          "founder": {
+            "@id": "https://psicaioaugusto.com.br/#caio"
+          }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://psicaioaugusto.com.br/#caio",
+          "name": "Caio Augusto Ferreira",
+          "jobTitle": "Psicólogo",
+          "identifier": {
+            "@type": "PropertyValue",
+            "propertyID": "CRP",
+            "value": "04/79361"
+          },
+          "url": "https://psicaioaugusto.com.br/",
+          "image": "https://psicaioaugusto.com.br/caio-retrato.webp",
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Anhanguera Contagem"
+          },
+          "award": [
+            "Prêmio Jovem Pesquisador, Brain, Behavior and Emotions 2024",
+            "Prêmio Jovem Pesquisador, Brain, Behavior and Emotions 2025"
+          ],
+          "knowsAbout": [
+            "Terapia Cognitivo-Comportamental"
+          ],
+          "worksFor": {
+            "@id": "https://psicaioaugusto.com.br/#consultorio"
+          },
+          "sameAs": [
+            "https://instagram.com/psicaioaugusto"
+          ]
+        }
+      ]
     }
     </script>
   </head>

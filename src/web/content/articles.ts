@@ -27,15 +27,23 @@ export const articles: Article[] = [
     slug: "como-definir-metas-e-cumprir",
     title: "Como definir metas para 2027 e conseguir cumprir",
     description:
-      "Aprenda a criar metas possíveis com base na TCC: comportamento claro, tamanho certo, dia marcado e um plano para quando a semana sair do trilho.",
+      "Como definir metas para 2027 que cabem na sua semana: 8 passos com base na TCC, exemplos por área da vida e um modelo para copiar e preencher.",
     date: "2026-12-29",
-    readingMinutes: 5,
+    readingMinutes: 7,
     tags: ["Metas", "Hábitos"],
     related: ["como-parar-de-procrastinar", "autocobranca-e-perfeccionismo", "tecnicas-de-regulacao-emocional"],
     content: `
-Uma meta com boas chances de sair do papel tem cinco partes: um motivo que é seu, um comportamento que dá para ver, um tamanho possível, dia e hora marcados e um jeito de acompanhar. Se a sua lista para 2027 tem só o resultado ("ficar em forma", "guardar dinheiro"), faltam quatro.
+Para definir metas que você consiga cumprir, dê a cada uma cinco partes: um motivo que é seu, um comportamento que dá para ver, um tamanho possível, dia e hora marcados e um jeito de acompanhar. Se a sua lista para 2027 tem só o resultado ("ficar em forma", "guardar dinheiro"), faltam quatro.
 
-Promessa de Ano-Novo tem má fama, mas os números são melhores do que se imagina. Em um estudo sueco com 1.066 pessoas, 55% das que responderam um ano depois diziam ter mantido a resolução (Oscarsson e colegas, 2020). O jeito de escrever a meta fez diferença, e é disso que este texto trata.
+Abaixo estão o passo a passo, exemplos por área da vida e um modelo para copiar.
+
+## É verdade que só 8% cumprem as metas?
+
+Todo fim de ano essa conta reaparece, em geral atribuída à Universidade de Scranton, nos Estados Unidos. O estudo que pesquisadores de lá publicaram em 2002 diz outra coisa: seis meses depois do Ano-Novo, 46% das pessoas que fizeram uma resolução relataram ter mantido a mudança. Entre as que também queriam mudar algo, mas deixaram para depois, foram 4% (Norcross e colegas, 2002).
+
+Em um estudo sueco com 1.066 pessoas, 55% das que responderam um ano depois diziam ter mantido a resolução (Oscarsson e colegas, 2020). Os dois números dependem do que cada um contou sobre si, então cabe um desconto. Mesmo assim, estão longe de 8%.
+
+Um detalhe do estudo de 2002 interessa aqui: depois da virada, quem se saiu bem usou mais estratégias cognitivo-comportamentais do que quem desistiu. Os passos deste texto vêm dessa linha.
 
 ## Por que algumas metas não saem do papel
 
@@ -46,6 +54,12 @@ Os motivos costumam ser bem menos dramáticos do que "falta de força de vontade
 - depende de estar com vontade;
 - é de outra pessoa (do chefe, da família, do vizinho que corre maratona);
 - não prevê o que fazer depois da primeira falha.
+
+## Quantas metas definir para o ano
+
+Provavelmente menos do que cabem na sua lista. Em experimentos publicados em 2012, planejar quando, onde e como agir ajudou quem tinha uma meta só. Com várias ao mesmo tempo, o benefício em geral sumiu: ver tudo junto fez a execução parecer mais difícil e enfraqueceu o compromisso (Dalton e Spiller, 2012).
+
+Uma saída prática é escolher uma ou duas para janeiro e deixar as outras em uma lista com data de revisão, como 1º de abril.
 
 ## 1. Comece pelo motivo
 
@@ -92,7 +106,33 @@ Você vai falhar em algum dia, e convém ter combinado o que fazer. Um estudo so
 
 Uma regra que cabe em um papelzinho: **faltei uma vez, volto na próxima data marcada, sem compensar em dobro.**
 
-## Um exemplo completo
+## Exemplos de metas para 2027 por área
+
+A primeira parte é como a meta costuma aparecer. A segunda é a versão que dá para fazer em um dia comum. Troque números e horários pelos seus.
+
+- **Saúde:** "cuidar mais de mim" vira "marcar a consulta de rotina até 15 de janeiro".
+- **Sono:** "dormir melhor" vira "levantar às 6h30 todos os dias, inclusive no sábado".
+- **Dinheiro:** "gastar menos" vira "anotar os gastos da semana no domingo, às 18h".
+- **Estudos:** "estudar para o concurso" vira "resolver dez questões de segunda a quinta, às 19h30, na mesa da cozinha".
+- **Trabalho:** "mudar de emprego" vira "atualizar o currículo até dia 10 e enviar dois por semana".
+- **Leitura:** "ler mais" vira "ler cinco páginas depois do almoço".
+- **Família:** "estar mais presente" vira "jantar sem celular na mesa às terças e quintas".
+- **Descanso:** "desacelerar" vira "deixar dois domingos por mês sem compromisso marcado".
+
+## Modelo de meta para copiar
+
+Cole no bloco de notas e preencha uma vez para cada meta:
+
+- **Motivo:** isso é importante para mim porque...
+- **Comportamento:** eu vou...
+- **Quando e onde:** no dia..., às..., em...
+- **Confiança:** nota de 0 a 10 (abaixo de 7, diminua o tamanho)
+- **Se, então:** se acontecer..., então eu...
+- **Obstáculo:** se... atrapalhar, então eu...
+- **Registro:** vou marcar em...
+- **Revisão:** todo dia... do mês
+
+### Um exemplo preenchido
 
 - **Motivo:** quero chegar menos cansado ao fim do dia.
 - **Comportamento:** caminhar 20 minutos, terça e quinta.
@@ -114,10 +154,12 @@ Definir objetivos e testar caminhos é parte do trabalho em TCC. Atendo adolesce
 
 ## Referências
 
+- Dalton, A. N. e Spiller, S. A. (2012). [Too much of a good thing: the benefits of implementation intentions depend on the number of goals](https://doi.org/10.1086/664500). *Journal of Consumer Research*.
 - Epton, T., Currie, S. e Armitage, C. J. (2017). [Unique effects of setting goals on behavior change](https://doi.org/10.1037/ccp0000260). *Journal of Consulting and Clinical Psychology*.
 - Gollwitzer, P. M. e Sheeran, P. (2006). [Implementation intentions and goal achievement](https://doi.org/10.1016/S0065-2601%2806%2938002-1). *Advances in Experimental Social Psychology*.
 - Harkin, B. e colegas (2016). [Does monitoring goal progress promote goal attainment?](https://doi.org/10.1037/bul0000025). *Psychological Bulletin*.
 - Lally, P. e colegas (2010). [How are habits formed](https://doi.org/10.1002/ejsp.674). *European Journal of Social Psychology*.
+- Norcross, J. C., Mrykalo, M. S. e Blagys, M. D. (2002). [Auld lang syne: success predictors, change processes, and self-reported outcomes of New Year's resolvers and nonresolvers](https://doi.org/10.1002/jclp.1151). *Journal of Clinical Psychology*.
 - Oscarsson, M. e colegas (2020). [A large-scale experiment on New Year's resolutions](https://doi.org/10.1371/journal.pone.0234097). *PLoS One*.
 - Wang, G., Wang, Y. e Gai, X. (2021). [Mental contrasting with implementation intentions](https://doi.org/10.3389/fpsyg.2021.565202). *Frontiers in Psychology*.
 `,

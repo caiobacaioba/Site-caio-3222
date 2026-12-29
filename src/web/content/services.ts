@@ -700,7 +700,7 @@ Por algumas semanas, você anota situações que mexeram com você: o que aconte
 
 ### 4. Descobrir o que importa
 
-Valores são direções, como ser um pai presente ou fazer um trabalho honesto. Metas são pontos no caminho. Quando as duas coisas estão claras, fica mais fácil recusar o que não combina.
+Valores são direções, como ser um pai presente ou fazer um trabalho honesto. [Metas](/artigos/como-definir-metas-e-cumprir) são pontos no caminho. Quando as duas coisas estão claras, fica mais fácil recusar o que não combina.
 
 ### 5. Levar para a semana
 

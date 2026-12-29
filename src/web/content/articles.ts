@@ -874,7 +874,7 @@ Procure um **médico** se houver ronco alto com pausas na respiração, vontade 
 
 Procure um **psicólogo** se a insônia já dura semanas, se o medo de não dormir começa no fim da tarde ou se ela veio junto com [ansiedade](/artigos/ansiedade-quando-procurar-psicologo), [desânimo](/artigos/depressao-sinais-e-tratamento) ou [esgotamento](/artigos/burnout-sinais-de-esgotamento).
 
-Ofereço a TCC para insônia [no Eldorado, em Contagem](/psicologo-eldorado-contagem), e [online](/terapia-cognitivo-comportamental-online). Para marcar uma conversa, use o botão do WhatsApp no fim desta página.
+Ofereço a TCC para insônia [no Eldorado, em Contagem](/psicologo-eldorado-contagem), e [online](/terapia-cognitivo-comportamental-online). Veja [como funciona o tratamento da insônia](/terapia-para-insonia-contagem), etapa por etapa. Para marcar uma conversa, use o botão do WhatsApp no fim desta página.
 
 ## Referências
 

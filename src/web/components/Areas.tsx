@@ -42,6 +42,12 @@ const areas: { title: string; desc: string; slug: string; link: string }[] = [
     link: "Como funciona o tratamento do estresse",
   },
   {
+    title: "Insônia",
+    desc: "Dificuldade para pegar no sono, continuar dormindo ou descansar, com cansaço e irritação no dia seguinte.",
+    slug: "terapia-para-insonia-contagem",
+    link: "Como funciona o tratamento da insônia",
+  },
+  {
     title: "Desenvolvimento emocional",
     desc: "Autoconhecimento, inteligência emocional e construção de uma vida mais alinhada com seus valores e propósitos.",
     slug: "terapia-para-desenvolvimento-emocional-contagem",

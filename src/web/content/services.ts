@@ -56,7 +56,7 @@ export const services: Service[] = [
 Sentir ansiedade é normal: ela nos prepara para lidar com desafios. Ela passa a merecer cuidado quando fica intensa, frequente e começa a atrapalhar a vida. Alguns sinais comuns:
 
 - Preocupação constante e difícil de controlar, mesmo com coisas pequenas
-- Tensão muscular, dor de cabeça, aperto no peito ou problemas de sono
+- Tensão muscular, dor de cabeça, aperto no peito ou [problemas de sono](/terapia-para-insonia-contagem)
 - Crises de medo intenso, com coração acelerado e falta de ar (crises de pânico)
 - Evitar lugares, pessoas ou tarefas por medo do que pode acontecer
 - Irritabilidade, cansaço e dificuldade de concentração
@@ -619,7 +619,7 @@ Para o que não muda agora, trabalhamos os pensamentos que aumentam a pressão (
 
 ### 5. Recuperação de verdade
 
-Descanso também se planeja: sono, movimento, gente de quem você gosta e algum tempo sem função nenhuma. Se o sono já está ruim, veja [o que fazer na insônia](/artigos/insonia-o-que-fazer).
+Descanso também se planeja: sono, movimento, gente de quem você gosta e algum tempo sem função nenhuma. Se o sono já está ruim há semanas, veja [como funciona o tratamento da insônia](/terapia-para-insonia-contagem).
 
 ### 6. Plano para a próxima fase difícil
 
@@ -654,6 +654,114 @@ Jornada abusiva, assédio e equipe reduzida pela metade são problemas do trabal
     ],
     relatedArticles: ["burnout-sinais-de-esgotamento", "como-dizer-nao", "insonia-o-que-fazer"],
     serviceType: "Psicoterapia para estresse e sobrecarga (Terapia Cognitivo-Comportamental)",
+    areaServed: ["Contagem", "Belo Horizonte", "Betim"],
+  },
+  {
+    slug: "terapia-para-insonia-contagem",
+    nome: "Tratamento da insônia em Contagem",
+    menuLabel: "Terapia para insônia",
+    seoTitle: "Tratamento da Insônia em Contagem – MG | TCC | Caio Augusto",
+    description:
+      "Como funciona o tratamento da insônia com TCC-I: diário do sono, ajuste do tempo na cama e plano para recaídas. Eldorado, em Contagem, e online.",
+    h1: "Como funciona o tratamento da",
+    h1Accent: "insônia",
+    lead:
+      "Depois de semanas dormindo mal, muita gente fica alerta só de deitar. A Terapia Cognitivo-Comportamental para insônia, a TCC-I, trabalha os hábitos e os pensamentos que mantêm esse ciclo.",
+    facts: [
+      { label: "Abordagem", value: "TCC para insônia (TCC-I)" },
+      DEFAULT_FACTS_PRESENCIAL,
+      DEFAULT_FACTS_ONLINE,
+      DEFAULT_FACTS_SESSAO,
+    ],
+    content: `
+## Quando vale procurar tratamento
+
+- você demora a pegar no sono, acorda no meio da noite ou desperta antes da hora
+- isso acontece três noites ou mais por semana
+- o dia seguinte vem com cansaço, irritação ou dificuldade de concentração
+- a preocupação com a noite começa ainda à tarde
+- você já mudou os hábitos e continua dormindo mal
+
+Quando esse quadro passa de três meses, a diretriz brasileira fala em insônia crônica ([Drager e colegas, 2023](https://doi.org/10.1055/s-0043-1776281)). Você não precisa esperar esse prazo para pedir ajuda.
+
+Se a dificuldade é nesta noite, comece por [o que fazer quando você não consegue dormir](/artigos/insonia-o-que-fazer).
+
+## O tratamento, etapa por etapa
+
+### 1. Avaliação
+
+Conversamos sobre quando a insônia começou, os seus horários, o trabalho, a saúde, os remédios, o café e o álcool. Também procuro sinais de ansiedade, depressão e de outros problemas do sono, que podem precisar de avaliação médica.
+
+### 2. Diário do sono
+
+Por uma ou duas semanas, você anota de manhã a hora em que deitou, quanto acha que demorou para dormir, quantas vezes acordou e quando levantou. Leva poucos minutos e mostra de onde o tratamento deve partir.
+
+### 3. A cama volta a ser lugar de dormir
+
+Com o tempo, quem passa horas acordado na cama aprende a ficar alerta nela. Para desfazer isso, você deita quando está com sono, levanta se ele não vem e acorda no mesmo horário todos os dias. O nome técnico é controle de estímulos.
+
+### 4. Ajuste do tempo na cama
+
+Imagine alguém que fica nove horas na cama e dorme seis. Por um período, essa pessoa combina um horário mais curto, próximo do que dorme de verdade. Quando o sono fica mais contínuo, o tempo aumenta aos poucos.
+
+No começo, essa etapa pode dar mais sono durante o dia. Por isso, planejamos juntos e levamos em conta a direção e o trabalho. Ela pode não servir para quem trabalha em turnos, dirige ou opera máquinas no trabalho, tem epilepsia ou já teve episódios de mania. Nesses casos, usamos outras partes do tratamento.
+
+> Não faça essa etapa por conta própria. Ela depende de avaliação e de acompanhamento.
+
+### 5. Pensamentos que mantêm o alerta
+
+"Se eu não dormir agora, amanhã está perdido." Quanto maior a cobrança, mais difícil fica dormir. Examinamos essas ideias com base no seu diário e no que aconteceu de fato depois das noites ruins.
+
+### 6. Desacelerar
+
+Treinamos relaxamento e um horário, mais cedo, para cuidar das preocupações. Luz, café, álcool e telas entram como apoio.
+
+### 7. Plano para as próximas noites ruins
+
+Elas vão acontecer de vez em quando. Você termina sabendo o que fazer nos primeiros dias, para que uma semana difícil não vire meses.
+
+## O que dizem as pesquisas
+
+As diretrizes do Brasil e da Europa indicam a TCC-I como primeira escolha para a insônia crônica em adultos ([Drager e colegas, 2023](https://doi.org/10.1055/s-0043-1776281); [Riemann e colegas, 2023](https://doi.org/10.1111/jsr.14035)).
+
+- Uma revisão de 20 estudos, com 1.162 adultos, comparou a TCC-I com grupos sem tratamento ativo. Quem fez a TCC-I passou a dormir cerca de 19 minutos mais rápido e a ficar 26 minutos a menos acordado durante a noite. O tempo total de sono quase não mudou logo após o tratamento: o ganho foi um sono mais contínuo ([Trauer e colegas, 2015](https://doi.org/10.7326/M14-2841)).
+- Em um estudo da USP com 227 adultos, a gravidade da insônia caiu com seis sessões de TCC em grupo, e a melhora continuava seis meses depois ([El Rafihi-Ferreira e colegas, 2024](https://doi.org/10.1037/ccp0000881)).
+- Um estudo com 65 adultos comparou seis sessões de TCC-I por vídeo e no consultório. O resultado por vídeo não ficou atrás do presencial ([Arnedt e colegas, 2021](https://doi.org/10.1093/sleep/zsaa136)).
+
+São médias. O resultado varia de pessoa para pessoa, e nem todos melhoram com a TCC-I.
+
+## E o remédio?
+
+Pode ter lugar no tratamento, e quem decide é o médico. Se você já usa algum, não pare nem mude a dose por conta própria, porque a retirada pode precisar ser gradual. A terapia pode acontecer ao mesmo tempo.
+
+## Quando passar pelo médico
+
+Marque uma consulta se você ronca alto e tem pausas na respiração, sente uma vontade incômoda de mexer as pernas à noite ou dorme sem querer durante o dia. Faça o mesmo se dorme muito pouco sem sentir falta e com energia fora do comum.
+`,
+    faqs: [
+      {
+        q: "Quantas sessões dura o tratamento da insônia?",
+        a: "Os programas de TCC para insônia costumam ter de quatro a oito sessões. Pode levar mais tempo quando há ansiedade, depressão ou outra questão junto. Revisamos o seu diário ao longo do processo para decidir os próximos passos.",
+      },
+      {
+        q: "Preciso fazer exame do sono antes?",
+        a: "Na maioria dos casos, não. A insônia é identificada pela conversa clínica e pelo diário. A polissonografia, que é o exame do sono, costuma ser pedida quando o médico suspeita de outro problema, como apneia, ou quando o tratamento não funciona.",
+      },
+      {
+        q: "Já fiz tudo de higiene do sono e não adiantou. E agora?",
+        a: "Isso é comum. Para a insônia crônica, a diretriz brasileira não recomenda a higiene do sono como único tratamento. Na TCC-I, ela é só um apoio, e o trabalho principal está nas outras etapas.",
+      },
+      {
+        q: "O tratamento da insônia pode ser online?",
+        a: "Pode. As etapas são as mesmas: você preenche o diário em casa e conversamos sobre ele na sessão, por vídeo. Também dá para combinar sessões online e presenciais.",
+      },
+      {
+        q: "Atende adolescentes com insônia?",
+        a: "Sim, a partir de 12 anos, com autorização dos responsáveis. Nessa idade, o sono costuma chegar mais tarde, e a avaliação ajuda a separar isso de uma insônia. Os estudos com adolescentes mostram bons resultados, mas são menos numerosos do que os com adultos.",
+      },
+    ],
+    relatedArticles: ["insonia-o-que-fazer", "como-parar-de-pensar-demais", "ansiedade-quando-procurar-psicologo"],
+    serviceType: "Psicoterapia para insônia (Terapia Cognitivo-Comportamental para insônia, TCC-I)",
     areaServed: ["Contagem", "Belo Horizonte", "Betim"],
   },
   {
@@ -792,6 +900,7 @@ Adultos e adolescentes a partir de 12 anos (com autorização dos responsáveis)
 - Ansiedade, crises de pânico e preocupação excessiva
 - Tristeza persistente e desânimo
 - Estresse, esgotamento e dificuldades no trabalho
+- [Insônia](/terapia-para-insonia-contagem)
 - Autoestima e relacionamentos
 
 Compare os formatos em [Terapia online ou presencial: qual escolher?](/artigos/terapia-online-ou-presencial) Se ainda estiver escolhendo o profissional, veja [o que conferir e perguntar antes de marcar](/artigos/como-escolher-psicologo-em-contagem).
@@ -846,6 +955,7 @@ A vida adulta traz muitas demandas ao mesmo tempo: trabalho, relacionamentos, fa
 - [TOC](/terapia-para-toc-contagem) e pensamentos intrusivos
 - [Fobia social](/terapia-para-fobia-social-contagem) e medo do julgamento dos outros
 - [TDAH](/terapia-para-tdah-contagem) na vida adulta e dificuldade de organização
+- [Insônia](/terapia-para-insonia-contagem) e preocupação com o sono
 - Conflitos em relacionamentos e [desenvolvimento emocional](/terapia-para-desenvolvimento-emocional-contagem)
 
 ## Psicoterapia para adolescentes

@@ -53,6 +53,12 @@ const areas: { title: string; desc: string; slug: string; link: string }[] = [
     slug: "terapia-para-desenvolvimento-emocional-contagem",
     link: "Como funciona a terapia para desenvolvimento emocional",
   },
+  {
+    title: "Adolescência",
+    desc: "Atendimento a partir de 12 anos, com participação da família e respeito ao sigilo do adolescente.",
+    slug: "psicologo-para-adolescentes-contagem",
+    link: "Como funciona a terapia para adolescentes",
+  },
 ];
 
 export function Areas() {

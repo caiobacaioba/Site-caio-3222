@@ -926,7 +926,7 @@ Alguns psicólogos atendem crianças. Outros, adolescentes, adultos, casais ou i
 
 Por isso, diga em poucas palavras o que você procura e pergunte como ele costuma trabalhar com isso.
 
-Se a terapia for para um adolescente, pelo menos um responsável precisa autorizar. A família recebe só o que for essencial para ajudar, e o restante fica em sigilo (Código de Ética, artigos 8º e 13).
+Se a terapia for para um adolescente, pelo menos um responsável precisa autorizar. A família recebe só o que for essencial para ajudar, e o restante fica em sigilo (Código de Ética, artigos 8º e 13). Veja [como funciona a terapia para adolescentes](/psicologo-para-adolescentes-contagem).
 
 ## 3. Entenda a abordagem
 
@@ -1116,7 +1116,7 @@ Os sinais variam de pessoa para pessoa, mas alguns são frequentes:
 - dificuldade de concentração e de tomar decisões;
 - sentimento de culpa ou de não ter valor;
 - isolamento de amigos e familiares;
-- irritabilidade, especialmente em adolescentes.
+- irritabilidade, especialmente em [adolescentes](/psicologo-para-adolescentes-contagem).
 
 Quando vários desses sinais aparecem juntos por **duas semanas ou mais** e atrapalham a rotina, é hora de procurar avaliação profissional.
 
@@ -1415,7 +1415,7 @@ Se as respostas ficarem divididas, escolha um formato, experimente por algumas s
 
 ### Adolescente pode fazer terapia online?
 
-Pode, com a autorização de pelo menos um responsável. Atendo a partir de 12 anos. O adolescente também precisa de um lugar onde consiga falar sem que a família escute.
+Pode, com a autorização de pelo menos um responsável. Atendo a partir de 12 anos. O adolescente também precisa de um lugar onde consiga falar sem que a família escute. Veja [como funciona a terapia para adolescentes](/psicologo-para-adolescentes-contagem).
 
 ### A sessão online é gravada?
 

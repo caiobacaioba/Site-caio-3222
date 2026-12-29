@@ -852,6 +852,127 @@ Fica de fora a promessa de "melhor versão em 21 dias". O que dá para combinar 
     areaServed: ["Contagem", "Belo Horizonte", "Betim"],
   },
   {
+    slug: "psicologo-para-adolescentes-contagem",
+    nome: "Psicoterapia para adolescentes em Contagem",
+    menuLabel: "Terapia para adolescentes",
+    seoTitle: "Psicólogo para Adolescentes em Contagem – MG | Caio Augusto",
+    description:
+      "Terapia para adolescentes a partir de 12 anos: como os pais participam, autorização e sigilo. Presencial no Eldorado, em Contagem, e online.",
+    h1: "Psicólogo para adolescentes em",
+    h1Accent: "Contagem",
+    lead:
+      "Seu filho ou sua filha mudou, e você não sabe se é uma fase ou se precisa de ajuda. Veja como a terapia funciona a partir dos 12 anos, como a família participa e o que fica em sigilo.",
+    facts: [
+      { label: "Idade", value: "A partir de 12 anos" },
+      DEFAULT_FACTS_PRESENCIAL,
+      DEFAULT_FACTS_ONLINE,
+      DEFAULT_FACTS_SESSAO,
+    ],
+    content: `
+## É fase ou é hora de procurar ajuda?
+
+Mudar de humor, querer mais privacidade e discordar dos pais faz parte da idade. A [Sociedade Brasileira de Pediatria](https://www.sbp.com.br/pediatria-para-familias/medicina-do-adolescente/saude-mental-na-adolescencia-o-que-os-pais-podem-fazer-e-quando-devem-procurar-ajuda/) orienta atenção quando as emoções ficam intensas, não passam e atrapalham a rotina.
+
+Vale marcar uma conversa se você percebe:
+
+- tristeza, irritação ou isolamento por mais de duas semanas
+- preocupação constante, com dificuldade para relaxar
+- abandono de amigos, esporte ou atividades de que gostava
+- notas em queda ou sofrimento para ir à escola
+- mudança grande no sono ou no apetite
+- dores de cabeça ou de barriga frequentes, sem causa encontrada na consulta médica
+- autocrítica pesada com a aparência ou o desempenho
+
+Você não precisa saber o nome do problema. Entender isso faz parte da avaliação. Atendo adolescentes com [ansiedade](/terapia-para-ansiedade-contagem), [depressão](/terapia-para-depressao-contagem), [fobia social](/terapia-para-fobia-social-contagem), [TDAH](/terapia-para-tdah-contagem), [insônia](/terapia-para-insonia-contagem) e dificuldades de [autoestima](/terapia-para-autoestima-contagem).
+
+## Como funciona, passo a passo
+
+### 1. Primeiro contato com os responsáveis
+
+Um dos responsáveis me chama no WhatsApp e diz a idade e, em poucas palavras, o que preocupa. Os detalhes ficam para a conversa. Nela, ouço a história, a rotina, a escola, a saúde e o que a família já tentou.
+
+### 2. Autorização por escrito
+
+Antes de começar, preciso da autorização assinada por pelo menos um responsável legal. É uma exigência da [Resolução 13/2022 do Conselho Federal de Psicologia](https://www.in.gov.br/en/web/dou/-/resolucao-n-13-de-15-de-junho-de-2022-408911936). Quando há dois responsáveis, o [CRP de Minas Gerais](https://acervodigital.crp04.org.br/wp-content/uploads/tainacan-items/9483/81536/Cartilha-Formei-e-agora.pdf) recomenda pedir a autorização de ambos.
+
+### 3. Conversa com o adolescente
+
+Reservo um momento só com o adolescente, para ouvir a versão dele. Explico como a terapia funciona e o que fica em sigilo. Também pergunto o que ele gostaria que mudasse, mesmo que seja diferente do que os pais esperam.
+
+### 4. Sessões
+
+As sessões são individuais e geralmente semanais no início. Partimos de situações da semana: a prova, a briga com um amigo, a vergonha de falar na frente da turma. Na [Terapia Cognitivo-Comportamental](/artigos/o-que-e-terapia-cognitivo-comportamental), o adolescente aprende a perceber o que pensa, sente e faz nessas horas. Depois, testa outras respostas entre uma sessão e outra.
+
+### 5. Conversas com a família
+
+Ao longo do processo, combinamos conversas com os responsáveis. O adolescente sabe antes que elas vão acontecer e o que pretendo dizer. Falamos de como ajudar em casa: rotina, limites, celular, estudos e o jeito de conversar.
+
+### 6. Revisão
+
+De tempos em tempos, revemos os objetivos. Assim, decidimos juntos se é hora de continuar, espaçar as sessões ou encerrar.
+
+## O que fica em sigilo
+
+O adolescente fala com mais liberdade quando confia no sigilo. Por isso, os detalhes das sessões ficam entre nós.
+
+Aos responsáveis, comunico o estritamente essencial para que possam ajudar, como determina o [Código de Ética do psicólogo](https://site.cfp.org.br/wp-content/uploads/2012/07/codigo-de-etica-psicologia.pdf), no artigo 13.
+
+- **Converso com os responsáveis sobre:** como a família pode ajudar, orientações para casa e a necessidade de consultar outro profissional
+- **Fica com o adolescente:** o que ele conta sobre amizades, namoro, conflitos e sentimentos
+
+Se houver risco importante para a saúde ou a segurança dele, aviso os responsáveis. Em algumas situações, a lei também obriga o psicólogo a comunicar as autoridades. Explico isso a todos logo no começo.
+
+## Se ele não quer ir
+
+É comum, principalmente quando a ideia parte dos pais. Algumas atitudes ajudam:
+
+- conte o que você percebeu, sem rótulo: "Você tem dormido mal e parou de ver seus amigos. Isso me preocupa."
+- convide para uma primeira conversa, sem exigir que ele continue
+- explique que os detalhes da sessão ficam em sigilo
+- deixe que ele participe das escolhas, como o horário e o formato, presencial ou online
+- evite usar a terapia como castigo ou levar sem avisar
+
+## O que dizem as pesquisas
+
+Em um estudo com 74.589 estudantes brasileiros de 12 a 17 anos, três em cada dez tinham sinais de sofrimento emocional em um questionário de triagem ([Lopes e colegas, 2016](https://doi.org/10.1590/s01518-8787.2016050006690)).
+
+- **Ansiedade:** em uma revisão com crianças e adolescentes, 49% dos que fizeram TCC já não tinham o transtorno de ansiedade principal logo após o tratamento. Entre os que esperavam ou não fizeram tratamento, foram 18%. A vantagem da TCC sobre outros tratamentos ainda é incerta ([James e colegas, 2020](https://doi.org/10.1002/14651858.CD013162.pub2)).
+- **Confiança no terapeuta:** em 28 estudos, quanto melhor a relação do adolescente com o terapeuta, melhor tendia a ser o resultado ([Murphy e Hutton, 2018](https://doi.org/10.1111/jcpp.12767)).
+- **Participação da família:** na depressão, incluir os responsáveis trouxe um ganho pequeno ([Dippel e colegas, 2022](https://doi.org/10.1111/papt.12392)). Na ansiedade, ainda não dá para saber se isso aumenta o resultado ([Cardy e colegas, 2020](https://doi.org/10.1007/s10567-020-00324-2)).
+
+São médias. O resultado varia de pessoa para pessoa.
+
+## Quando procurar também o médico
+
+Mudança rápida de peso, dores que não passam, desmaios ou sono muito alterado pedem consulta com o pediatra ou o médico da família. Quando for o caso, também oriento a procura por um psiquiatra. A decisão sobre remédio é sempre do médico.
+`,
+    faqs: [
+      {
+        q: "A partir de qual idade você atende?",
+        a: "A partir de 12 anos. Para crianças mais novas, procure um psicólogo que trabalhe com atendimento infantil.",
+      },
+      {
+        q: "Preciso da autorização do pai e da mãe?",
+        a: "A regra exige a autorização por escrito de pelo menos um responsável legal. O Conselho de Psicologia de Minas Gerais recomenda pedir a dos dois, quando houver. Se há separação ou guarda em discussão, me conte no primeiro contato.",
+      },
+      {
+        q: "Os pais entram na sessão?",
+        a: "As sessões costumam ser só com o adolescente. Os responsáveis participam do começo e de conversas combinadas ao longo do processo.",
+      },
+      {
+        q: "Adolescente pode fazer terapia online?",
+        a: "Pode, com a mesma autorização. Ele precisa de internet estável e de um lugar onde consiga falar sem que ninguém escute. Se isso for difícil em casa, o presencial costuma ser melhor.",
+      },
+      {
+        q: "Tenho menos de 18 anos. Posso procurar você sozinho?",
+        a: "Pode me escrever e contar o que está acontecendo, em poucas palavras. Para começar o acompanhamento, preciso da autorização de um responsável. Se for difícil falar em casa, um adulto de confiança da família ou da escola pode ajudar nessa conversa.",
+      },
+    ],
+    relatedArticles: ["como-escolher-psicologo-em-contagem", "terapia-online-ou-presencial", "ansiedade-quando-procurar-psicologo"],
+    serviceType: "Psicoterapia para adolescentes (Terapia Cognitivo-Comportamental)",
+    areaServed: ["Contagem", "Belo Horizonte", "Betim"],
+  },
+  {
     slug: "terapia-cognitivo-comportamental-online",
     menuLabel: "TCC online",
     seoTitle: "TCC Online: Terapia Cognitivo-Comportamental | Caio Augusto",
@@ -962,7 +1083,7 @@ A vida adulta traz muitas demandas ao mesmo tempo: trabalho, relacionamentos, fa
 
 A adolescência é uma fase de muitas mudanças, e nem sempre é fácil falar sobre o que se sente. Na terapia, o adolescente encontra um espaço seguro e sigiloso para lidar com ansiedade, pressão escolar, relações com amigos e família, autoestima e emoções intensas.
 
-Atendo a partir de 12 anos. Os responsáveis participam do início do processo e recebem orientações quando necessário, sempre respeitando o sigilo do adolescente, dentro do que prevê o Código de Ética do psicólogo.
+Atendo a partir de 12 anos. Os responsáveis participam do início do processo e recebem orientações quando necessário, sempre respeitando o sigilo do adolescente, dentro do que prevê o Código de Ética do psicólogo. Veja [como funciona a terapia para adolescentes](/psicologo-para-adolescentes-contagem), do primeiro contato ao sigilo.
 
 ## Como funciona o atendimento
 

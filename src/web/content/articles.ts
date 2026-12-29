@@ -328,7 +328,7 @@ Atendo adolescentes e adultos [no Eldorado, em Contagem](/psicologo-eldorado-con
 - Gross, J. J. (2015). [Emotion regulation: current status and future prospects](https://doi.org/10.1080/1047840X.2014.940781). *Psychological Inquiry*.
 - Kross, E. e colegas (2014). [Self-talk as a regulatory mechanism](https://doi.org/10.1037/a0035173). *Journal of Personality and Social Psychology*.
 - Lieberman, M. D. e colegas (2007). [Putting feelings into words](https://doi.org/10.1111/j.1467-9280.2007.01916.x). *Psychological Science*.
-- Linehan, M. M. (2018). *Treinamento de habilidades em DBT: manual de terapia comportamental dialética para o terapeuta*. Artmed.
+- Linehan, M. M. (2018). *Treinamento de habilidades em DBT: manual de terapia comportamental dialética para o terapeuta*. 2ª edição. Artmed.
 - Webb, T. L., Miles, E. e Sheeran, P. (2012). [Dealing with feeling](https://doi.org/10.1037/a0027600). *Psychological Bulletin*.
 `,
   },
@@ -798,7 +798,7 @@ Com as semanas, a cama deixa de ser sinal de sono e vira sinal de alerta. Por is
 
 ## O que é a TCC para insônia
 
-A Terapia Cognitivo-Comportamental para insônia, conhecida pela sigla TCC-I, é um tratamento estruturado, feito em geral em 4 a 8 sessões. Diretrizes do Brasil, da Europa e dos Estados Unidos a indicam como **primeira escolha para insônia crônica em adultos**, antes dos remédios (Drager e colegas, 2023; Riemann e colegas, 2023; Qaseem e colegas, 2016).
+A Terapia Cognitivo-Comportamental para insônia, conhecida pela sigla TCC-I, é um tratamento estruturado, feito em geral em 4 a 8 sessões. Diretrizes do Brasil, da Europa e dos Estados Unidos a indicam como **primeira escolha para insônia crônica em adultos**, antes dos remédios (Drager e colegas, 2023; Riemann e colegas, 2023; Qaseem e colegas, 2016). É um dos tratamentos que ofereço, presencialmente e online.
 
 As partes principais são:
 
@@ -831,7 +831,7 @@ Procure um **médico** se houver ronco alto com pausas na respiração, vontade 
 
 Procure um **psicólogo** se a insônia já dura semanas, se o medo de não dormir começa no fim da tarde ou se ela veio junto com [ansiedade](/artigos/ansiedade-quando-procurar-psicologo), [desânimo](/artigos/depressao-sinais-e-tratamento) ou [esgotamento](/artigos/burnout-sinais-de-esgotamento).
 
-Atendo adolescentes e adultos com TCC [no Eldorado, em Contagem](/psicologo-eldorado-contagem), e [online](/terapia-cognitivo-comportamental-online).
+Ofereço a TCC para insônia [no Eldorado, em Contagem](/psicologo-eldorado-contagem), e [online](/terapia-cognitivo-comportamental-online). Para marcar uma conversa, use o botão do WhatsApp no fim desta página.
 
 ## Referências
 

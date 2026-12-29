@@ -48,7 +48,7 @@ export const homeMeta: PageMeta = {
 export const articlesMeta: PageMeta = {
   title: "Artigos sobre saúde mental | Psicólogo Caio Augusto – Contagem MG",
   description:
-    "Artigos sobre ansiedade, Terapia Cognitivo-Comportamental (TCC), autoestima e saúde mental, escritos pelo psicólogo Caio Augusto Ferreira (CRP 04/79361), de Contagem – MG.",
+    "Ansiedade, procrastinação, metas, sono, regulação emocional e TCC em textos com base técnica do psicólogo Caio Augusto Ferreira (CRP 04/79361), de Contagem.",
   path: "/artigos",
   jsonLd: {
     "@context": "https://schema.org",

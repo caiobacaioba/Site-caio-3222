@@ -18,10 +18,829 @@ export type Article = {
   date: string;          // data de publicação, AAAA-MM-DD
   readingMinutes: number;
   tags: string[];
+  related?: string[];    // opcional: slugs dos artigos que aparecem em "Leia também"
   content: string;
 };
 
 export const articles: Article[] = [
+  {
+    slug: "como-definir-metas-e-cumprir",
+    title: "Como definir metas para 2027 e conseguir cumprir",
+    description:
+      "Aprenda a criar metas possíveis com base na TCC: comportamento claro, tamanho certo, dia marcado e um plano para quando a semana sair do trilho.",
+    date: "2026-12-29",
+    readingMinutes: 5,
+    tags: ["Metas", "Hábitos"],
+    related: ["como-parar-de-procrastinar", "autocobranca-e-perfeccionismo", "tecnicas-de-regulacao-emocional"],
+    content: `
+Uma meta com boas chances de sair do papel tem cinco partes: um motivo que é seu, um comportamento que dá para ver, um tamanho possível, dia e hora marcados e um jeito de acompanhar. Se a sua lista para 2027 tem só o resultado ("ficar em forma", "guardar dinheiro"), faltam quatro.
+
+Promessa de Ano-Novo tem má fama, mas os números são melhores do que se imagina. Em um estudo sueco com 1.066 pessoas, 55% das que responderam um ano depois diziam ter mantido a resolução (Oscarsson e colegas, 2020). O jeito de escrever a meta fez diferença, e é disso que este texto trata.
+
+## Por que algumas metas não saem do papel
+
+Os motivos costumam ser bem menos dramáticos do que "falta de força de vontade":
+
+- a meta descreve um resultado e não diz o que fazer na terça-feira;
+- foi pensada para uma semana ideal, sem trânsito, gripe ou hora extra;
+- depende de estar com vontade;
+- é de outra pessoa (do chefe, da família, do vizinho que corre maratona);
+- não prevê o que fazer depois da primeira falha.
+
+## 1. Comece pelo motivo
+
+Pergunte "para que isso é importante para mim?" e insista na pergunta duas ou três vezes. "Quero fazer exercício" pode virar "quero ter fôlego para brincar com meu filho" ou "quero dormir melhor". Se a resposta honesta for "porque todo mundo faz", talvez essa meta possa sair da lista, e ela fica mais leve sem isso.
+
+## 2. Troque o resultado por um comportamento
+
+Resultado é o que você quer que aconteça. Comportamento é o que está na sua mão. Na Terapia Cognitivo-Comportamental (TCC), os objetivos da terapia passam pelo mesmo tratamento:
+
+- "Guardar dinheiro" vira "transferir R$ 250 no dia 5, assim que o salário cair".
+- "Ter mais condicionamento" vira "caminhar 20 minutos na terça e na quinta, depois do trabalho".
+- "Ser mais sociável" vira "chamar um amigo para um café a cada quinze dias".
+
+Um teste simples: outra pessoa conseguiria dizer, olhando de fora, se você fez ou não?
+
+## 3. Escreva o que você vai fazer, em vez do que vai parar
+
+No estudo sueco, quem formulou a meta como algo a fazer teve mais sucesso do que quem formulou como algo a evitar: 58,9% contra 47,1%. "Parar de mexer no celular à noite" deixa um buraco na rotina. "Às 22h, deixar o celular carregando na cozinha e levar um livro para a cama" já diz o que entra no lugar.
+
+## 4. Acerte o tamanho
+
+Uma revisão de 141 artigos mostrou que definir metas ajuda a mudar comportamentos, com efeito pequeno e consistente, e que metas mais desafiadoras funcionaram melhor (Epton e colegas, 2017). Desafiadora, porém, é diferente de impossível.
+
+Dê uma nota de 0 a 10: qual a sua confiança de que faz isso **esta semana**, com a semana que você tem? Se der menos de 7, diminua até chegar lá. Vinte minutos viram dez, três dias viram dois. Quem está em um período de desânimo ou esgotamento precisa começar ainda menor, e isso faz parte do plano.
+
+## 5. Marque dia, hora e lugar
+
+Planos no formato "se acontecer X, então faço Y" foram avaliados em 94 testes, com efeito de médio a grande sobre o cumprimento de metas (Gollwitzer e Sheeran, 2006). A situação passa a funcionar como lembrete:
+
+- "Se for terça e eu chegar em casa, então troco de roupa antes de sentar no sofá."
+- "Se for dia 5, então faço a transferência durante o café."
+
+## 6. Planeje o obstáculo antes que ele apareça
+
+Pense no que tem mais chance de atrapalhar e escreva a resposta com antecedência: "se chover na terça, então faço o vídeo de alongamento na sala". Imaginar o obstáculo junto com o plano também foi testado: uma revisão com 21 estudos encontrou efeito de pequeno a médio (Wang e colegas, 2021).
+
+## 7. Registre em algum lugar visível
+
+Acompanhar o próprio progresso ajuda a chegar lá. Foi o que apontou uma análise de 138 estudos, com quase 20 mil participantes, e o efeito foi maior quando a pessoa anotava ou contava a alguém (Harkin e colegas, 2016). Pode ser um X no calendário da cozinha. Aplicativo com gráfico colorido é opcional.
+
+## 8. Decida agora como vai voltar
+
+Você vai falhar em algum dia, e convém ter combinado o que fazer. Um estudo sobre formação de hábitos encontrou uma média de 66 dias até o comportamento ficar automático, com uma variação enorme: de 18 a 254 dias, este último uma estimativa. Perder uma oportunidade não atrapalhou o processo de forma relevante (Lally e colegas, 2010).
+
+Uma regra que cabe em um papelzinho: **faltei uma vez, volto na próxima data marcada, sem compensar em dobro.**
+
+## Um exemplo completo
+
+- **Motivo:** quero chegar menos cansado ao fim do dia.
+- **Comportamento:** caminhar 20 minutos, terça e quinta.
+- **Confiança:** 8 de 10.
+- **Se, então:** se for terça ou quinta e eu sair do trabalho, então desço do ônibus dois pontos antes.
+- **Obstáculo:** chuva. Resposta: alongamento em casa, 10 minutos.
+- **Registro:** X no calendário.
+- **Revisão:** todo dia 30, quinze minutos, para ajustar o que não funcionou.
+
+## E as metas SMART?
+
+O modelo SMART pede metas específicas, mensuráveis, alcançáveis, relevantes e com prazo. É um bom filtro para os passos 1 a 4. Sozinho, ele deixa de fora duas partes que costumam decidir o jogo: o que fazer diante do obstáculo e como voltar depois de falhar.
+
+## Quando a meta vira cobrança
+
+Se cada falha rende dias de culpa, ou se a meta alcançada nunca parece suficiente, o problema pode estar na régua. Escrevi sobre isso em [autocobrança excessiva e perfeccionismo](/artigos/autocobranca-e-perfeccionismo). E, se você sabe o que quer fazer e vive adiando, veja [como parar de procrastinar](/artigos/como-parar-de-procrastinar).
+
+Definir objetivos e testar caminhos é parte do trabalho em TCC. Atendo adolescentes e adultos [no Eldorado, em Contagem](/psicologo-eldorado-contagem), e [online](/terapia-cognitivo-comportamental-online).
+
+## Referências
+
+- Epton, T., Currie, S. e Armitage, C. J. (2017). [Unique effects of setting goals on behavior change](https://doi.org/10.1037/ccp0000260). *Journal of Consulting and Clinical Psychology*.
+- Gollwitzer, P. M. e Sheeran, P. (2006). [Implementation intentions and goal achievement](https://doi.org/10.1016/S0065-2601%2806%2938002-1). *Advances in Experimental Social Psychology*.
+- Harkin, B. e colegas (2016). [Does monitoring goal progress promote goal attainment?](https://doi.org/10.1037/bul0000025). *Psychological Bulletin*.
+- Lally, P. e colegas (2010). [How are habits formed](https://doi.org/10.1002/ejsp.674). *European Journal of Social Psychology*.
+- Oscarsson, M. e colegas (2020). [A large-scale experiment on New Year's resolutions](https://doi.org/10.1371/journal.pone.0234097). *PLoS One*.
+- Wang, G., Wang, Y. e Gai, X. (2021). [Mental contrasting with implementation intentions](https://doi.org/10.3389/fpsyg.2021.565202). *Frontiers in Psychology*.
+`,
+  },
+  {
+    slug: "como-parar-de-procrastinar",
+    title: "Como parar de procrastinar: 7 técnicas da TCC",
+    description:
+      "Procrastinar costuma ser fuga de um desconforto. Entenda o ciclo e veja sete técnicas da Terapia Cognitivo-Comportamental para conseguir começar.",
+    date: "2026-12-29",
+    readingMinutes: 5,
+    tags: ["Procrastinação", "TCC"],
+    related: ["como-definir-metas-e-cumprir", "autocobranca-e-perfeccionismo", "distorcoes-cognitivas"],
+    content: `
+Para parar de procrastinar, diminua a tarefa até ela caber em cinco minutos, marque dia, hora e lugar para esses cinco minutos e anote o que passa pela sua cabeça na hora em que dá vontade de adiar. Esse é o resumo. O resto do texto explica por que isso costuma render mais do que esperar a disposição chegar.
+
+## O que é procrastinação
+
+Procrastinar é adiar, por conta própria, algo que você pretendia fazer, mesmo esperando que o atraso piore as coisas. Remarcar uma tarefa porque surgiu outra mais urgente é planejamento, e descansar também não entra nessa conta.
+
+Procrastinação não é um diagnóstico. Ela pode aparecer junto com ansiedade, depressão ou TDAH, e nesses casos vale olhar para o quadro inteiro.
+
+## Por que a gente procrastina
+
+Uma revisão que reuniu 691 correlações encontrou quatro fatores com ligação forte e constante com o adiamento: a tarefa ser desagradável, o prazo ou a recompensa estarem longe, a pessoa confiar pouco que vai dar conta e a impulsividade (Steel, 2007).
+
+Outros pesquisadores descrevem a procrastinação como um jeito rápido de consertar o humor: a tarefa traz tédio, insegurança ou ansiedade, e adiar alivia na hora (Sirois e Pychyl, 2013). O alívio é real, e por isso o hábito se repete. Na Terapia Cognitivo-Comportamental (TCC), dá para desenhar o ciclo assim:
+
+- **Situação:** abrir o relatório que vence na sexta.
+- **Pensamento:** "não sei por onde começar, vai ficar ruim".
+- **Emoção:** ansiedade.
+- **Comportamento:** arrumar a mesa, responder mensagens, ver um vídeo.
+- **Consequência:** alívio agora, culpa à noite e um dia a menos de prazo.
+
+(Repare que a pessoa do exemplo trabalhou bastante. A mesa ficou ótima.)
+
+## 7 técnicas para começar
+
+### 1. Descubra do que você está fugindo
+
+Complete a frase: "quando penso em fazer isso, sinto ___, porque imagino que ___". Tédio, medo de errar, raiva de ter de fazer e não saber como fazer pedem soluções diferentes. Quem não sabe fazer precisa de ajuda ou de informação, e uma agenda nova não resolve isso.
+
+### 2. Diminua a tarefa
+
+"Escrever a monografia" é um projeto de meses. A tarefa de hoje pode ser "abrir o arquivo e listar três tópicos da introdução". Se você não consegue dizer, no fim, se terminou ou não, ela ainda está grande ou vaga demais. O mesmo vale para planos maiores, e tratei disso em [como definir metas](/artigos/como-definir-metas-e-cumprir).
+
+### 3. Combine cinco minutos
+
+O desconforto costuma ser maior antes de começar. Faça um acordo: cinco minutos e, depois, você pode parar. Se quiser parar, pare mesmo, para o acordo continuar valendo amanhã.
+
+Aproveite para fazer um pequeno experimento. Antes de começar, dê uma nota de 0 a 10 para o quanto vai ser ruim. Depois dos cinco minutos, dê a nota de como foi. Compare as duas durante uma semana.
+
+### 4. Escreva um plano "se, então"
+
+"Vou estudar mais" depende da memória e do humor. "Se for terça, às 19h, então sento na mesa da sala e abro o capítulo 2" já resolve quando, onde e o quê. Planos assim foram avaliados em 94 testes, com efeito de médio a grande sobre o cumprimento de metas (Gollwitzer e Sheeran, 2006).
+
+### 5. Questione o pensamento que autoriza o adiamento
+
+- "Funciono melhor sob pressão." Nas últimas cinco vezes, como ficou o resultado? E o sono?
+- "Preciso estar com vontade." Quantas coisas você fez esta semana sem vontade nenhuma? (A louça conta.)
+- "Se não for para fazer direito, nem começo." Como seria uma primeira versão aceitável, para corrigir depois?
+- "Amanhã eu faço." O que vai estar diferente amanhã?
+
+### 6. Deixe a distração mais longe do que a tarefa
+
+Celular em outro cômodo, abas fechadas, material separado na véspera. Se a impulsividade pesa no adiamento, mexer no ambiente poupa você de vencer a mesma tentação vinte vezes por tarde.
+
+### 7. Falhou? Volte sem o sermão
+
+Se a tarefa já trazia ansiedade, uma bronca acrescenta vergonha, e adiar de novo fica mais tentador. Anote o que atrapalhou, ajuste o plano e recomece pelos próximos cinco minutos. Se a bronca é constante, leia também sobre [autocobrança excessiva](/artigos/autocobranca-e-perfeccionismo).
+
+## Um exemplo para esta semana
+
+- **Tarefa:** atualizar o currículo.
+- **Do que estou fugindo:** de concluir que fiz pouco nos últimos anos.
+- **Primeiro passo:** abrir o arquivo e corrigir telefone e endereço.
+- **Se, então:** se for quarta, às 8h, com o café na mão, então abro o arquivo antes do e-mail.
+- **Previsão:** 8 de 10 em desconforto. **Depois:** a nota que der, anotada.
+
+## Procrastinar nos estudos e no trabalho
+
+Nos **estudos**, o prazo costuma ser distante e a tarefa, vaga ("estudar biologia"). Transforme em algo que termina: dez questões, duas páginas de resumo, uma videoaula com anotações.
+
+No **trabalho**, muita procrastinação esconde uma dúvida não feita. Se a mesma demanda trava você há dois dias, uma mensagem perguntando "é isso que você espera?" pode destravar mais do que outra técnica de produtividade.
+
+## A terapia ajuda?
+
+Os estudos são animadores e ainda poucos. Uma análise de 12 ensaios clínicos, com 718 pessoas, encontrou benefício pequeno das intervenções psicológicas em geral e moderado da TCC, mas com apenas três estudos de TCC (Rozental e colegas, 2018). Outra revisão, com 24 estudos, também encontrou redução maior com a TCC do que com outros tipos de intervenção (van Eerde e Klingsieck, 2018).
+
+Vale procurar um psicólogo quando:
+
+- os atrasos estão custando trabalho, dinheiro, estudos ou relacionamentos;
+- adiar vem junto com ansiedade forte, desânimo que dura semanas ou insônia;
+- a dificuldade com atenção, prazos e organização acompanha você desde a infância, o que pode indicar uma avaliação para TDAH;
+- você já tentou várias técnicas e o padrão volta.
+
+Atendo adolescentes e adultos com TCC [no Eldorado, em Contagem](/psicologo-eldorado-contagem), e [online](/terapia-cognitivo-comportamental-online). Se quiser entender a abordagem, comece por [o que é a TCC](/artigos/o-que-e-terapia-cognitivo-comportamental).
+
+## Referências
+
+- Gollwitzer, P. M. e Sheeran, P. (2006). [Implementation intentions and goal achievement](https://doi.org/10.1016/S0065-2601%2806%2938002-1). *Advances in Experimental Social Psychology*.
+- Rozental, A. e colegas (2018). [Targeting procrastination using psychological treatments](https://doi.org/10.3389/fpsyg.2018.01588). *Frontiers in Psychology*.
+- Sirois, F. e Pychyl, T. (2013). [Procrastination and the priority of short-term mood regulation](https://doi.org/10.1111/spc3.12011). *Social and Personality Psychology Compass*.
+- Steel, P. (2007). [The nature of procrastination](https://doi.org/10.1037/0033-2909.133.1.65). *Psychological Bulletin*.
+- van Eerde, W. e Klingsieck, K. B. (2018). [Overcoming procrastination?](https://doi.org/10.1016/j.edurev.2018.09.002). *Educational Research Review*.
+`,
+  },
+  {
+    slug: "tecnicas-de-regulacao-emocional",
+    title: "8 técnicas de regulação emocional para o dia a dia",
+    description:
+      "O que é regulação emocional, como escolher a técnica certa para cada momento e oito formas de lidar com raiva, medo, tristeza e ansiedade.",
+    date: "2026-12-29",
+    readingMinutes: 5,
+    tags: ["Regulação emocional", "TCC"],
+    related: ["distorcoes-cognitivas", "como-parar-de-pensar-demais", "como-dizer-nao"],
+    content: `
+Regulação emocional é tudo o que fazemos para influenciar quais emoções sentimos, com que intensidade e como as expressamos. Contar até dez, ligar para uma amiga, dar uma volta no quarteirão e repensar o que aconteceu são exemplos. Algumas formas ajudam, outras aliviam agora e cobram depois.
+
+Controlar emoções, no sentido de não sentir, está fora do pacote. O medo avisa de um risco, a raiva aponta um limite desrespeitado, a tristeza acompanha uma perda, a culpa pede reparo. Regular é diminuir o volume o bastante para ouvir o recado e escolher o que fazer com ele.
+
+## Primeiro, veja a intensidade
+
+A mesma técnica pode ser ótima em um momento e inútil em outro. Dê uma nota de 0 a 10 para a emoção:
+
+- **De 7 a 10:** raciocinar está difícil. Comece pelo corpo e pela pausa (técnicas 2 e 3) e adie conversas e decisões importantes.
+- **De 4 a 6:** dá para pensar. Nomeie, reavalie e olhe de fora (técnicas 1, 4 e 5).
+- **De 1 a 3:** é a melhor hora para resolver o problema e se preparar para a próxima (técnica 7).
+
+## 8 técnicas de regulação emocional
+
+### 1. Dê nome ao que sente
+
+"Estou mal" ajuda pouco. "Estou decepcionado, e com um pouco de vergonha" já indica um caminho. Em um estudo com neuroimagem, colocar em palavras a emoção vista em uma foto diminuiu a resposta da amígdala, região do cérebro ligada às reações emocionais (Lieberman e colegas, 2007). Use palavras específicas: frustração, ciúme, alívio, saudade, irritação.
+
+### 2. Respire mais devagar
+
+Inspire pelo nariz sem encher demais e solte o ar por mais tempo do que puxou, por dois ou três minutos. Uma análise de 12 ensaios clínicos, com 785 adultos, associou exercícios de respiração a menos estresse, com efeito de pequeno a médio (Fincham e colegas, 2023). Os próprios autores pedem cautela, porque a qualidade dos estudos varia. É um recurso de apoio, e não precisa resolver tudo sozinho.
+
+### 3. Faça uma pausa com hora para voltar
+
+Sair de cena por um tempo e se ocupar com outra coisa funciona no curto prazo. Em uma revisão de 306 comparações, a distração ajudou a mudar a emoção, enquanto ficar concentrado nela não ajudou (Webb e colegas, 2012).
+
+O detalhe que separa pausa de fuga é a hora de voltar: "estou nervoso e quero falar disso direito, podemos retomar às oito?".
+
+### 4. Reavalie a situação
+
+É a técnica mais conhecida da Terapia Cognitivo-Comportamental (TCC). A emoção responde à interpretação que você fez, e a interpretação pode ser examinada:
+
+- O que eu sei de fato e o que estou supondo?
+- Que outra explicação caberia aqui?
+- O que eu diria a alguém de quem gosto nessa situação?
+- Isso vai ter que importância daqui a um mês?
+
+Se você percebe sempre os mesmos exageros, a lista de [distorções cognitivas](/artigos/distorcoes-cognitivas) ajuda a reconhecer o padrão.
+
+### 5. Olhe de fora
+
+Na mesma revisão, mudar de perspectiva esteve entre as formas mais eficazes de reavaliar. Uma maneira prática é falar consigo usando o próprio nome: "Marina, o que você precisa agora?". Em uma série de sete estudos, essa pequena distância ajudou pessoas a lidar melhor com situações como falar em público (Kross e colegas, 2014). Pode ser em silêncio, principalmente no ônibus.
+
+### 6. Experimente a ação oposta
+
+Cada emoção empurra para um comportamento: o medo manda fugir, a raiva manda atacar, a tristeza manda ficar na cama, a vergonha manda se esconder. Na Terapia Comportamental Dialética, uma abordagem da família da TCC, a ação oposta é usada quando seguir esse impulso piora a situação ou quando a emoção não combina com os fatos:
+
+- **Medo** de uma situação segura: aproximar-se aos poucos.
+- **Raiva** na conversa: falar mais baixo e mais devagar, ou sair de perto com gentileza.
+- **Tristeza** que isola: fazer uma atividade curta, mesmo sem vontade.
+- **Vergonha** sem ter feito nada errado: contar a alguém de confiança.
+
+Se o perigo é real, obedeça ao medo. A técnica vale para o alarme falso.
+
+### 7. Resolva o que tem solução
+
+Às vezes a emoção está certa e o que precisa mudar é a situação. Defina o problema em uma frase, liste três saídas (inclusive a ruim), escolha uma, teste por alguns dias e avalie. Se o problema envolve aceitar tudo o que pedem, veja [como dizer não](/artigos/como-dizer-nao).
+
+### 8. Deixe passar o que sobrou
+
+Algumas emoções não pedem conserto. Perder alguém dói, e dói por um tempo. Você pode notar "isto é saudade, está no peito, nota 6" e seguir com o que estava fazendo, sem brigar com ela. Emoções costumam subir, chegar a um pico e diminuir quando não são alimentadas.
+
+## O que costuma piorar
+
+Uma análise de 114 estudos comparou estratégias usadas no dia a dia por pessoas com e sem sofrimento psicológico. Ruminar, ou seja, girar em torno do problema sem sair do lugar, teve a ligação mais forte com sintomas. Evitar e tentar suprimir também apareceram associados a mais sintomas (Aldao e colegas, 2010).
+
+- **Ruminar:** repassar a discussão pela vigésima vez. Veja [como parar de pensar demais](/artigos/como-parar-de-pensar-demais).
+- **Evitar sempre:** o alívio é imediato e o medo cresce.
+- **Fingir que não sente:** na revisão de Webb, tentar não sentir a emoção não funcionou.
+
+## Monte seu plano com a cabeça fria
+
+Escreva no celular, hoje, três linhas:
+
+- **Meu sinal de que está subindo:** (mandíbula travada, voz alta, vontade de sumir)
+- **O que faço quando passa de 7:** (sair para beber água, respirar três minutos)
+- **Quem eu posso chamar:** (uma pessoa que escuta sem dar sermão)
+
+Na hora da emoção forte é difícil inventar. Fica mais fácil só abrir e seguir.
+
+## Quando procurar um psicólogo
+
+Procure ajuda se as emoções atrapalham o trabalho, os estudos ou as relações com frequência, se você evita cada vez mais situações, se usa álcool ou outras substâncias para aguentar ou se as explosões trazem arrependimento. Na terapia, essas técnicas são escolhidas e treinadas para o seu caso.
+
+Atendo adolescentes e adultos [no Eldorado, em Contagem](/psicologo-eldorado-contagem), e [online](/terapia-cognitivo-comportamental-online).
+
+## Referências
+
+- Aldao, A., Nolen-Hoeksema, S. e Schweizer, S. (2010). [Emotion-regulation strategies across psychopathology](https://doi.org/10.1016/j.cpr.2009.11.004). *Clinical Psychology Review*.
+- Fincham, G. W. e colegas (2023). [Effect of breathwork on stress and mental health](https://doi.org/10.1038/s41598-022-27247-y). *Scientific Reports*.
+- Gross, J. J. (2015). [Emotion regulation: current status and future prospects](https://doi.org/10.1080/1047840X.2014.940781). *Psychological Inquiry*.
+- Kross, E. e colegas (2014). [Self-talk as a regulatory mechanism](https://doi.org/10.1037/a0035173). *Journal of Personality and Social Psychology*.
+- Lieberman, M. D. e colegas (2007). [Putting feelings into words](https://doi.org/10.1111/j.1467-9280.2007.01916.x). *Psychological Science*.
+- Linehan, M. M. (2018). *Treinamento de habilidades em DBT: manual de terapia comportamental dialética para o terapeuta*. Artmed.
+- Webb, T. L., Miles, E. e Sheeran, P. (2012). [Dealing with feeling](https://doi.org/10.1037/a0027600). *Psychological Bulletin*.
+`,
+  },
+  {
+    slug: "como-parar-de-pensar-demais",
+    title: "Como parar de pensar demais: 6 estratégias da TCC",
+    description:
+      "Mandar a mente parar costuma dar errado. Veja como lidar com preocupação e ruminação usando seis estratégias da Terapia Cognitivo-Comportamental.",
+    date: "2026-12-29",
+    readingMinutes: 4,
+    tags: ["Ansiedade", "Preocupação"],
+    related: ["insonia-o-que-fazer", "ansiedade-quando-procurar-psicologo", "tecnicas-de-regulacao-emocional"],
+    content: `
+Para parar de pensar demais, o caminho mais curto passa por três perguntas: isso tem solução? Dá para fazer algo hoje? Se não dá, a que horas eu volto a esse assunto? Tentar expulsar o pensamento costuma ter o efeito contrário, e a pesquisa sobre isso começou com um urso.
+
+## Por que mandar parar não funciona
+
+Em 1987, pesquisadores pediram a um grupo que não pensasse em um urso branco por cinco minutos e tocasse um sino toda vez que ele aparecesse. O sino tocou bastante. Depois, liberados para pensar no urso, esses participantes pensaram nele mais do que quem tinha recebido permissão desde o começo (Wegner e colegas, 1987).
+
+Com a preocupação acontece algo parecido. "Para de pensar nisso" exige conferir se você parou, e conferir é pensar nisso.
+
+## Preocupação e ruminação
+
+As duas são pensamentos repetidos, difíceis de largar, e mudam de direção:
+
+- **Preocupação** olha para a frente: "e se eu perder o emprego?", "e se o exame der alguma coisa?".
+- **Ruminação** olha para trás ou para dentro: "por que eu falei aquilo?", "por que eu sou assim?".
+
+Pensar bastante em um problema nem sempre é ruim. Uma revisão da área mostrou que o pensamento repetido pode ajudar a planejar e a se recuperar de situações difíceis. Um dos fatores que pesam é o modo de pensar: o concreto ("qual é o próximo passo?") tende a ajudar mais do que o abstrato ("por que isso sempre acontece comigo?") (Watkins, 2008).
+
+Um critério prático: depois de dez minutos, você tem uma decisão, um plano ou uma informação nova? Se só tem mais angústia, o pensamento está girando no mesmo lugar.
+
+## 6 estratégias para pensar menos em círculos
+
+### 1. Separe o que tem solução
+
+Escreva a preocupação em uma frase e pergunte se existe algo que você possa fazer.
+
+- **Tem solução e é para hoje:** faça, ou marque o horário.
+- **Tem solução, mas não agora:** anote quando vai cuidar disso.
+- **Não tem solução ou é hipotética** ("e se um dia..."): vá para a estratégia 2.
+
+### 2. Marque a hora da preocupação
+
+Escolha um horário e um lugar fixos, por até 30 minutos, longe da hora de dormir. Quando a preocupação aparecer fora de hora, anote uma palavra e adie: "às 18h30 eu penso nisso". No horário marcado, abra a lista e pense de propósito. Se o assunto perdeu a graça até lá, risque.
+
+A técnica existe desde os anos 1980 (Borkovec e colegas, 1983). Em um estudo inicial com 53 pessoas muito preocupadas, duas semanas dessa prática reduziram preocupação, ansiedade e insônia mais do que a condição de comparação (McGowan e Behar, 2013).
+
+### 3. Troque o "por que" pelo "como"
+
+"Por que eu travei na reunião?" abre um inquérito sem prazo. "Como eu posso começar a minha fala na próxima?" termina em uma frase escrita no caderno. Quando notar um "por que" repetido, reescreva a pergunta com "como", "o quê" ou "quando".
+
+### 4. Tire da cabeça e ponha no papel
+
+A mente repete o que tem medo de esquecer. Em um laboratório do sono, 57 jovens adultos escreveram por cinco minutos antes de dormir. Quem listou as tarefas dos dias seguintes pegou no sono mais rápido do que quem listou o que já tinha feito, e listas mais específicas ajudaram mais (Scullin e colegas, 2018).
+
+### 5. Volte para o que está na sua frente
+
+O pensamento pode continuar ali, como um rádio ligado em outro cômodo, enquanto você retoma a atividade. Ajuda escolher algo que peça atenção: cozinhar, conversar, caminhar reparando na rua, montar alguma coisa. (Lavar louça em silêncio deixa espaço demais. Com música, melhora.)
+
+### 6. Teste a previsão
+
+Anote o que você acha que vai acontecer e a data em que dará para conferir. "Acho que ela vai ficar uma semana sem falar comigo. Conferir no domingo." Depois compare. Ao fim de um mês, você tem dados sobre o quanto as suas previsões acertam, e isso costuma convencer mais do que ouvir "relaxa".
+
+## Pensar demais na hora de dormir
+
+À noite não há reunião nem trânsito, e as preocupações encontram a pista livre. Antes de deitar, ainda fora do quarto, faça a lista de tarefas da estratégia 4. Se a cabeça disparar na cama, levante, vá para outro cômodo com luz baixa e volte quando o sono chegar. Expliquei o passo a passo em [insônia: o que fazer](/artigos/insonia-o-que-fazer).
+
+## E quando o pensamento é sobre uma pessoa?
+
+Depois de um término ou de uma briga, o pensamento vem com um kit de comportamentos: reler conversas, olhar o perfil, pedir a opinião de mais um amigo. Cada conferida renova o assunto. Comece por aí, porque o comportamento é mais fácil de mudar do que o pensamento: arquive a conversa, silencie o perfil e combine consigo um horário para sentir falta sem o celular na mão.
+
+## Quando procurar um psicólogo
+
+- a preocupação ocupa a maior parte dos dias, há meses, e é difícil de controlar;
+- ela vem com tensão, cansaço, irritação ou sono ruim;
+- a ruminação acompanha tristeza ou perda de interesse há duas semanas ou mais;
+- os pensamentos são indesejados, assustam e levam você a repetir rituais ou verificações, o que pede uma avaliação para TOC.
+
+A TCC tem tratamentos específicos para cada um desses quadros. Conheça a [terapia para ansiedade em Contagem](/terapia-para-ansiedade-contagem) ou o atendimento [online](/terapia-cognitivo-comportamental-online).
+
+## Referências
+
+- Borkovec, T. D. e colegas (1983). [Stimulus control applications to the treatment of worry](https://doi.org/10.1016/0005-7967%2883%2990206-1). *Behaviour Research and Therapy*.
+- McGowan, S. K. e Behar, E. (2013). [A preliminary investigation of stimulus control training for worry](https://doi.org/10.1177/0145445512455661). *Behavior Modification*.
+- Scullin, M. K. e colegas (2018). [The effects of bedtime writing on difficulty falling asleep](https://doi.org/10.1037/xge0000374). *Journal of Experimental Psychology: General*.
+- Watkins, E. R. (2008). [Constructive and unconstructive repetitive thought](https://doi.org/10.1037/0033-2909.134.2.163). *Psychological Bulletin*.
+- Wegner, D. M. e colegas (1987). [Paradoxical effects of thought suppression](https://doi.org/10.1037/0022-3514.53.1.5). *Journal of Personality and Social Psychology*.
+`,
+  },
+  {
+    slug: "distorcoes-cognitivas",
+    title: "Distorções cognitivas: lista com 12 exemplos e respostas",
+    description:
+      "Tudo ou nada, catastrofização, leitura mental: conheça 12 distorções cognitivas com exemplos do dia a dia e respostas alternativas para cada uma.",
+    date: "2026-12-29",
+    readingMinutes: 5,
+    tags: ["TCC", "Pensamentos"],
+    related: ["tecnicas-de-regulacao-emocional", "como-parar-de-pensar-demais", "o-que-e-terapia-cognitivo-comportamental"],
+    content: `
+Distorções cognitivas são erros de interpretação que o pensamento comete com frequência e sem avisar, como concluir que vai dar tudo errado ou ter certeza do que o outro está pensando. O psiquiatra Aaron Beck as descreveu em 1963, estudando pessoas com depressão, e elas viraram uma das bases da Terapia Cognitivo-Comportamental (TCC).
+
+Todo mundo distorce. Isso merece atenção quando acontece muito, sempre na mesma direção, e muda o que você sente e faz.
+
+Abaixo estão 12 distorções comuns. Os nomes e a quantidade variam de autor para autor, e um mesmo pensamento pode caber em mais de uma.
+
+## Lista de distorções cognitivas
+
+### 1. Tudo ou nada
+
+Ver a situação em dois extremos, sem meio-termo.
+
+- **Exemplo:** "Comi um doce, estraguei a semana inteira."
+- **Resposta alternativa:** "Foi um doce em sete dias. O resto da semana continua valendo."
+
+### 2. Catastrofização
+
+Pular para o pior cenário e tratá-lo como o mais provável.
+
+- **Exemplo:** "Meu chefe quer conversar. Vou ser demitido."
+- **Resposta alternativa:** "Ele já me chamou outras vezes, por vários motivos. Vou saber às 15h."
+
+### 3. Leitura mental
+
+Ter certeza do que o outro pensa sem ter perguntado.
+
+- **Exemplo:** "Ela visualizou e não respondeu, está com raiva de mim."
+- **Resposta alternativa:** "Eu não sei o motivo. Eu também visualizo e esqueço de responder."
+
+### 4. Adivinhação do futuro
+
+Prever o resultado como se ele já tivesse acontecido.
+
+- **Exemplo:** "Nem vou me inscrever, não vou passar mesmo."
+- **Resposta alternativa:** "A chance é menor do que eu gostaria. Sem inscrição, ela é zero."
+
+### 5. Filtro mental
+
+Olhar só para um detalhe negativo e deixar o resto de fora.
+
+- **Exemplo:** nove pessoas elogiaram a apresentação, uma criticou o slide 4, e você passa a noite no slide 4.
+- **Resposta alternativa:** "A crítica do slide faz sentido e eu vou corrigir. O retorno geral foi bom."
+
+### 6. Desqualificar o positivo
+
+Reconhecer algo bom e arrumar um jeito de não contar.
+
+- **Exemplo:** "Só me elogiaram por educação."
+- **Resposta alternativa:** "Pode ter um pouco de educação. Também pode ser que tenham gostado."
+
+### 7. Generalização
+
+Transformar um episódio em regra, com ajuda das palavras "sempre" e "nunca".
+
+- **Exemplo:** "Nada dá certo para mim."
+- **Resposta alternativa:** "Isto não deu certo. Que coisas funcionaram neste mês, mesmo pequenas?"
+
+### 8. Rotulação
+
+Trocar a descrição do que aconteceu por um carimbo na pessoa.
+
+- **Exemplo:** "Esqueci a reunião. Sou um irresponsável."
+- **Resposta alternativa:** "Esqueci uma reunião. Vou pedir desculpas e colocar um alarme."
+
+### 9. Raciocínio emocional
+
+Usar o que se sente como prova do que é verdade.
+
+- **Exemplo:** "Estou com medo de avião, então deve ser perigoso."
+- **Resposta alternativa:** "O medo é real. O tamanho do risco eu confiro com dados."
+
+### 10. Afirmações com "deveria"
+
+Viver sob regras rígidas, para si e para os outros.
+
+- **Exemplo:** "Eu deveria dar conta de tudo sem me cansar."
+- **Resposta alternativa:** "Eu gostaria de dar conta. O que é possível nesta semana?"
+
+### 11. Personalização
+
+Assumir a responsabilidade por algo que tem várias causas.
+
+- **Exemplo:** "O jantar ficou sem graça por minha culpa."
+- **Resposta alternativa:** "Eu estava quieto, e também era segunda-feira, e metade da mesa estava gripada."
+
+### 12. Comparação injusta
+
+Medir a sua vida inteira pelo melhor momento de outra pessoa.
+
+- **Exemplo:** "Na minha idade, ela já tinha casa própria."
+- **Resposta alternativa:** "Eu estou vendo um pedaço da história dela. O que é importante para mim agora?"
+
+## Como questionar um pensamento, passo a passo
+
+Na TCC, usamos um registro de pensamentos. Você pode começar com uma folha:
+
+- **Situação:** onde eu estava e o que aconteceu, em uma linha, sem opinião.
+- **Emoção:** o que senti, de 0 a 100.
+- **Pensamento:** a frase que passou pela cabeça, do jeito que veio.
+- **A favor e contra:** que fatos apoiam esse pensamento? Que fatos não combinam com ele?
+- **Resposta alternativa:** uma frase que leve em conta os dois lados.
+- **Emoção de novo:** qual a nota agora?
+
+Se a nota caiu de 80 para 55, funcionou. A meta é enxergar melhor, e zerar a emoção não faz parte do exercício.
+
+## Resposta alternativa é pensamento positivo?
+
+São coisas diferentes. Trocar "vou ser demitido" por "vai dar tudo certo!" é sair de uma previsão sem provas para outra. A boa resposta alternativa é aquela em que você acredita pelo menos um pouco. Se ela parece frase de caneca, reescreva.
+
+Também pode acontecer de o pensamento estar certo. Se as contas não fecham mesmo, o próximo passo é resolver o problema, e a técnica para isso está no texto sobre [regulação emocional](/artigos/tecnicas-de-regulacao-emocional).
+
+Um cuidado: esta lista serve para examinar os próprios pensamentos. Usá-la para corrigir os outros no meio de uma discussão ("isso é leitura mental, amor") tem resultados previsíveis.
+
+## Isso funciona?
+
+A TCC como um todo é bastante estudada para ansiedade e depressão. Sobre esta técnica em particular, chamada de reestruturação cognitiva, uma análise de quatro estudos com 353 pacientes encontrou associação entre o seu uso nas sessões e melhores resultados na terapia (Ezawa e Hollon, 2023). São poucos estudos, e os autores pedem mais pesquisa.
+
+## Quando procurar um psicólogo
+
+Identificar distorções em casa ajuda no dia a dia. Procure acompanhamento se os mesmos pensamentos voltam com força, se eles fazem você evitar pessoas e lugares ou se vêm com ansiedade ou tristeza que duram semanas. Na terapia, dá para ir além do pensamento do momento e chegar às regras e crenças que o produzem.
+
+Entenda melhor [como funciona a TCC](/artigos/o-que-e-terapia-cognitivo-comportamental). Atendo adolescentes e adultos [no Eldorado, em Contagem](/psicologo-eldorado-contagem), e [online](/terapia-cognitivo-comportamental-online).
+
+## Referências
+
+- Beck, A. T. (1963). [Thinking and depression: idiosyncratic content and cognitive distortions](https://doi.org/10.1001/archpsyc.1963.01720160014002). *Archives of General Psychiatry*.
+- Beck, J. S. (2022). *Terapia cognitivo-comportamental: teoria e prática*. 3ª edição. Artmed.
+- Ezawa, I. D. e Hollon, S. D. (2023). [Cognitive restructuring and psychotherapy outcome](https://doi.org/10.1037/pst0000474). *Psychotherapy*.
+`,
+  },
+  {
+    slug: "como-dizer-nao",
+    title: "Como dizer não de forma educada e lidar com a culpa",
+    description:
+      "Por que é tão difícil recusar, o que a pesquisa mostra sobre a reação dos outros e um passo a passo com frases prontas para dizer não com educação.",
+    date: "2026-12-29",
+    readingMinutes: 4,
+    tags: ["Assertividade", "Relacionamentos"],
+    related: ["autocobranca-e-perfeccionismo", "tecnicas-de-regulacao-emocional", "burnout-sinais-de-esgotamento"],
+    content: `
+Para dizer não com educação, use uma frase curta, coloque a recusa logo no começo e dê no máximo um motivo: "Obrigado pelo convite, mas desta vez eu não vou". Quanto mais longa a explicação, mais espaço ela abre para negociação.
+
+A frase é a parte fácil. O difícil costuma ser o que acontece na cabeça antes e depois dela, e é aí que a Terapia Cognitivo-Comportamental (TCC) ajuda.
+
+## Por que é tão difícil dizer não
+
+Antes de responder, muita gente já ouviu a própria previsão: "vai ficar chateado", "vão me achar egoísta", "nunca mais me chamam". Dizer sim acaba com esse desconforto na hora. A conta chega depois, em forma de cansaço, irritação e uma agenda que não é sua.
+
+Essas previsões costumam ser exageradas. Em uma série de estudos sobre convites, quem recusava achava que o outro ficaria mais bravo, e menos disposto a convidar de novo, do que ele de fato ficava (Givi e Kirk, 2024). Do outro lado, quem pede um favor tende a não perceber o quanto é constrangedor recusar (Bohns, 2016). Ou seja: a pessoa pode estar pedindo só para ver se dá, sem imaginar que você perdeu o sono por isso.
+
+## Passivo, agressivo e assertivo
+
+Um colega pede, às 17h50, que você termine a planilha dele.
+
+- **Passivo:** "Tá, deixa comigo..." (e você sai às 20h).
+- **Agressivo:** "Você acha que eu não tenho vida?"
+- **Assertivo:** "Hoje eu não consigo, saio às 18h. Amanhã, às 9h, posso te mostrar como eu faço."
+
+Ser assertivo é defender o que você precisa respeitando o outro. É uma habilidade, e habilidade se treina.
+
+## Como dizer não em 5 passos
+
+### 1. Ganhe tempo
+
+Se o sim sai no automático, a primeira frase a treinar é esta: "Deixa eu ver minha agenda e te respondo até amanhã". Depois responda mesmo, dentro do prazo.
+
+### 2. Consulte você
+
+Pergunte-se: eu quero? Eu posso? Do que eu vou abrir mão se aceitar? Um sim custa horas que já estavam em algum lugar.
+
+### 3. Diga o não cedo e com clareza
+
+"Vai ser difícil", "vou tentar" e "qualquer coisa eu te aviso" são ouvidos como sim por quem está precisando. Prefira "não vou conseguir", "não posso assumir isso" ou "prefiro não".
+
+### 4. Dê um motivo, ou nenhum
+
+Um motivo verdadeiro e curto basta. Desculpa inventada exige manutenção, e alguém sempre vê a sua foto no churrasco.
+
+### 5. Ofereça alternativa só se ela for real
+
+"Neste sábado não, mas no outro eu ajudo" é ótimo quando é verdade. Se for só para aliviar o clima, você marcou outro problema.
+
+## Frases para copiar
+
+- **Convite:** "Que bom que você lembrou de mim. Desta vez eu não vou, mas aproveitem."
+- **Hora extra:** "Hoje eu não consigo ficar. O que é prioridade para amanhã cedo?"
+- **Mais uma tarefa:** "Consigo pegar esta se a gente adiar a outra. Qual vem primeiro?"
+- **Dinheiro emprestado:** "Eu não empresto dinheiro para pessoas próximas. Posso ajudar a pensar em outras saídas."
+- **Família:** "Sei que é importante para você. Neste domingo eu vou ficar em casa."
+- **Mensagem fora de hora:** "Vi sua mensagem. Respondo amanhã, no horário de trabalho."
+- **Se insistirem:** repita a mesma frase, com o mesmo tom. "Entendo. Mesmo assim, não vou conseguir."
+
+## E a culpa depois?
+
+Ela pode aparecer, principalmente nas primeiras vezes. Antes de mandar a mensagem voltando atrás, faça duas perguntas:
+
+- **Eu fiz algo errado ou só desagradei alguém?** São situações diferentes, e só a primeira pede reparo.
+- **O que eu diria a uma amiga que recusou a mesma coisa?**
+
+Depois espere. A culpa sem motivo costuma diminuir se você não a alimenta com vinte justificativas. E confira a previsão: o que você achou que ia acontecer aconteceu?
+
+## Treine em escada
+
+Ninguém precisa começar pelo chefe. Liste situações, dê uma nota de 0 a 10 para o desconforto de cada uma e comece pelas mais baixas:
+
+- **2:** recusar a sacola ou o cartão da loja.
+- **4:** dizer ao garçom que o prato veio errado.
+- **5:** recusar um convite de um colega.
+- **7:** pedir a um amigo que devolva o dinheiro.
+- **9:** dizer ao seu pai que não vai no Natal.
+
+Repita cada degrau até a nota cair e só então suba. Essa exposição gradual é uma das ferramentas da TCC.
+
+## Quando o não pode trazer risco
+
+Este texto fala de situações comuns, com gente que pode se chatear e superar. Se a outra pessoa ameaça, controla ou agride você, a prioridade é a sua segurança, e enfrentar sozinho pode piorar a situação. Procure alguém de confiança e a rede de proteção: no caso de violência contra a mulher, o **Ligue 180** é gratuito e funciona 24 horas. Em emergência, ligue **190**.
+
+## Quando procurar um psicólogo
+
+O treino de assertividade é estudado há décadas, e a falta de assertividade tem ligação com ansiedade, depressão, autoestima e satisfação nos relacionamentos. Uma revisão recente o chama de tratamento "esquecido", porque a pesquisa diminuiu mesmo com bons resultados (Speed e colegas, 2018). Vale procurar ajuda se a dificuldade de recusar está levando ao [esgotamento](/artigos/burnout-sinais-de-esgotamento), se as relações se sustentam no quanto você cede ou se o medo de desagradar aparece em quase tudo.
+
+Atendo adolescentes e adultos com TCC [no Eldorado, em Contagem](/psicologo-eldorado-contagem), e [online](/terapia-cognitivo-comportamental-online).
+
+## Referências
+
+- Bohns, V. K. (2016). [(Mis)Understanding our influence over others](https://doi.org/10.1177/0963721415628011). *Current Directions in Psychological Science*.
+- Givi, J. e Kirk, C. P. (2024). [Saying no: the negative ramifications from invitation declines are less severe than we think](https://doi.org/10.1037/pspi0000443). *Journal of Personality and Social Psychology*.
+- Speed, B. C., Goldstein, B. L. e Goldfried, M. R. (2018). [Assertiveness training: a forgotten evidence-based treatment](https://doi.org/10.1111/cpsp.12216). *Clinical Psychology: Science and Practice*.
+`,
+  },
+  {
+    slug: "autocobranca-e-perfeccionismo",
+    title: "Autocobrança excessiva: como aliviar o perfeccionismo",
+    description:
+      "Nada parece bom o bastante? Entenda a diferença entre exigência e autocobrança excessiva e veja seis exercícios da TCC para aliviar o perfeccionismo.",
+    date: "2026-12-29",
+    readingMinutes: 4,
+    tags: ["Autocobrança", "Perfeccionismo"],
+    related: ["distorcoes-cognitivas", "como-parar-de-procrastinar", "burnout-sinais-de-esgotamento"],
+    content: `
+Autocobrança excessiva é quando o seu valor como pessoa passa a depender do seu desempenho, e o desempenho nunca basta. Quem vive assim costuma render bem aos olhos dos outros e se sentir devendo por dentro.
+
+Querer fazer bem feito é ótimo. A diferença aparece em dois momentos: no que você faz consigo quando erra e no que você faz consigo quando acerta.
+
+## Exigência ou autocobrança excessiva?
+
+- **Quando erra:** a pessoa exigente fica frustrada e corrige. Na autocobrança excessiva, o erro vira prova: "sou incompetente".
+- **Quando acerta:** a pessoa exigente comemora, nem que seja com um café. Na autocobrança excessiva, a meta é rebaixada na hora ("era fácil") e a próxima sobe.
+- **Quando descansa:** uma descansa. A outra faz uma lista mental do que deveria estar fazendo.
+
+Esse funcionamento foi descrito por pesquisadores britânicos como perfeccionismo clínico: a autoavaliação depende demais de alcançar padrões rígidos, mesmo quando isso traz prejuízo, e os padrões atingidos são reavaliados como pouco exigentes (Shafran, Cooper e Fairburn, 2002). Por essa conta, não existe jeito de ganhar.
+
+## Perfeccionismo é doença?
+
+Não é um diagnóstico. É um padrão que pode aparecer junto com ansiedade, depressão e transtornos alimentares, e pode manter esses problemas funcionando. Ele também parece estar mais comum: uma análise com mais de 41 mil universitários dos Estados Unidos, do Canadá e do Reino Unido encontrou aumento entre 1989 e 2016 (Curran e Hill, 2019).
+
+## Sinais de que a régua está alta demais
+
+- revisar o mesmo e-mail cinco vezes antes de enviar;
+- adiar o começo porque ainda não dá para fazer direito;
+- ter dificuldade para delegar, ou refazer o que delegou;
+- lembrar de um erro de anos atrás com o corpo inteiro;
+- sentir culpa ao descansar;
+- receber um elogio e procurar o "mas".
+
+O segundo item surpreende muita gente. Perfeccionismo e adiamento andam juntos com frequência, e escrevi sobre isso em [como parar de procrastinar](/artigos/como-parar-de-procrastinar).
+
+## 6 exercícios da TCC para aliviar a autocobrança
+
+### 1. Escreva a regra
+
+Por trás da cobrança costuma haver uma regra que ninguém leu em voz alta. Complete: "se eu não ___, então ___". Por exemplo: "se eu não responder na hora, vão achar que não sou profissional". Escrita, ela pode ser discutida. Quem criou essa regra? Você a aplicaria a um colega? O que ela já custou?
+
+### 2. Troque o "sim ou não" por uma escala
+
+O perfeccionismo trabalha com duas notas, 0 e 10. Pegue algo que você considerou um fracasso e coloque em uma escala de 0 a 100. O que seria um zero de verdade? E um 40? Onde a sua situação fica? É um jeito de responder ao pensamento de tudo ou nada, uma das [distorções cognitivas](/artigos/distorcoes-cognitivas) mais comuns.
+
+### 3. Faça um experimento com o "bom o bastante"
+
+Escolha uma tarefa de baixo risco e entregue abaixo do seu padrão, de propósito: um e-mail com uma releitura só, uma visita com a casa sem faxina. Antes, anote o que você acha que vai acontecer. Depois, anote o que aconteceu. Compare no fim da semana.
+
+(Não comece pelo imposto de renda.)
+
+### 4. Defina o fim antes de começar
+
+"Reviso duas vezes e envio às 16h." Sem critério de parada, a tarefa termina quando você se exaure, e o cansaço é um péssimo revisor.
+
+### 5. Fale consigo como falaria com um colega
+
+A objeção costuma vir rápido: "mas aí eu vou me acomodar". A pesquisa aponta outra direção. Em um dos experimentos de Breines e Chen (2012), pessoas que tinham ido mal em uma prova difícil e foram orientadas a se tratar com compreensão estudaram **mais** tempo para a prova seguinte do que as dos grupos de comparação. Uma revisão de ensaios clínicos também encontrou benefícios de intervenções de autocompaixão (Ferrari e colegas, 2019).
+
+Na prática: escreva o que você diria a um colega que cometeu o mesmo erro. Leia em voz alta, trocando o nome dele pelo seu. É estranho nas primeiras vezes.
+
+### 6. Aumente a pizza
+
+Desenhe um círculo e divida em fatias o que hoje define o seu valor. Se "trabalho" ou "notas" ocupa quase tudo, um dia ruim ali derruba o resto. Que fatias estão pequenas ou sumiram: amizade, corpo, fé, música, bairro, descanso? Escolha uma e marque algo para esta semana.
+
+## O que esperar da terapia
+
+A TCC para perfeccionismo tem resultados animadores. Uma análise de 15 ensaios clínicos, com 912 participantes, encontrou redução de média a grande no perfeccionismo, e também melhora em sintomas de depressão e ansiedade (Galloway e colegas, 2022). Os autores lembram que ainda são poucos estudos e que quase não há comparação com outras terapias.
+
+A sua ambição pode ficar. O trabalho é escolher onde vale a pena caprichar e parar de pagar o preço máximo por tudo.
+
+## Quando procurar um psicólogo
+
+- o descanso virou fonte de culpa e o cansaço não passa, o que pode ser sinal de [burnout](/artigos/burnout-sinais-de-esgotamento);
+- você evita oportunidades por medo de não ser excelente;
+- a cobrança se estende ao peso, à comida ou ao corpo, situação que pede avaliação com mais rapidez;
+- a relação com filhos, parceiro ou equipe sofre com o seu padrão.
+
+Atendo adolescentes e adultos [no Eldorado, em Contagem](/psicologo-eldorado-contagem), e [online](/terapia-cognitivo-comportamental-online).
+
+## Referências
+
+- Breines, J. G. e Chen, S. (2012). [Self-compassion increases self-improvement motivation](https://doi.org/10.1177/0146167212445599). *Personality and Social Psychology Bulletin*.
+- Curran, T. e Hill, A. P. (2019). [Perfectionism is increasing over time](https://doi.org/10.1037/bul0000138). *Psychological Bulletin*.
+- Ferrari, M. e colegas (2019). [Self-compassion interventions and psychosocial outcomes](https://doi.org/10.1007/s12671-019-01134-6). *Mindfulness*.
+- Galloway, R. e colegas (2022). [The efficacy of randomised controlled trials of cognitive behaviour therapy for perfectionism](https://doi.org/10.1080/16506073.2021.1952302). *Cognitive Behaviour Therapy*.
+- Shafran, R., Cooper, Z. e Fairburn, C. G. (2002). [Clinical perfectionism: a cognitive-behavioural analysis](https://doi.org/10.1016/S0005-7967%2801%2900059-6). *Behaviour Research and Therapy*.
+`,
+  },
+  {
+    slug: "insonia-o-que-fazer",
+    title: "Insônia: o que fazer quando você não consegue dormir",
+    description:
+      "O que fazer nesta noite, o que evitar amanhã, quando a insônia vira crônica e como funciona a TCC para insônia, tratamento de primeira escolha.",
+    date: "2026-12-29",
+    readingMinutes: 4,
+    tags: ["Sono", "Insônia"],
+    related: ["como-parar-de-pensar-demais", "ansiedade-quando-procurar-psicologo", "burnout-sinais-de-esgotamento"],
+    content: `
+Se você está na cama há uns 20 minutos sem dormir e já começou a se irritar, levante. Vá para outro cômodo, com luz baixa, faça algo calmo e volte só quando o sono aparecer. Parece errado, porque a vontade é ficar tentando, e é justamente a recomendação de uma das técnicas mais estudadas para insônia.
+
+## O que fazer agora, nesta noite
+
+- **Vire o relógio.** Calcular quantas horas restam só acrescenta matemática ao problema.
+- **Saia da cama** se o sono não vem. Leia algo leve, dobre roupa, ouça música baixa.
+- **Evite celular, trabalho e discussões.** O que prende a atenção acorda.
+- **Se o motivo é uma preocupação,** anote em uma frase e escreva quando vai cuidar dela.
+- **Volte quando sentir sono** (olho pesando, cabeça caindo) e repita se precisar.
+
+Você pode levantar mais de uma vez. Nas primeiras noites isso é comum.
+
+## O que fazer no dia seguinte
+
+- **Levante no horário de sempre,** mesmo tendo dormido mal.
+- **Evite cochilo longo** e não vá para a cama muito mais cedo "para compensar". Isso tira sono da próxima noite.
+- **Pegue luz natural** pela manhã e mantenha as atividades possíveis.
+- **Não dirija com sono.** Se estiver muito sonolento, peça carona ou adie.
+
+Uma noite ruim é desagradável e costuma ser compensada pelo próprio corpo nas noites seguintes.
+
+## Quando a insônia vira crônica
+
+A diretriz da Associação Brasileira do Sono considera insônia crônica a dificuldade para pegar no sono, para continuar dormindo ou o despertar antes da hora, **pelo menos três vezes por semana, por três meses ou mais**, com prejuízo durante o dia: cansaço, irritação, dificuldade de concentração (Drager e colegas, 2023).
+
+## Por que a insônia continua depois que o motivo passou
+
+Muitas vezes ela começa com um motivo claro: prova, demissão, bebê, luto. O motivo passa e ela fica, sustentada pelo que fizemos para compensar:
+
+- passar mais tempo na cama, para "aproveitar" qualquer sono;
+- cochilar no sofá às 20h;
+- trabalhar, comer e assistir a séries na cama;
+- vigiar o relógio e o próprio cansaço o dia inteiro.
+
+Com as semanas, a cama deixa de ser sinal de sono e vira sinal de alerta. Por isso tanta gente cochila na sala e desperta assim que deita.
+
+## O que é a TCC para insônia
+
+A Terapia Cognitivo-Comportamental para insônia, conhecida pela sigla TCC-I, é um tratamento estruturado, feito em geral em 4 a 8 sessões. Diretrizes do Brasil, da Europa e dos Estados Unidos a indicam como **primeira escolha para insônia crônica em adultos**, antes dos remédios (Drager e colegas, 2023; Riemann e colegas, 2023; Qaseem e colegas, 2016).
+
+As partes principais são:
+
+- **Controle de estímulos:** devolver à cama a função de dormir. É a técnica do começo deste texto: ir para a cama só com sono, levantar se ele não vem e acordar sempre no mesmo horário.
+- **Restrição do tempo na cama:** ajustar o tempo na cama ao tempo de sono real e aumentar aos poucos. Dá mais sono durante o dia no começo e **deve ser feita com acompanhamento**. Pode ser contraindicada, por exemplo, para quem tem epilepsia, transtorno bipolar ou risco alto de quedas.
+- **Trabalho com os pensamentos:** examinar ideias que aumentam a pressão para dormir.
+- **Orientações sobre hábitos de sono,** como complemento.
+
+Uma análise de 241 estudos, com mais de 31 mil participantes, tentou descobrir quais partes fazem diferença. As três primeiras se destacaram. Acrescentar orientações de higiene do sono praticamente não mudou o resultado (Furukawa e colegas, 2024).
+
+## Então higiene do sono não serve?
+
+Serve como apoio. Cortar café no fim da tarde, evitar álcool, deixar o quarto escuro e silencioso e diminuir as telas à noite são bons hábitos para qualquer pessoa. Para insônia crônica, porém, a diretriz brasileira não recomenda a higiene do sono como tratamento isolado. Se você já fez tudo da lista e continua acordado às 3h, o problema não é falta de capricho com a lista.
+
+## Pensamentos que tiram o sono
+
+- "Se eu não dormir oito horas, amanhã vai ser um desastre." Como foram, de fato, os dias depois de noites ruins? Que nota você daria a eles?
+- "Preciso dormir agora." Sono não obedece a ordem. A tarefa possível é descansar e esperar.
+- "Meu corpo desaprendeu a dormir." Você dormiu em algum momento desta semana, mesmo que pouco?
+
+Se a cabeça dispara assim que você deita, leia [como parar de pensar demais](/artigos/como-parar-de-pensar-demais).
+
+## E os remédios?
+
+Podem ter lugar no tratamento, e essa decisão é do médico. Se você já usa algum, não pare nem mude a dose por conta própria: a retirada de alguns medicamentos precisa ser gradual. A psicoterapia pode acontecer junto.
+
+## Quando procurar ajuda
+
+Procure um **médico** se houver ronco alto com pausas na respiração, vontade incômoda de mexer as pernas à noite, sono incontrolável durante o dia, suspeita de efeito de algum remédio ou relação com a menopausa. Também procure avaliação se você está dormindo muito pouco **sem sentir falta**, com energia e aceleração fora do comum.
+
+Procure um **psicólogo** se a insônia já dura semanas, se o medo de não dormir começa no fim da tarde ou se ela veio junto com [ansiedade](/artigos/ansiedade-quando-procurar-psicologo), [desânimo](/artigos/depressao-sinais-e-tratamento) ou [esgotamento](/artigos/burnout-sinais-de-esgotamento).
+
+Atendo adolescentes e adultos com TCC [no Eldorado, em Contagem](/psicologo-eldorado-contagem), e [online](/terapia-cognitivo-comportamental-online).
+
+## Referências
+
+- Drager, L. F. e colegas (2023). [2023 Guidelines on the diagnosis and treatment of insomnia in adults: Brazilian Sleep Association](https://doi.org/10.1055/s-0043-1776281). *Sleep Science*.
+- Furukawa, Y. e colegas (2024). [Components and delivery formats of cognitive behavioral therapy for chronic insomnia in adults](https://doi.org/10.1001/jamapsychiatry.2023.5060). *JAMA Psychiatry*.
+- Qaseem, A. e colegas (2016). [Management of chronic insomnia disorder in adults](https://doi.org/10.7326/M15-2175). *Annals of Internal Medicine*.
+- Riemann, D. e colegas (2023). [The European Insomnia Guideline](https://doi.org/10.1111/jsr.14035). *Journal of Sleep Research*.
+`,
+  },
   {
     slug: "como-escolher-psicologo-em-contagem",
     title: "Como escolher um psicólogo em Contagem: 7 pontos para observar",
@@ -30,6 +849,7 @@ export const articles: Article[] = [
     date: "2026-12-16",
     readingMinutes: 6,
     tags: ["Psicoterapia", "Contagem"],
+    related: ["o-que-e-terapia-cognitivo-comportamental", "terapia-online-ou-presencial", "ansiedade-quando-procurar-psicologo"],
     content: `
 Decidir começar terapia já é um passo importante. Logo depois vem a dúvida: **como escolher o psicólogo certo?** Em Contagem e na região metropolitana de BH há muitos profissionais, e nem sempre é fácil saber por onde começar.
 
@@ -91,6 +911,7 @@ Atendo adolescentes e adultos com Terapia Cognitivo-Comportamental no [consultó
     date: "2026-12-16",
     readingMinutes: 6,
     tags: ["Ansiedade", "Pânico"],
+    related: ["ansiedade-quando-procurar-psicologo", "como-parar-de-pensar-demais", "tecnicas-de-regulacao-emocional"],
     content: `
 O coração dispara, falta ar, o peito aperta, vem tontura e uma sensação forte de que algo terrível vai acontecer. Quem já teve uma **crise de pânico** sabe como ela assusta. Muitas pessoas vão parar no pronto-socorro achando que estão tendo um infarto.
 
@@ -156,6 +977,7 @@ Atendo pessoas com crises de pânico e outros quadros de ansiedade no Eldorado, 
     date: "2026-12-16",
     readingMinutes: 6,
     tags: ["Depressão", "Saúde mental"],
+    related: ["insonia-o-que-fazer", "distorcoes-cognitivas", "como-escolher-psicologo-em-contagem"],
     content: `
 Todo mundo tem dias tristes. A depressão é diferente: ela **dura semanas, pesa no corpo e na mente e tira a vontade de fazer até o que antes dava prazer**. Por ser tão comum, ainda é cercada de mitos que atrasam a busca por ajuda.
 
@@ -166,7 +988,7 @@ Os sinais variam de pessoa para pessoa, mas alguns são frequentes:
 - tristeza ou sensação de vazio na maior parte do dia;
 - perda de interesse ou prazer em atividades de que gostava;
 - cansaço e falta de energia, mesmo sem esforço;
-- alterações no sono (insônia ou sono em excesso) e no apetite;
+- alterações no sono ([insônia](/artigos/insonia-o-que-fazer) ou sono em excesso) e no apetite;
 - dificuldade de concentração e de tomar decisões;
 - sentimento de culpa ou de não ter valor;
 - isolamento de amigos e familiares;
@@ -218,6 +1040,7 @@ Atendo adolescentes e adultos no [consultório do Eldorado, em Contagem – MG](
     date: "2026-12-16",
     readingMinutes: 5,
     tags: ["Burnout", "Trabalho"],
+    related: ["autocobranca-e-perfeccionismo", "como-dizer-nao", "insonia-o-que-fazer"],
     content: `
 Acordar já cansado, sentir aperto só de pensar no trabalho, não conseguir desligar no fim de semana. Para muita gente em Contagem e na região metropolitana de BH, a rotina inclui longas jornadas, trânsito e pouco tempo para descanso. Quando esse desgaste vira algo constante, pode ser **burnout**.
 
@@ -253,7 +1076,7 @@ Os sinais podem se parecer com os de ansiedade e depressão, e às vezes aparece
 Na **Terapia Cognitivo-Comportamental**, trabalhamos para:
 
 - identificar o que está sobrecarregando você e o que mantém o ciclo de esgotamento;
-- lidar com o perfeccionismo, a autocobrança e a dificuldade de dizer "não";
+- lidar com o [perfeccionismo e a autocobrança](/artigos/autocobranca-e-perfeccionismo) e com a dificuldade de [dizer "não"](/artigos/como-dizer-nao);
 - desenvolver estratégias de manejo do estresse e de organização;
 - planejar, com cuidado, a volta à rotina ou mudanças de carreira, quando for o caso.
 
@@ -272,6 +1095,7 @@ Atendo adultos com esgotamento e estresse no trabalho no Eldorado, em Contagem �
     date: "2026-12-10",
     readingMinutes: 5,
     tags: ["Ansiedade", "Saúde mental"],
+    related: ["como-parar-de-pensar-demais", "crise-de-panico-o-que-fazer", "insonia-o-que-fazer"],
     content: `
 Sentir ansiedade faz parte da vida. Ela aparece antes de uma prova, de uma entrevista de emprego ou de uma conversa difícil, e costuma passar quando a situação termina. Em doses moderadas, ela até ajuda: deixa a gente mais atento e preparado.
 
@@ -291,7 +1115,7 @@ A ansiedade do dia a dia tem um motivo claro, é proporcional à situação e di
 A ansiedade se manifesta no corpo, nos pensamentos e no comportamento. Alguns sinais frequentes:
 
 - **No corpo:** tensão muscular, coração acelerado, falta de ar, aperto no peito, dor de estômago, cansaço constante.
-- **Nos pensamentos:** preocupação excessiva, sensação de que algo ruim vai acontecer, dificuldade de "desligar" a mente.
+- **Nos pensamentos:** preocupação excessiva, sensação de que algo ruim vai acontecer, dificuldade de ["desligar" a mente](/artigos/como-parar-de-pensar-demais).
 - **No comportamento:** adiar tarefas, evitar situações, irritabilidade, dificuldade de concentração.
 
 > Ter um ou outro desses sinais de vez em quando é normal. O alerta acende quando eles são frequentes, intensos e começam a limitar a sua vida.
@@ -307,7 +1131,7 @@ Se os sintomas físicos forem intensos, também é importante passar por uma ava
 A **Terapia Cognitivo-Comportamental (TCC)** é uma das abordagens mais estudadas para ansiedade. Na prática, trabalhamos juntos para:
 
 - entender o que dispara e o que mantém a ansiedade;
-- identificar pensamentos automáticos e aprender a questioná-los;
+- identificar pensamentos automáticos e [aprender a questioná-los](/artigos/distorcoes-cognitivas);
 - desenvolver estratégias para lidar com o desconforto, em vez de apenas evitá-lo;
 - retomar, aos poucos, as atividades que a ansiedade vinha limitando.
 
@@ -326,6 +1150,7 @@ Atendo adolescentes e adultos presencialmente no bairro Eldorado, em Contagem �
     date: "2026-12-10",
     readingMinutes: 6,
     tags: ["TCC", "Psicoterapia"],
+    related: ["distorcoes-cognitivas", "tecnicas-de-regulacao-emocional", "como-definir-metas-e-cumprir"],
     content: `
 A Terapia Cognitivo-Comportamental, ou **TCC**, é uma das abordagens de psicoterapia mais pesquisadas no mundo. Ela parte de uma ideia simples: a forma como interpretamos as situações influencia o que sentimos e como agimos.
 
@@ -333,7 +1158,7 @@ A Terapia Cognitivo-Comportamental, ou **TCC**, é uma das abordagens de psicote
 
 Imagine que um amigo não responde sua mensagem. Se você pensa "ele deve estar ocupado", provavelmente segue o dia tranquilo. Se pensa "fiz algo errado, ele está chateado comigo", pode sentir ansiedade ou tristeza, e talvez até evitar falar com ele.
 
-A situação é a mesma; o que muda é a interpretação. Na TCC, aprendemos a **perceber esses pensamentos automáticos**, avaliar se eles fazem sentido e construir formas mais equilibradas e úteis de olhar para o que acontece.
+A situação é a mesma; o que muda é a interpretação. Na TCC, aprendemos a **perceber esses pensamentos automáticos**, avaliar se eles fazem sentido e construir formas mais equilibradas e úteis de olhar para o que acontece. Veja exemplos na [lista de distorções cognitivas](/artigos/distorcoes-cognitivas).
 
 ## Como são as sessões
 
@@ -377,6 +1202,7 @@ A primeira sessão é um espaço para nos conhecermos: você conta o que te trou
     date: "2026-12-10",
     readingMinutes: 4,
     tags: ["Terapia online", "Psicoterapia"],
+    related: ["o-que-e-terapia-cognitivo-comportamental", "como-escolher-psicologo-em-contagem", "ansiedade-quando-procurar-psicologo"],
     content: `
 Uma dúvida comum de quem está pensando em começar a terapia é: **online ou presencial?** As duas modalidades são reconhecidas pelo Conselho Federal de Psicologia e seguem as mesmas regras de ética e sigilo. A melhor escolha depende da sua rotina e das suas preferências.
 

@@ -49,6 +49,7 @@ Link para outro artigo: [texto do link](/artigos/o-que-e-terapia-cognitivo-compo
 | `date` | Data no formato ANO-MÊS-DIA, ex.: `2027-01-15`. |
 | `readingMinutes` | Tempo de leitura em minutos (mais ou menos 1 minuto a cada 200 palavras). |
 | `tags` | Um a três temas, entre aspas, separados por vírgula. |
+| `related` | Opcional. O final do endereço de até três artigos para aparecer em "Leia também", ex.: `related: ["como-dizer-nao"],`. Sem esta linha, aparecem os mais novos. |
 | `content` | O texto, entre as crases `` ` `` (já estão no modelo). |
 
 ### Marcação do texto

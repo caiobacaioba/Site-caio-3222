@@ -18,7 +18,10 @@ export default function ArticlePage() {
 function ArticleView({ article }: { article: Article }) {
   usePageMeta(useMemo(() => articleMeta(article), [article]), { scrollTop: true });
 
-  const related = articles.filter((a) => a.slug !== article.slug).slice(0, 2);
+  const outros = articles.filter((a) => a.slug !== article.slug);
+  const related = article.related
+    ? article.related.map((slug) => outros.find((a) => a.slug === slug)).filter((a) => !!a)
+    : outros.slice(0, 3);
   const small = { fontFamily: "'DM Sans', sans-serif", fontSize: "0.95rem", color: "#475569" };
 
   return (

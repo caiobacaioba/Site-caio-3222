@@ -886,64 +886,145 @@ Ofereço a TCC para insônia [no Eldorado, em Contagem](/psicologo-eldorado-cont
   },
   {
     slug: "como-escolher-psicologo-em-contagem",
-    title: "Como escolher um psicólogo em Contagem: 7 pontos para observar",
+    title: "Como escolher um psicólogo em Contagem em 7 passos",
     description:
-      "Como escolher psicólogo em Contagem: confira o CRP, a abordagem, o formato, os valores e as faltas. Veja 7 pontos para observar antes de começar.",
+      "Veja como conferir o CRP no site oficial, o que perguntar antes de marcar, os sinais de alerta e como funciona o atendimento pelo SUS em Contagem.",
     date: "2026-12-16",
+    updated: "2026-12-29",
     readingMinutes: 6,
     tags: ["Psicoterapia", "Contagem"],
     related: ["o-que-e-terapia-cognitivo-comportamental", "terapia-online-ou-presencial", "ansiedade-quando-procurar-psicologo"],
     content: `
-Decidir começar terapia já é um passo importante. Logo depois vem a dúvida: **como escolher o psicólogo certo?** Em Contagem e na região metropolitana de BH há muitos profissionais, e nem sempre é fácil saber por onde começar.
+Comece por três passos: confira o registro no Conselho, veja se o psicólogo atende a sua idade e o que você está vivendo e faça algumas perguntas antes de marcar. Depois, observe como você se sente nas primeiras sessões.
 
-Neste artigo, listo sete pontos práticos para ajudar na escolha, seja qual for o profissional que você procurar.
+Este guia vale para qualquer psicólogo que você esteja avaliando em Contagem, em Belo Horizonte ou online. No fim, deixo as minhas próprias respostas.
 
-## 1. Confira o registro no Conselho (CRP)
+## Psicólogo, psiquiatra, psicanalista ou terapeuta?
 
-Todo psicólogo precisa ter registro ativo no Conselho Regional de Psicologia. Em Minas Gerais, o número começa com **CRP 04**. Você pode confirmar o registro no site do Conselho Federal de Psicologia, no Cadastro Nacional de Psicólogos (cadastro.cfp.org.br).
+- **Psicólogo:** fez faculdade de Psicologia e tem registro no Conselho Regional de Psicologia (CRP). Faz psicoterapia e avaliação psicológica. Não receita remédios.
+- **Psiquiatra:** é médico, com registro no Conselho Regional de Medicina (CRM). Avalia, faz diagnóstico e pode receitar remédios. Alguns também fazem psicoterapia.
+- **Psicanalista:** fez uma formação em psicanálise. Pode ser psicólogo ou ter outra profissão de origem.
+- **Terapeuta:** a palavra sozinha não informa a formação. Hoje, profissionais de outras áreas também podem oferecer psicoterapia, mas [os conselhos de Psicologia só fiscalizam psicólogos](https://transparencia.cfp.org.br/crp06/psicologo/cadastro-de-denuncia/).
 
-Desconfie de quem não informa o CRP ou se apresenta como "terapeuta" sem formação em Psicologia, principalmente se a pessoa promete resultados rápidos.
+Na dúvida, pergunte: "Qual é a sua formação e em qual conselho você tem registro?"
 
-## 2. Entenda a abordagem
+Psicólogo e psiquiatra podem trabalhar juntos. Se você já toma remédio, converse com o seu médico antes de mudar ou parar.
 
-Existem várias abordagens em psicologia. Algumas têm mais pesquisas científicas para certas demandas. A **Terapia Cognitivo-Comportamental (TCC)**, por exemplo, é uma das mais estudadas para ansiedade e depressão. Pergunte ao profissional como ele trabalha e o que costuma acontecer nas sessões.
+## 1. Confira o registro no site oficial
 
-Saiba mais em [O que é Terapia Cognitivo-Comportamental](/artigos/o-que-e-terapia-cognitivo-comportamental).
+O psicólogo precisa informar o nome completo e o número do CRP quando divulga o trabalho (Código de Ética, artigo 20). Com esses dados, a consulta é rápida:
 
-## 3. Veja se ele atende a sua demanda e a sua faixa etária
+- Abra o [Cadastro Nacional de Profissionais de Psicologia](https://cadastro.cfp.org.br/), do Conselho Federal.
+- Escreva o nome e escolha "Minas Gerais - CRP 4ª Região". Na busca avançada, dá para usar o número do registro.
+- Veja se a situação aparece como "ativo" e se o número é o mesmo que o profissional divulga.
 
-Alguns psicólogos atendem crianças; outros, adolescentes e adultos; outros, casais. Também vale saber se o profissional tem experiência com o que você está vivendo, como ansiedade, pânico, luto ou dificuldades no trabalho.
+Em Minas Gerais, o registro começa com **CRP 04**. Quem atende online pode ter registro em outro estado. Nesse caso, mude o estado na busca.
 
-## 4. Presencial, online ou os dois
+## 2. Veja se ele atende a sua idade e a sua demanda
 
-Se você prefere ir ao consultório, a **localização** faz diferença: um lugar fácil de chegar ajuda a manter a frequência das sessões. Para quem mora ou trabalha perto do Eldorado, da Av. João César de Oliveira ou do centro de Contagem, um consultório na região economiza tempo.
+Alguns psicólogos atendem crianças. Outros, adolescentes, adultos, casais ou idosos. A faculdade permite atuar em qualquer área, mas o psicólogo só deve assumir o que está preparado para atender (Código de Ética, artigo 1º).
 
-Se a rotina é corrida, a terapia online pode ser uma boa opção. O atendimento online segue as mesmas normas éticas do Conselho Federal de Psicologia que o presencial, inclusive o sigilo. Compare os formatos em [Terapia online ou presencial: qual escolher?](/artigos/terapia-online-ou-presencial)
+Por isso, diga em poucas palavras o que você procura e pergunte como ele costuma trabalhar com isso.
 
-## 5. Pergunte sobre valores, frequência e faltas
+Se a terapia for para um adolescente, pelo menos um responsável precisa autorizar. A família recebe só o que for essencial para ajudar, e o restante fica em sigilo (Código de Ética, artigos 8º e 13).
 
-É normal perguntar antes de começar:
+## 3. Entenda a abordagem
 
-- qual o valor da sessão e as formas de pagamento;
-- se o atendimento é particular ou por plano de saúde (e se emite recibo para reembolso);
-- qual a frequência sugerida, geralmente semanal no início;
-- como funcionam remarcações e faltas.
+Abordagem é a forma de trabalhar do psicólogo. A Terapia Cognitivo-Comportamental (TCC), que é a minha, está entre as mais pesquisadas. Uma revisão com 409 estudos mostrou que ela ajuda na depressão. A mesma revisão não encontrou uma vantagem clara sobre outras psicoterapias (Cuijpers e colegas, 2023).
 
-Clareza nesses pontos evita desconfortos depois.
+A sua preferência também conta. Em uma revisão de 53 estudos, quem recebeu o tipo de atendimento que preferia abandonou menos a terapia e teve resultados um pouco melhores (Swift e colegas, 2018).
 
-## 6. Observe como você se sente na primeira sessão
+Você não precisa estudar teoria para escolher. Peça ao psicólogo que explique, em palavras simples, o que acontece em uma sessão. Para conhecer a TCC, leia [o que é Terapia Cognitivo-Comportamental](/artigos/o-que-e-terapia-cognitivo-comportamental).
 
-A relação entre paciente e psicólogo é um dos fatores mais ligados a bons resultados em terapia. Na primeira conversa, observe se você se sentiu ouvido, respeitado e à vontade para fazer perguntas. Não precisa ser "perfeito" logo de cara, mas você deve sentir que pode confiar.
+## 4. Pense no caminho e no formato
 
-## 7. Desconfie de promessas
+Um bom horário no papel pode virar falta se o trajeto for difícil. Antes de fechar, imagine a ida em um dia comum:
 
-Psicólogos não podem prometer cura nem resultados garantidos, segundo o Código de Ética Profissional. Um bom profissional explica como trabalha, define objetivos com você e acompanha a evolução ao longo do processo.
+- De onde você vai sair: de casa, do trabalho ou da escola?
+- Como fica o trânsito naquele horário?
+- Dá para chegar de ônibus, de metrô ou a pé?
 
-> Se depois de algumas sessões você sentir que não houve conexão, tudo bem conversar sobre isso ou procurar outro profissional. Isso faz parte do cuidado com você.
+Se o deslocamento pesar, considere o vídeo. Veja a comparação em [terapia online ou presencial](/artigos/terapia-online-ou-presencial).
 
-## Atendimento no Eldorado, em Contagem
+## 5. Pergunte antes de marcar
 
-Atendo adolescentes e adultos com Terapia Cognitivo-Comportamental no [consultório do Eldorado](/psicologo-eldorado-contagem), em Contagem – MG, e também [online](/terapia-cognitivo-comportamental-online). Se quiser tirar dúvidas antes de agendar, é só chamar no WhatsApp.
+Você pode mandar uma mensagem curta. Não precisa contar a sua história toda por escrito.
+
+> Olá! Estou procurando terapia por causa de ansiedade. Você atende essa demanda? Queria saber o valor da sessão, os horários disponíveis e se o atendimento é presencial ou online.
+
+Na conversa, estas perguntas ajudam:
+
+- Qual é o seu CRP e a sua formação?
+- Como você trabalha com o que estou vivendo?
+- Quanto tempo dura a sessão e com que frequência ela acontece?
+- Qual é o valor e como posso pagar?
+- Você atende pelo meu plano ou dá recibo para eu pedir reembolso?
+- O que acontece se eu precisar remarcar ou faltar?
+- Como vamos perceber se a terapia está ajudando?
+
+O valor deve ser informado antes de o trabalho começar (Código de Ética, artigo 4º). Perguntar é normal.
+
+## 6. Observe as primeiras sessões
+
+Uma revisão de 295 estudos, com mais de 30 mil pacientes, encontrou melhores resultados quando a relação entre paciente e terapeuta era boa (Flückiger e colegas, 2018). Repare em alguns sinais:
+
+- Você se sentiu ouvido e respeitado?
+- Conseguiu fazer perguntas?
+- Entendeu o que o psicólogo propôs e por quê?
+- Vocês combinaram objetivos?
+
+A primeira conversa pode ser desconfortável, e a confiança às vezes demora um pouco. Se algo incomodar, conte ao psicólogo. Se continuar assim, você pode procurar outro profissional e até pedir uma indicação.
+
+## 7. Conheça os sinais de alerta
+
+Tenha cuidado com quem:
+
+- promete cura, resultado garantido ou prazo certo para você melhorar;
+- evita dizer o número do registro;
+- expõe histórias de pacientes que podem ser reconhecidos;
+- tenta convencer você de uma religião, de uma posição política ou de um modo de viver;
+- pressiona você a fechar um pacote de sessões.
+
+Se acontecer algo grave no atendimento de um psicólogo, o [CRP de Minas Gerais explica como denunciar](https://crp04.org.br/orientacoes/fazer-uma-denuncia/).
+
+## Atendimento pelo SUS em Contagem
+
+Se a terapia particular não cabe no seu momento, procure a rede pública. Segundo a prefeitura, [o primeiro passo é ir à Unidade Básica de Saúde (UBS)](https://portal.contagem.mg.gov.br/portal/noticias/0/3/82242/contagem-celebra-dia-do-psicologo-e-destaca-importancia-da-saude-mental) mais perto da sua casa. Lá você passa por um acolhimento e, se precisar, é encaminhado.
+
+A cidade também tem os Centros de Atenção Psicossocial (CAPS), para casos mais graves e persistentes. Existe uma unidade para crianças e adolescentes. Os endereços estão na [página dos CAPS de Contagem](https://portal.contagem.mg.gov.br/centros-de-atencao-psicossocial).
+
+## Dúvidas rápidas
+
+### Preciso de encaminhamento médico?
+
+No atendimento particular, não. Se for usar o plano de saúde, pergunte ao plano se ele pede encaminhamento.
+
+### As avaliações na internet ajudam?
+
+Ajudam a ter uma ideia da pontualidade e do acolhimento. A experiência de outra pessoa não diz como será a sua, então use as avaliações junto com o registro e a conversa inicial.
+
+### Quanto tempo leva para saber se está dando certo?
+
+Varia de pessoa para pessoa. Combine com o psicólogo uma conversa sobre isso depois das primeiras sessões.
+
+## As minhas respostas
+
+- **Registro:** Caio Augusto Ferreira, CRP 04/79361.
+- **Quem atendo:** adolescentes a partir de 12 anos e adultos.
+- **Abordagem:** Terapia Cognitivo-Comportamental.
+- **Onde:** Av. João César de Oliveira, 1632, [no Eldorado, em Contagem – MG](/psicologo-eldorado-contagem), e também [online](/terapia-cognitivo-comportamental-online).
+- **Sessões:** de 50 a 60 minutos, geralmente uma vez por semana no início.
+- **Pagamento:** atendimento particular, com recibo. Informo o valor pelo WhatsApp.
+- **Faltas e remarcações:** as regras ficam no contrato que entrego a cada paciente.
+
+Se quiser perguntar mais alguma coisa antes de decidir, é só me chamar no WhatsApp.
+
+## Referências
+
+- Conselho Federal de Psicologia (2005). [Código de Ética Profissional do Psicólogo](https://site.cfp.org.br/wp-content/uploads/2012/07/codigo-de-etica-psicologia.pdf).
+- Cuijpers, P. e colegas (2023). [Cognitive behavior therapy vs. control conditions, other psychotherapies, pharmacotherapies and combined treatment for depression](https://doi.org/10.1002/wps.21069). *World Psychiatry*.
+- Flückiger, C. e colegas (2018). [The alliance in adult psychotherapy: A meta-analytic synthesis](https://doi.org/10.1037/pst0000172). *Psychotherapy*.
+- Swift, J. K. e colegas (2018). [The impact of accommodating client preference in psychotherapy: A meta-analysis](https://doi.org/10.1002/jclp.22680). *Journal of Clinical Psychology*.
 `,
   },
   {
@@ -1165,7 +1246,7 @@ A ansiedade se manifesta no corpo, nos pensamentos e no comportamento. Alguns si
 
 ## Quando procurar um psicólogo
 
-Vale buscar ajuda quando a ansiedade está te impedindo de fazer coisas que são importantes para você, quando você sente que perdeu o controle das preocupações ou quando o sofrimento já dura bastante tempo. Não é preciso esperar "ficar muito ruim" para começar: quanto antes, mais fácil costuma ser o caminho.
+Vale buscar ajuda quando a ansiedade está te impedindo de fazer coisas que são importantes para você, quando você sente que perdeu o controle das preocupações ou quando o sofrimento já dura bastante tempo. Não é preciso esperar "ficar muito ruim" para começar: quanto antes, mais fácil costuma ser o caminho. Se não souber por onde começar, veja [como escolher um psicólogo em Contagem](/artigos/como-escolher-psicologo-em-contagem).
 
 Se os sintomas físicos forem intensos, também é importante passar por uma avaliação médica para descartar outras causas.
 
@@ -1303,7 +1384,7 @@ Quem vive com uma pessoa agressiva também pode não ter segurança para falar d
 
 Sim. Valem a mesma ética e o mesmo sigilo do consultório. O psicólogo precisa ter registro ativo no Conselho Regional, pode atender pessoas de qualquer estado do Brasil e deve explicar quais recursos usa para proteger a conversa.
 
-Antes de começar, procure o nome ou o CRP no [Cadastro Nacional de Psicólogos](https://cadastro.cfp.org.br/). Se você leu que também é preciso conferir a plataforma e-Psi, essa exigência [deixou de existir em 2024](https://transparencia.cfp.org.br/crp12/pergunta-frequente/atendimentopsicologicoonline/).
+Antes de começar, procure o nome ou o CRP no [Cadastro Nacional de Profissionais de Psicologia](https://cadastro.cfp.org.br/). Se você leu que também é preciso conferir a plataforma e-Psi, essa exigência [deixou de existir em 2024](https://transparencia.cfp.org.br/crp12/pergunta-frequente/atendimentopsicologicoonline/).
 
 ## Como se preparar para a sessão online
 

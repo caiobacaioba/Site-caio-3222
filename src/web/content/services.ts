@@ -794,7 +794,7 @@ Adultos e adolescentes a partir de 12 anos (com autorização dos responsáveis)
 - Estresse, esgotamento e dificuldades no trabalho
 - Autoestima e relacionamentos
 
-Compare os formatos em [Terapia online ou presencial: qual escolher?](/artigos/terapia-online-ou-presencial)
+Compare os formatos em [Terapia online ou presencial: qual escolher?](/artigos/terapia-online-ou-presencial) Se ainda estiver escolhendo o profissional, veja [o que conferir e perguntar antes de marcar](/artigos/como-escolher-psicologo-em-contagem).
 `,
     faqs: [
       {

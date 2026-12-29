@@ -90,7 +90,7 @@ export function articleMeta(article: Article): PageMeta {
           headline: article.title,
           description: article.description,
           datePublished: article.date,
-          dateModified: article.date,
+          dateModified: article.updated ?? article.date,
           inLanguage: "pt-BR",
           mainEntityOfPage: url,
           url,
@@ -149,6 +149,6 @@ export const notFoundMeta: PageMeta = {
 export const pages: { meta: PageMeta & { path: string }; lastmod?: string }[] = [
   { meta: homeMeta },
   ...services.map((s) => ({ meta: serviceMeta(s) })),
-  { meta: articlesMeta, lastmod: articles.map((a) => a.date).sort().at(-1) },
-  ...articles.map((a) => ({ meta: articleMeta(a), lastmod: a.date })),
+  { meta: articlesMeta, lastmod: articles.map((a) => a.updated ?? a.date).sort().at(-1) },
+  ...articles.map((a) => ({ meta: articleMeta(a), lastmod: a.updated ?? a.date })),
 ].map((p) => ({ ...p, meta: { ...p.meta, path: p.meta.path ?? "/" } }));

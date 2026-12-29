@@ -42,7 +42,8 @@ function ArticleView({ article }: { article: Article }) {
 
           <p style={{ ...small, paddingBottom: "1.5rem", marginBottom: "2rem", borderBottom: "1px solid #A9C6D8" }}>
             Por <a href="/#sobre" style={{ color: "#1B3A6B", fontWeight: 700 }}>Caio Augusto Ferreira</a>, psicólogo (CRP 04/79361), em{" "}
-            <time dateTime={article.date}>{formatDate(article.date)}</time>. {article.readingMinutes} min de leitura. Temas: {article.tags.join(", ")}.
+            <time dateTime={article.date}>{formatDate(article.date)}</time>
+            {article.updated && <>, atualizado em <time dateTime={article.updated}>{formatDate(article.updated)}</time></>}. {article.readingMinutes} min de leitura. Temas: {article.tags.join(", ")}.
           </p>
 
           <Markdown source={article.content} />

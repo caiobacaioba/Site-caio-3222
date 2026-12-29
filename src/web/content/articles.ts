@@ -16,6 +16,7 @@ export type Article = {
   title: string;         // título que aparece no Google (ideal: até ~60 caracteres)
   description: string;   // resumo que aparece no Google (ideal: até ~155 caracteres)
   date: string;          // data de publicação, AAAA-MM-DD
+  updated?: string;      // opcional: data da última revisão grande do texto, AAAA-MM-DD
   readingMinutes: number;
   tags: string[];
   related?: string[];    // opcional: slugs dos artigos que aparecem em "Leia também"
@@ -1192,7 +1193,7 @@ Atendo adolescentes e adultos presencialmente [no Eldorado, em Contagem – MG](
     date: "2026-12-10",
     readingMinutes: 6,
     tags: ["TCC", "Psicoterapia"],
-    related: ["distorcoes-cognitivas", "tecnicas-de-regulacao-emocional", "como-definir-metas-e-cumprir"],
+    related: ["distorcoes-cognitivas", "terapia-online-ou-presencial", "como-escolher-psicologo-em-contagem"],
     content: `
 A Terapia Cognitivo-Comportamental, ou **TCC**, é uma das abordagens de psicoterapia mais pesquisadas no mundo. Ela parte de uma ideia simples: a forma como interpretamos as situações influencia o que sentimos e como agimos.
 
@@ -1240,46 +1241,122 @@ A primeira sessão é um espaço para nos conhecermos: você conta o que te trou
     slug: "terapia-online-ou-presencial",
     title: "Terapia online ou presencial: qual escolher?",
     description:
-      "Terapia online ou presencial? Compare as vantagens de cada uma, os cuidados com o sigilo e saiba como decidir. Psicólogo em Contagem e online.",
+      "Terapia online funciona? Compare com a presencial, veja o que dizem as pesquisas, quando cada uma é melhor e seis perguntas para decidir.",
     date: "2026-12-10",
-    readingMinutes: 4,
+    updated: "2026-12-29",
+    readingMinutes: 5,
     tags: ["Terapia online", "Psicoterapia"],
     related: ["o-que-e-terapia-cognitivo-comportamental", "como-escolher-psicologo-em-contagem", "ansiedade-quando-procurar-psicologo"],
     content: `
-Uma dúvida comum de quem está pensando em começar a terapia é: **online ou presencial?** As duas modalidades são reconhecidas pelo Conselho Federal de Psicologia e seguem as mesmas regras de ética e sigilo. A melhor escolha depende da sua rotina e das suas preferências.
+Escolha o formato que você consegue manter toda semana. As pesquisas encontram resultados parecidos entre a terapia por vídeo e a presencial para muitas demandas. Por isso, o que costuma decidir é a sua rotina, a privacidade que você tem em casa e o momento que está vivendo. Em situações de crise ou risco, o atendimento de perto vem primeiro.
 
-## Vantagens da terapia presencial
+## As diferenças na prática
 
-- Um espaço fora de casa, reservado só para você, sem interrupções.
-- Para algumas pessoas, o deslocamento ajuda a "entrar" e "sair" do clima da sessão.
-- Pode ser mais confortável para quem não tem um lugar reservado em casa para falar com privacidade.
+- **Tempo:** no presencial, a ida e a volta entram na conta. No online, você ocupa só o horário da sessão, de 50 a 60 minutos.
+- **Privacidade:** o consultório já é reservado. Em casa, você precisa de um lugar onde ninguém escute.
+- **Concentração:** no consultório há menos interrupções. No online, celular, campainha e família disputam a sua atenção.
+- **Distância:** no presencial, conta morar ou trabalhar perto. No online, o psicólogo pode estar em outra cidade ou em outro estado.
+- **Comunicação:** pessoalmente, dá para perceber gestos e postura. Por vídeo, o rosto aparece de perto e parte do corpo fica fora da tela.
+- **Imprevistos:** no presencial, trânsito e chuva. No online, internet e bateria.
 
-## Vantagens da terapia online
+## A terapia online funciona?
 
-- Economia de tempo com deslocamento e mais flexibilidade de horário.
-- Possibilidade de manter o acompanhamento mesmo em viagens ou mudanças de cidade.
-- Pesquisas indicam que, para muitas demandas, a terapia online tem resultados comparáveis aos do formato presencial.
+Para muitas pessoas, sim. Uma revisão que reuniu dezenas de estudos encontrou uma diferença muito pequena entre a psicoterapia por vídeo e a presencial. As maiores melhoras apareceram nos tratamentos com a Terapia Cognitivo-Comportamental (TCC) e nos casos de ansiedade, depressão e estresse pós-traumático (Fernandez e colegas, 2021).
 
-## Cuidados para a sessão online
+Uma análise mais recente juntou 12 ensaios clínicos, com 900 adultos, e também não encontrou diferença significativa na redução dos sintomas. Os autores fazem uma ressalva: ainda há poucos estudos desse tipo, e os resultados variam bastante de um para outro (Meyer-Keirath e colegas, 2026).
 
-Para aproveitar bem a terapia online, vale:
+Com crianças e adolescentes, uma revisão de 12 estudos aponta na mesma direção, mas os próprios autores consideram o resultado preliminar (von Wirth e colegas, 2025).
 
-- escolher um lugar reservado, onde ninguém vá escutar a conversa;
-- usar fones de ouvido;
-- verificar a conexão de internet antes da sessão;
-- desligar notificações e evitar fazer outras coisas ao mesmo tempo.
+Esses números falam de grupos, e a sua experiência pode ser outra. Combine com o psicólogo, logo no começo, quando vocês vão avaliar se o formato está ajudando.
 
-> Também é possível combinar os dois formatos, por exemplo, sessões presenciais na maior parte do tempo e online em semanas mais corridas.
+## O vínculo fica mais frio pela tela?
 
-## Como decidir
+É uma dúvida comum. Uma revisão de 18 estudos comparou como pacientes e terapeutas avaliavam a relação entre eles, por vídeo e pessoalmente, e não encontrou diferença significativa (Seuling e colegas, 2024).
 
-Pergunte-se: qual formato é mais fácil de manter com regularidade? A constância é uma parte importante do processo terapêutico, então o melhor formato costuma ser aquele que cabe na sua rotina.
+Pode acontecer de as primeiras sessões parecerem estranhas. Se continuar assim depois de algumas semanas, diga ao seu psicólogo. Dá para ajustar o lugar, o horário ou o formato.
+
+## Quando o presencial costuma ser melhor
+
+- Você não tem um lugar reservado em casa, ou mora com alguém sobre quem precisa falar.
+- A sua internet cai com frequência.
+- Você já passa o dia em frente à tela.
+- Em casa, você se distrai ou acaba resolvendo outras coisas.
+- Sair de casa faz parte do que você quer trabalhar, como pode acontecer na [fobia social](/terapia-para-fobia-social-contagem) ou na [depressão](/terapia-para-depressao-contagem).
+
+## Quando o online costuma ser melhor
+
+- O deslocamento faria você faltar.
+- Você mora longe, viaja a trabalho ou vai mudar de cidade.
+- Você procura uma abordagem que não encontra por perto.
+- Você cuida de alguém ou tem dificuldade para se locomover.
+- Você se sente mais à vontade para falar no seu próprio espaço.
+
+## Quando o online sozinho não é indicado
+
+A regra do Conselho Federal de Psicologia orienta o psicólogo a considerar o atendimento presencial, junto com o online ou no lugar dele, em situações de risco à vida, violência, violação de direitos, urgência e emergência (Resolução CFP nº 9, de 2024).
+
+Quem vive com uma pessoa agressiva também pode não ter segurança para falar de casa. Nesse caso, o consultório protege melhor a conversa.
+
+> Em uma emergência, ligue para o SAMU, no 192, ou vá ao pronto atendimento mais próximo.
+
+## A terapia online é regulamentada?
+
+Sim. Valem a mesma ética e o mesmo sigilo do consultório. O psicólogo precisa ter registro ativo no Conselho Regional, pode atender pessoas de qualquer estado do Brasil e deve explicar quais recursos usa para proteger a conversa.
+
+Antes de começar, procure o nome ou o CRP no [Cadastro Nacional de Psicólogos](https://cadastro.cfp.org.br/). Se você leu que também é preciso conferir a plataforma e-Psi, essa exigência [deixou de existir em 2024](https://transparencia.cfp.org.br/crp12/pergunta-frequente/atendimentopsicologicoonline/).
+
+## Como se preparar para a sessão online
+
+- **Escolha um lugar com porta.** Se não houver, um carro estacionado em local seguro pode servir.
+- **Use fone de ouvido.** Assim ninguém escuta o outro lado da conversa.
+- **Avise quem mora com você** que vai estar ocupado naquele horário. Você não precisa dizer o motivo.
+- **Apoie o celular ou o computador.** Segurar o aparelho por quase uma hora cansa.
+- **Silencie as notificações** e confira a internet e a bateria antes.
+- **Deixe dez minutos livres depois,** para não sair da sessão direto para uma reunião.
+- **Combine o que fazer se a ligação cair.** No meu atendimento, tentamos reconectar. Se não der, continuamos por telefone ou marcamos outro horário.
+
+## Dá para combinar os dois?
+
+Dá. Você pode começar no consultório e usar o vídeo nas viagens ou nas semanas mais corridas. Também pode começar online e passar para o presencial. O que ajuda é manter um horário fixo na agenda, seja qual for o formato.
+
+## Seis perguntas para decidir
+
+- Em qual formato eu faltaria menos nos próximos três meses?
+- Tenho um lugar em casa onde ninguém me escuta?
+- O caminho até o consultório me ajudaria a entrar no clima da sessão ou só me cansaria?
+- Minha internet aguenta uma hora de vídeo?
+- Eu falo mais à vontade no meu espaço ou fora dele?
+- Estou em uma situação de risco, que pede atendimento de perto?
+
+Se as respostas ficarem divididas, escolha um formato, experimente por algumas sessões e reavalie com o psicólogo.
+
+## Dúvidas rápidas
+
+### Adolescente pode fazer terapia online?
+
+Pode, com a autorização de pelo menos um responsável. Atendo a partir de 12 anos. O adolescente também precisa de um lugar onde consiga falar sem que a família escute.
+
+### A sessão online é gravada?
+
+No meu atendimento, não. Em qualquer atendimento, você pode perguntar isso antes de começar.
+
+### A sessão online é mais barata?
+
+Depende do profissional. Pergunte o valor dos dois formatos e some o que gastaria com transporte.
 
 ## Atendimento em Contagem e online
 
-Meu consultório fica na Av. João César de Oliveira, 1632, [no Eldorado, em Contagem – MG](/psicologo-eldorado-contagem), perto de quem mora em Contagem, Belo Horizonte e Betim. Para quem está mais longe, a [TCC online](/terapia-cognitivo-comportamental-online) funciona para todo o Brasil.
+Meu consultório fica na Av. João César de Oliveira, 1632, [no Eldorado, em Contagem – MG](/psicologo-eldorado-contagem), com acesso para quem vem de Belo Horizonte e Betim. Para quem está mais longe, a [TCC online](/terapia-cognitivo-comportamental-online) funciona para todo o Brasil.
 
 Se a dúvida for sobre o profissional, veja [como escolher um psicólogo em Contagem](/artigos/como-escolher-psicologo-em-contagem). Se for sobre o formato, é só me chamar no WhatsApp.
+
+## Referências
+
+- Conselho Federal de Psicologia (2024). [Resolução CFP nº 9, de 18 de julho de 2024](https://www.legisweb.com.br/legislacao/?id=462577).
+- Fernandez, E. e colegas (2021). [Live psychotherapy by video versus in-person: A meta-analysis of efficacy and its relationship to types and targets of treatment](https://doi.org/10.1002/cpp.2594). *Clinical Psychology & Psychotherapy*.
+- Meyer-Keirath, C. e colegas (2026). [Comparing video-based and face-to-face psychotherapy: Systematic review and multilevel meta-analysis across mental disorders](https://doi.org/10.2196/89177). *Journal of Medical Internet Research*.
+- Seuling, P. D. e colegas (2024). [Therapeutic alliance in videoconferencing psychotherapy compared to psychotherapy in person](https://doi.org/10.1177/1357633X231161774). *Journal of Telemedicine and Telecare*.
+- von Wirth, E. e colegas (2025). [Effectiveness of videoconference-delivered psychotherapy for children, adolescents, and their parents](https://doi.org/10.1177/1357633X231199784). *Journal of Telemedicine and Telecare*.
 `,
   },
 ];

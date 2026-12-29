@@ -865,7 +865,7 @@ Atendo a partir de 12 anos. Os responsáveis participam do início do processo e
 
 O consultório fica na **Av. João César de Oliveira, 1632, Eldorado, Contagem – MG, CEP 32310-000**. Fica em uma das principais avenidas de Contagem, com acesso prático para quem vem de outros bairros da cidade, de Belo Horizonte e de Betim.
 
-Prefere não se deslocar? Também ofereço [Terapia Cognitivo-Comportamental online](/terapia-cognitivo-comportamental-online).
+Prefere não se deslocar? Também ofereço [Terapia Cognitivo-Comportamental online](/terapia-cognitivo-comportamental-online). Se estiver em dúvida, veja [as diferenças entre a terapia online e a presencial](/artigos/terapia-online-ou-presencial).
 `,
     faqs: [
       {

@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { mensagemDeAnuncio, veioDeAnuncio } from "../lib/anuncio";
 import { whatsappLink } from "../lib/whatsapp";
 import { WhatsAppIcon } from "./WhatsAppIcon";
 
@@ -19,7 +20,7 @@ export function Contact() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     const text = `Olá, Caio! Meu nome é ${form.name.trim()}.\n\n${form.message.trim()}`;
-    window.open(whatsappLink(text), "_blank", "noopener,noreferrer");
+    window.open(whatsappLink(veioDeAnuncio ? mensagemDeAnuncio(text) : text), "_blank", "noopener,noreferrer");
     setSent(true);
   };
 

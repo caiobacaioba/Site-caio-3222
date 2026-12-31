@@ -21,6 +21,7 @@ export type Service = {
   h1: string;            // título principal da página
   h1Accent: string;      // fim do título (ex.: a cidade)
   lead: string;          // parágrafo de abertura
+  foto?: boolean;        // opcional: true mostra a foto do Caio no início da página
   facts: { label: string; value: string }[];
   content: string;
   faqs: { q: string; a: string }[];
@@ -1054,10 +1055,12 @@ Compare os formatos em [Terapia online ou presencial: qual escolher?](/artigos/t
     seoTitle: "Psicólogo no Eldorado, Contagem – MG | Adultos e Adolescentes",
     description:
       "Consultório de psicologia no Eldorado, em Contagem – MG. Psicoterapia para adultos e adolescentes com Terapia Cognitivo-Comportamental.",
-    h1: "Psicólogo para adultos e adolescentes no",
-    h1Accent: "Eldorado",
+    nome: "Psicólogo para adultos e adolescentes no Eldorado",
+    h1: "Psicólogo no Eldorado, em",
+    h1Accent: "Contagem – MG",
+    foto: true,
     lead:
-      "Atendimento psicológico presencial na Av. João César de Oliveira, no Eldorado, em Contagem. Um espaço reservado e acolhedor para cuidar da sua saúde emocional, com uma abordagem baseada em evidências científicas.",
+      "Atendimento presencial para adultos e adolescentes a partir de 12 anos, na Av. João César de Oliveira. Um espaço reservado e acolhedor, com uma abordagem baseada em evidências científicas.",
     facts: [
       { label: "Endereço", value: "Av. João César de Oliveira, 1632" },
       { label: "Público", value: "Adultos e adolescentes a partir de 12 anos" },

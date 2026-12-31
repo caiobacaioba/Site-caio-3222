@@ -14,14 +14,10 @@ const MAPS = "https://maps.google.com/?cid=10615445199307685573";
 const sans = "var(--fonte-texto)";
 const serif = "var(--fonte-titulo)";
 
-function whatsappFor(s: Service) {
-  return whatsappLink(`Olá, Caio! Vi a página "${s.menuLabel}" no seu site e gostaria de saber sobre horários.`);
-}
-
-function Buttons({ s, dark }: { s: Service; dark?: boolean }) {
+function Buttons({ dark }: { dark?: boolean }) {
   return (
     <div style={{ display: "flex", gap: "0.75rem", flexWrap: "wrap" }}>
-      <a href={whatsappFor(s)} target="_blank" rel="noopener noreferrer"
+      <a href={whatsappLink()} target="_blank" rel="noopener noreferrer"
         style={{ background: dark ? "#fff" : "#1B3A6B", color: dark ? "#1B3A6B" : "#fff", padding: "0.95rem 1.8rem", borderRadius: "3rem", fontFamily: sans, fontWeight: 600, textDecoration: "none" }}>
         Falar no WhatsApp
       </a>
@@ -47,18 +43,29 @@ export function makeServicePage(s: Service) {
         <main>
           {/* Hero */}
           <section style={{ background: "#DAEAF5", padding: "7.5rem 1.5rem 4rem" }}>
-            <div style={{ maxWidth: 900, margin: "0 auto" }}>
+            <div className={s.foto ? "abertura-foto" : undefined} style={{ maxWidth: 900, margin: "0 auto" }}>
               <nav aria-label="Trilha de navegação" style={{ fontFamily: sans, fontSize: "0.85rem", color: "#1B3A6B", marginBottom: "1.5rem" }}>
                 <a href="/" style={{ color: "#1B3A6B" }}>Início</a> / {s.menuLabel}
               </nav>
               <h1 style={{ fontFamily: serif, fontSize: "clamp(2.2rem, 5vw, 3.4rem)", fontWeight: 700, color: "#0F2547", lineHeight: 1.15, marginBottom: "1.5rem" }}>
                 {s.h1} {s.h1Accent}
               </h1>
+              {s.foto && (
+                <figure className="retrato">
+                  <picture>
+                    <source media="(max-width: 767px)" srcSet="/caio-rosto.webp" width={288} height={288} />
+                    <img src="/caio-retrato.webp" width={1024} height={1024} alt="Caio Augusto Ferreira, psicólogo" />
+                  </picture>
+                  <figcaption><strong>Caio Augusto Ferreira</strong> Psicólogo, CRP&nbsp;04/79361</figcaption>
+                </figure>
+              )}
               <p style={{ fontFamily: sans, fontSize: "1.15rem", color: "#334155", lineHeight: 1.75, maxWidth: 700, marginBottom: "2rem" }}>{s.lead}</p>
-              <Buttons s={s} />
-              <p style={{ fontFamily: sans, fontSize: "0.95rem", color: "#1B3A6B", marginTop: "1.5rem" }}>
-                Caio Augusto Ferreira, psicólogo, CRP 04/79361
-              </p>
+              <Buttons />
+              {!s.foto && (
+                <p style={{ fontFamily: sans, fontSize: "0.95rem", color: "#1B3A6B", marginTop: "1.5rem" }}>
+                  Caio Augusto Ferreira, psicólogo, CRP 04/79361
+                </p>
+              )}
             </div>
           </section>
 
@@ -95,7 +102,7 @@ export function makeServicePage(s: Service) {
                 <a href={MAPS} target="_blank" rel="noopener noreferrer" style={{ color: "#fff", fontWeight: 600 }}>Av. João César de Oliveira, 1632, Eldorado, Contagem – MG</a>{" "}
                 e online por videochamada.
               </p>
-              <Buttons s={s} dark />
+              <Buttons dark />
             </div>
           </section>
 
